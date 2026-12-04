@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-04T06:17:00Z",
+  "tracks": {
+    "6648": {
+      "spotify": {
+        "id": "SPOTIFY_TRACK_ID",
+        "url": "https://open.spotify.com/track/SPOTIFY_TRACK_ID",
+        "embed_src": "https://open.spotify.com/embed/track/SPOTIFY_TRACK_ID"
+      },
+      "applemusic": {
+        "url": "https://music.apple.com/us/song/APPLE_SONG_ID",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/EXAMPLE_PREVIEW.m4a"
+      },
+      "deezer": {
+        "id": "DEEZER_TRACK_ID",
+        "url": "https://www.deezer.com/track/DEEZER_TRACK_ID",
+        "embed_src": "https://widget.deezer.com/widget/auto/track/DEEZER_TRACK_ID"
+      }
+    }
+  }
+}

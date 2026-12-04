@@ -1,0 +1,1125 @@
+[
+  {
+    "id": "6648",
+    "artist": "Jack Jones",
+    "song": "The Love Boat Theme",
+    "album": "The Love Boat",
+    "releaseDate": "1997",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02f4ccc413e77089bd0c9402d9",
+    "genre": "a:2:{i:0;s:15:\"adult standards\";i:1;s:14:\"easy listening\";}",
+    "timeslice": "2026-12-03 12:52:57",
+    "rank": 820,
+    "additional_data": {
+      "xpn_rank": 820,
+      "movie": "Love Boat",
+      "movie_year": "1977",
+      "other": ""
+    }
+  },
+  {
+    "id": "6647",
+    "artist": "The Mamas & The Papas",
+    "song": "California Dreamin\\'",
+    "album": "If You Can Believe Your Eyes and Ears",
+    "releaseDate": "1966",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e0251b0ded91cc503d5e873562e",
+    "genre": "a:1:{i:0;s:9:\"folk rock\";}",
+    "timeslice": "2026-12-03 12:48:38",
+    "rank": 821,
+    "additional_data": {
+      "xpn_rank": 821,
+      "movie": "Chungking Express",
+      "movie_year": "1994",
+      "other": "Vampire Diaries, Forest Gump"
+    }
+  },
+  {
+    "id": "6646",
+    "artist": "Stu Phillips",
+    "song": "Knight Rider Theme",
+    "album": "Knight Rider",
+    "releaseDate": "2023",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e029c6bff1c39a929b80e7fc7e1",
+    "genre": "a:1:{i:0;s:9:\"acid rock\";}",
+    "timeslice": "2026-12-03 12:47:33",
+    "rank": 822,
+    "additional_data": {
+      "xpn_rank": 822,
+      "movie": "Knight Rider",
+      "movie_year": "1982",
+      "other": ""
+    }
+  },
+  {
+    "id": "6645",
+    "artist": "The Marcels",
+    "song": "Blue Moon",
+    "album": "Blue Moon",
+    "releaseDate": "1990",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02769842fb1a387f9fb0cf8c96",
+    "genre": "a:1:{i:0;s:7:\"doo-wop\";}",
+    "timeslice": "2026-12-03 12:45:19",
+    "rank": 823,
+    "additional_data": {
+      "xpn_rank": 823,
+      "movie": "An American Werewolf in London",
+      "movie_year": "1981",
+      "other": ""
+    }
+  },
+  {
+    "id": "6644",
+    "artist": "The Brady Bunch",
+    "song": "The Brady Bunch Theme",
+    "album": "The Brady Bunch Sings",
+    "releaseDate": "2025",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02356dfafd72947e8604503e78",
+    "genre": "a:0:{}",
+    "timeslice": "2026-12-03 12:44:03",
+    "rank": 824,
+    "additional_data": {
+      "xpn_rank": 824,
+      "movie": "The Brady Bunch",
+      "movie_year": "1969",
+      "other": ""
+    }
+  },
+  {
+    "id": "6643",
+    "artist": "Harry Nilsson",
+    "song": "Me and My Arrow",
+    "album": "The Point!",
+    "releaseDate": "1970",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02e350a5a9542245f27c8445e9",
+    "genre": "a:2:{i:0;s:11:\"baroque pop\";i:1;s:17:\"singer-songwriter\";}",
+    "timeslice": "2026-12-03 12:41:42",
+    "rank": 825,
+    "additional_data": {
+      "xpn_rank": 825,
+      "movie": "The Point!",
+      "movie_year": "1971",
+      "other": ""
+    }
+  },
+  {
+    "id": "6642",
+    "artist": "Van Morrison",
+    "song": "Everyone",
+    "album": "Moondance",
+    "releaseDate": "1970",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e022a1ffd75bb148e58ce2a6cac",
+    "genre": "a:0:{}",
+    "timeslice": "2026-12-03 12:35:37",
+    "rank": 826,
+    "additional_data": {
+      "xpn_rank": 826,
+      "movie": "The Royal Tenenbaums",
+      "movie_year": "2001",
+      "other": ""
+    }
+  },
+  {
+    "id": "6641",
+    "artist": "Bob Dylan",
+    "song": "Most of the Time",
+    "album": "Oh Mercy",
+    "releaseDate": "1989",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02c98ec23b9851ae3b4e1f4206",
+    "genre": "a:4:{i:0;s:9:\"folk rock\";i:1;s:4:\"folk\";i:2;s:17:\"singer-songwriter\";i:3;s:10:\"roots rock\";}",
+    "timeslice": "2026-12-03 12:30:34",
+    "rank": 827,
+    "additional_data": {
+      "xpn_rank": 827,
+      "movie": "High Fidelity",
+      "movie_year": "2000",
+      "other": ""
+    }
+  },
+  {
+    "id": "6640",
+    "artist": "Bobby Vinton",
+    "song": "Blue Velvet",
+    "album": "Blue On Blue",
+    "releaseDate": "1987",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02d20b3da6dfb71b6505292953",
+    "genre": "a:2:{i:0;s:7:\"doo-wop\";i:1;s:15:\"adult standards\";}",
+    "timeslice": "2026-12-03 12:27:14",
+    "rank": 828,
+    "additional_data": {
+      "xpn_rank": 828,
+      "movie": "Blue Velvet",
+      "movie_year": "1986",
+      "other": ""
+    }
+  },
+  {
+    "id": "6639",
+    "artist": "Joan Osborne",
+    "song": "One Of Us",
+    "album": "Relish",
+    "releaseDate": "1995",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e0278cb3d2e25c2424c1eee3fe5",
+    "genre": "a:0:{}",
+    "timeslice": "2026-12-03 12:19:50",
+    "rank": 829,
+    "additional_data": {
+      "xpn_rank": 829,
+      "movie": "Joan of Arcadia",
+      "movie_year": "2003",
+      "other": ""
+    }
+  },
+  {
+    "id": "6638",
+    "artist": "The Band",
+    "song": "Caravan",
+    "album": "The Last Waltz",
+    "releaseDate": "2002",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02415e5ff0f5a631e22af127a6",
+    "genre": "a:4:{i:0;s:9:\"folk rock\";i:1;s:10:\"roots rock\";i:2;s:13:\"southern rock\";i:3;s:9:\"americana\";}",
+    "timeslice": "2026-12-03 12:13:30",
+    "rank": 830,
+    "additional_data": {
+      "xpn_rank": 830,
+      "movie": "The Last Waltz",
+      "movie_year": "1978",
+      "other": ""
+    }
+  },
+  {
+    "id": "6637",
+    "artist": "Wendy Carlos",
+    "song": "Ode To Joy",
+    "album": "A Clockwork Orange Soundtrack",
+    "releaseDate": "2023",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e022bb1952990bfda6df93d4308",
+    "genre": "a:2:{i:0;s:10:\"afro adura\";i:1;s:9:\"afro soul\";}",
+    "timeslice": "2026-12-03 12:11:23",
+    "rank": 831,
+    "additional_data": {
+      "xpn_rank": 831,
+      "movie": "A Clockwork Orange",
+      "movie_year": "1971",
+      "other": "Die Hard"
+    }
+  },
+  {
+    "id": "6636",
+    "artist": "Jimi Hendrix",
+    "song": "Star Spangled Banner",
+    "album": "The Ultimate Experience",
+    "releaseDate": "1999",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02b15cd666879f16cc0fbc8ccb",
+    "genre": "a:4:{i:0;s:16:\"psychedelic rock\";i:1;s:12:\"classic rock\";i:2;s:9:\"acid rock\";i:3;s:10:\"blues rock\";}",
+    "timeslice": "2026-12-03 12:07:04",
+    "rank": 832,
+    "additional_data": {
+      "xpn_rank": 832,
+      "movie": "Woodstock",
+      "movie_year": "1970",
+      "other": ""
+    }
+  },
+  {
+    "id": "6635",
+    "artist": "Thurl Ravenscroft",
+    "song": "You\\'re A Mean One Mr. Grinch",
+    "album": "You\\'re A Mean One Mr. Grinch",
+    "releaseDate": "1966",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e023c7c2f36269debe54658e0f2",
+    "genre": "a:1:{i:0;s:9:\"christmas\";}",
+    "timeslice": "2026-12-03 12:01:34",
+    "rank": 833,
+    "additional_data": {
+      "xpn_rank": 833,
+      "movie": "How the Grinch Stole Christmas",
+      "movie_year": "1966",
+      "other": ""
+    }
+  },
+  {
+    "id": "6634",
+    "artist": "Boz Scaggs",
+    "song": "Look What You\\'ve Done To Me",
+    "album": "Urban Cowboy (soundtrack)",
+    "releaseDate": "1980",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e027e90706cf0f5db840a1b0098",
+    "genre": "a:2:{i:0;s:10:\"yacht rock\";i:1;s:3:\"aor\";}",
+    "timeslice": "2026-12-03 11:56:23",
+    "rank": 834,
+    "additional_data": {
+      "xpn_rank": 834,
+      "movie": "Urban Cowboy",
+      "movie_year": "1980",
+      "other": ""
+    }
+  },
+  {
+    "id": "6633",
+    "artist": "The Monkees",
+    "song": "Daydream Believer",
+    "album": "The Birds, The Bees and The Monkees",
+    "releaseDate": "2026",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e028becf04fc01fa3e43742fbec",
+    "genre": "a:0:{}",
+    "timeslice": "2026-12-03 11:51:37",
+    "rank": 835,
+    "additional_data": {
+      "xpn_rank": 835,
+      "movie": "The Monkees",
+      "movie_year": "1966",
+      "other": ""
+    }
+  },
+  {
+    "id": "6632",
+    "artist": "The Beach Boys",
+    "song": "Feel Flows",
+    "album": "Surf\\'s Up",
+    "releaseDate": "1971",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e028c1beae13a297091bf515275",
+    "genre": "a:1:{i:0;s:11:\"baroque pop\";}",
+    "timeslice": "2026-12-03 11:46:38",
+    "rank": 836,
+    "additional_data": {
+      "xpn_rank": 836,
+      "movie": "Almost Famous",
+      "movie_year": "2000",
+      "other": ""
+    }
+  },
+  {
+    "id": "6631",
+    "artist": "Steppenwolf",
+    "song": "The Pusher",
+    "album": "Steppenwolf",
+    "releaseDate": "1968",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02e2aacda30b100cc33d523be0",
+    "genre": "a:2:{i:0;s:12:\"classic rock\";i:1;s:9:\"acid rock\";}",
+    "timeslice": "2026-12-03 11:40:38",
+    "rank": 837,
+    "additional_data": {
+      "xpn_rank": 837,
+      "movie": "Easy Rider",
+      "movie_year": "1969",
+      "other": ""
+    }
+  },
+  {
+    "id": "6630",
+    "artist": "The Ramones",
+    "song": "Pet Sematary",
+    "album": "Brain Drain",
+    "releaseDate": "1989",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02b98bdcd9c8833b6720e48262",
+    "genre": "a:2:{i:0;s:4:\"punk\";i:1;s:10:\"proto-punk\";}",
+    "timeslice": "2026-12-03 11:36:59",
+    "rank": 838,
+    "additional_data": {
+      "xpn_rank": 838,
+      "movie": "Pet Sematary",
+      "movie_year": "1989",
+      "other": ""
+    }
+  },
+  {
+    "id": "6629",
+    "artist": "Sing Street",
+    "song": "Drive It Like You Stole It",
+    "album": "Sing Street",
+    "releaseDate": "2016",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02a0fcd768753456e78294c8d6",
+    "genre": "a:0:{}",
+    "timeslice": "2026-12-03 11:30:10",
+    "rank": 839,
+    "additional_data": {
+      "xpn_rank": 839,
+      "movie": "Sing Street",
+      "movie_year": "2016",
+      "other": ""
+    }
+  },
+  {
+    "id": "6628",
+    "artist": "College",
+    "song": "A Real Hero (feat. Electric Youth)",
+    "album": "Drive",
+    "releaseDate": "2012",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e024da47ccdc1c1e320bbda4eeb",
+    "genre": "a:1:{i:0;s:9:\"synthwave\";}",
+    "timeslice": "2026-12-03 11:25:42",
+    "rank": 840,
+    "additional_data": {
+      "xpn_rank": 840,
+      "movie": "Drive",
+      "movie_year": "2011",
+      "other": ""
+    }
+  },
+  {
+    "id": "6627",
+    "artist": "Sam Phillips",
+    "song": "Reflecting Light",
+    "album": "A Boot and a Shoe",
+    "releaseDate": "2004",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02c268bad7b67a5b63873607b2",
+    "genre": "a:0:{}",
+    "timeslice": "2026-12-03 11:22:31",
+    "rank": 841,
+    "additional_data": {
+      "xpn_rank": 841,
+      "movie": "Gilmore Girls",
+      "movie_year": "2000",
+      "other": ""
+    }
+  },
+  {
+    "id": "6626",
+    "artist": "Joshua Radin",
+    "song": "Winter",
+    "album": "single",
+    "releaseDate": "2006",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e027a7eef2276e831469d2a97bb",
+    "genre": "a:0:{}",
+    "timeslice": "2026-12-03 11:17:04",
+    "rank": 842,
+    "additional_data": {
+      "xpn_rank": 842,
+      "movie": "Scrubs",
+      "movie_year": "2001",
+      "other": ""
+    }
+  },
+  {
+    "id": "6625",
+    "artist": "Herb Alpert & The Tijuana Brass",
+    "song": "Casino Royale Theme (Main Title)",
+    "album": "Casino Royale (soundtrack)",
+    "releaseDate": "1967",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e0226fc9777febc6ddb2da4eb0b",
+    "genre": "a:3:{i:0;s:15:\"adult standards\";i:1;s:14:\"easy listening\";i:2;s:7:\"exotica\";}",
+    "timeslice": "2026-12-03 11:14:24",
+    "rank": 843,
+    "additional_data": {
+      "xpn_rank": 843,
+      "movie": "Casino Royale (1967)",
+      "movie_year": "1967",
+      "other": ""
+    }
+  },
+  {
+    "id": "6624",
+    "artist": "Andrew Lloyd Webber",
+    "song": "Heaven on Their Minds",
+    "album": "Jesus Christ Superstar (soundtrack)",
+    "releaseDate": "1996",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02487cde3fe1f76587512f0dd9",
+    "genre": "a:1:{i:0;s:8:\"musicals\";}",
+    "timeslice": "2026-12-03 11:09:57",
+    "rank": 844,
+    "additional_data": {
+      "xpn_rank": 844,
+      "movie": "Jesus Christ Superstar",
+      "movie_year": "1973",
+      "other": ""
+    }
+  },
+  {
+    "id": "6623",
+    "artist": "John Williams",
+    "song": "Binary Sunset",
+    "album": "Star Wars: A New Hope",
+    "releaseDate": "2025",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02ca36623b6c9e9ed855ed9e68",
+    "genre": "a:0:{}",
+    "timeslice": "2026-12-03 11:05:52",
+    "rank": 845,
+    "additional_data": {
+      "xpn_rank": 845,
+      "movie": "Star Wars",
+      "movie_year": "1977",
+      "other": ""
+    }
+  },
+  {
+    "id": "6622",
+    "artist": "Barry Louis Polisar",
+    "song": "All I Want is You",
+    "album": "Old Dogs, New Tricks",
+    "releaseDate": "1993",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02be452175ad64747c12b78ebb",
+    "genre": "a:1:{i:0;s:9:\"anti-folk\";}",
+    "timeslice": "2026-12-03 11:01:16",
+    "rank": 846,
+    "additional_data": {
+      "xpn_rank": 846,
+      "movie": "Juno",
+      "movie_year": "2007",
+      "other": ""
+    }
+  },
+  {
+    "id": "6621",
+    "artist": "Kelsey Grammer",
+    "song": "Tossed Salads and Scrambled Eggs",
+    "album": "Fraiser",
+    "releaseDate": "2014",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02c9c1483dbdfe20f0494d9a50",
+    "genre": "a:0:{}",
+    "timeslice": "2026-12-03 10:55:51",
+    "rank": 847,
+    "additional_data": {
+      "xpn_rank": 847,
+      "movie": "Frasier",
+      "movie_year": "1993",
+      "other": ""
+    }
+  },
+  {
+    "id": "6620",
+    "artist": "Keala Settle & The Greatest Showman",
+    "song": "This Is Me",
+    "album": "The Greatest Showman Soundtrack",
+    "releaseDate": "2017",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02128057b40732c042c86de1dd",
+    "genre": "a:1:{i:0;s:8:\"musicals\";}",
+    "timeslice": "2026-12-03 10:49:43",
+    "rank": 848,
+    "additional_data": {
+      "xpn_rank": 848,
+      "movie": "The Greatest Showman",
+      "movie_year": "2017",
+      "other": ""
+    }
+  },
+  {
+    "id": "6619",
+    "artist": "Deneice Williams",
+    "song": "Let\\'s Hear It For The Boy",
+    "album": "Let\\'s Hear It For The Boy",
+    "releaseDate": "2024",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02adda5084d3cbc1de099a7f34",
+    "genre": "a:0:{}",
+    "timeslice": "2026-12-03 10:45:28",
+    "rank": 849,
+    "additional_data": {
+      "xpn_rank": 849,
+      "movie": "Footloose",
+      "movie_year": "1984",
+      "other": ""
+    }
+  },
+  {
+    "id": "6618",
+    "artist": "The Heinz Kiessling Orchestra",
+    "song": "Temptation Sensation (Main Title Theme)",
+    "album": "It\\'s Always Sunny in Philadelphia (Music from the Original TV Series)",
+    "releaseDate": "2010",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02fe7fbb2d56f6c903c31f057a",
+    "genre": "a:0:{}",
+    "timeslice": "2026-12-03 10:42:26",
+    "rank": 850,
+    "additional_data": {
+      "xpn_rank": 850,
+      "movie": "It's Always Sunny in Philadelphia",
+      "movie_year": "2005",
+      "other": ""
+    }
+  },
+  {
+    "id": "6617",
+    "artist": "Justin Timberlake",
+    "song": "Can\\'t Stop The Feeling",
+    "album": "Trolls",
+    "releaseDate": "2016",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02d965d29d7dcf46ade5a8a7e4",
+    "genre": "a:0:{}",
+    "timeslice": "2026-12-03 10:35:25",
+    "rank": 851,
+    "additional_data": {
+      "xpn_rank": 851,
+      "movie": "Trolls",
+      "movie_year": "2016",
+      "other": ""
+    }
+  },
+  {
+    "id": "6616",
+    "artist": "Led Zeppelin",
+    "song": "Tangerine",
+    "album": "Led Zeppelin Iii",
+    "releaseDate": "1970",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e0290a50cfe99a4c19ff3cbfbdb",
+    "genre": "a:4:{i:0;s:12:\"classic rock\";i:1;s:4:\"rock\";i:2;s:9:\"hard rock\";i:3;s:13:\"rock and roll\";}",
+    "timeslice": "2026-12-03 10:32:30",
+    "rank": 852,
+    "additional_data": {
+      "xpn_rank": 852,
+      "movie": "Almost Famous",
+      "movie_year": "2000",
+      "other": ""
+    }
+  },
+  {
+    "id": "6615",
+    "artist": "Elton John",
+    "song": "Bennie and the Jets",
+    "album": "Goodbye Yellow Brick Road",
+    "releaseDate": "1973",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02f72f1e38e9bd48f18a17ed9b",
+    "genre": "a:0:{}",
+    "timeslice": "2026-12-03 10:27:14",
+    "rank": 853,
+    "additional_data": {
+      "xpn_rank": 853,
+      "movie": "27 Dresses",
+      "movie_year": "2008",
+      "other": ""
+    }
+  },
+  {
+    "id": "6614",
+    "artist": "Nick Cave & the Bad Seeds",
+    "song": "O Children",
+    "album": "Abattoir Blues/ The Lyre Of Orpheus",
+    "releaseDate": "2004",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02d95ad678023c59cfb018afb0",
+    "genre": "a:0:{}",
+    "timeslice": "2026-12-03 10:21:09",
+    "rank": 854,
+    "additional_data": {
+      "xpn_rank": 854,
+      "movie": "Harry Potter and the Deathly Hallows ? Part 1",
+      "movie_year": "2010",
+      "other": ""
+    }
+  },
+  {
+    "id": "6613",
+    "artist": "Mouse Rat",
+    "song": "5000 Candles In The Wind",
+    "album": "Parks And Rec",
+    "releaseDate": "2023",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02c7162c357e6f67e769d09f99",
+    "genre": "a:0:{}",
+    "timeslice": "2026-12-03 10:16:18",
+    "rank": 855,
+    "additional_data": {
+      "xpn_rank": 855,
+      "movie": "Parks and Recreation",
+      "movie_year": "2009",
+      "other": ""
+    }
+  },
+  {
+    "id": "6612",
+    "artist": "Fred Astaire",
+    "song": "Cheek To Cheek",
+    "album": "single",
+    "releaseDate": "2004",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e0256bff619c5c10108bc2708f3",
+    "genre": "a:4:{i:0;s:8:\"big band\";i:1;s:11:\"swing music\";i:2;s:15:\"adult standards\";i:3;s:10:\"vocal jazz\";}",
+    "timeslice": "2026-12-03 10:12:58",
+    "rank": 856,
+    "additional_data": {
+      "xpn_rank": 856,
+      "movie": "Top Hat",
+      "movie_year": "1935",
+      "other": "The Green Mile"
+    }
+  },
+  {
+    "id": "6611",
+    "artist": "The Band",
+    "song": "It Makes No Difference",
+    "album": "The Last Waltz",
+    "releaseDate": "2002",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02415e5ff0f5a631e22af127a6",
+    "genre": "a:4:{i:0;s:9:\"folk rock\";i:1;s:10:\"roots rock\";i:2;s:13:\"southern rock\";i:3;s:9:\"americana\";}",
+    "timeslice": "2026-12-03 10:06:14",
+    "rank": 857,
+    "additional_data": {
+      "xpn_rank": 857,
+      "movie": "The Last Waltz",
+      "movie_year": "1978",
+      "other": ""
+    }
+  },
+  {
+    "id": "6610",
+    "artist": "Dashboard Confessional",
+    "song": "Vindicated",
+    "album": "Spider-Man 2: Music from and Inspired by",
+    "releaseDate": "2002",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02ab23e9dba2647c40e6b5feb5",
+    "genre": "a:2:{i:0;s:10:\"soundtrack\";i:1;s:5:\"score\";}",
+    "timeslice": "2026-12-03 10:00:48",
+    "rank": 858,
+    "additional_data": {
+      "xpn_rank": 858,
+      "movie": "Spider-Man 2",
+      "movie_year": "2004",
+      "other": ""
+    }
+  },
+  {
+    "id": "6609",
+    "artist": "Trent Reznor and Atticus Ross",
+    "song": "Hand Covers Bruise",
+    "album": "The Social Network",
+    "releaseDate": "2010",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02897cd4eeff3174110aa6230b",
+    "genre": "a:2:{i:0;s:5:\"score\";i:1;s:10:\"soundtrack\";}",
+    "timeslice": "2026-12-03 09:55:45",
+    "rank": 859,
+    "additional_data": {
+      "xpn_rank": 859,
+      "movie": "The Social Network",
+      "movie_year": "2010",
+      "other": ""
+    }
+  },
+  {
+    "id": "6608",
+    "artist": "Jefferson Starship",
+    "song": "Jane",
+    "album": "Freedom At Point Zero",
+    "releaseDate": "1979",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e027a3d8c61458ed3f6f1391e92",
+    "genre": "a:3:{i:0;s:10:\"yacht rock\";i:1;s:3:\"aor\";i:2;s:12:\"classic rock\";}",
+    "timeslice": "2026-12-03 09:49:08",
+    "rank": 860,
+    "additional_data": {
+      "xpn_rank": 860,
+      "movie": "Wet Hot American Summer",
+      "movie_year": "2001",
+      "other": ""
+    }
+  },
+  {
+    "id": "6607",
+    "artist": "The Beach Boys",
+    "song": "Heroes and Villains",
+    "album": "The Smile Sessions",
+    "releaseDate": "2011",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e028c97b54da9980511e379cbb4",
+    "genre": "a:1:{i:0;s:11:\"baroque pop\";}",
+    "timeslice": "2026-12-03 09:44:15",
+    "rank": 861,
+    "additional_data": {
+      "xpn_rank": 861,
+      "movie": "Fantastic Mr. Fox",
+      "movie_year": "2009",
+      "other": ""
+    }
+  },
+  {
+    "id": "6606",
+    "artist": "The Monkees",
+    "song": "I\\'m A Believer",
+    "album": "More Of The Monkees",
+    "releaseDate": "1967",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02360a1ae790aa71a0aac4983e",
+    "genre": "a:0:{}",
+    "timeslice": "2026-12-03 09:43:30",
+    "rank": 862,
+    "additional_data": {
+      "xpn_rank": 862,
+      "movie": "The Monkees",
+      "movie_year": "1966",
+      "other": ""
+    }
+  },
+  {
+    "id": "6605",
+    "artist": "Dan Hartman",
+    "song": "I Can Dream About You",
+    "album": "Streets Of Fire Soundtrack",
+    "releaseDate": "2022",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02ef28a178e28ffbc3d1ecb093",
+    "genre": "a:1:{i:0;s:5:\"disco\";}",
+    "timeslice": "2026-12-03 09:35:19",
+    "rank": 863,
+    "additional_data": {
+      "xpn_rank": 863,
+      "movie": "Streets of Fire",
+      "movie_year": "1984",
+      "other": ""
+    }
+  },
+  {
+    "id": "6604",
+    "artist": "The Beatles",
+    "song": "Get Back (rooftop version)",
+    "album": "Anthology 3",
+    "releaseDate": "2022",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e0204167cd5b7ddbf5c4a563456",
+    "genre": "a:2:{i:0;s:12:\"classic rock\";i:1;s:16:\"psychedelic rock\";}",
+    "timeslice": "2026-12-03 09:32:08",
+    "rank": 864,
+    "additional_data": {
+      "xpn_rank": 864,
+      "movie": "Get Back",
+      "movie_year": "2021",
+      "other": "Let It Be"
+    }
+  },
+  {
+    "id": "6603",
+    "artist": "Screamin\\' Jay Hawkins",
+    "song": "I Put A Spell On You",
+    "album": "(single)",
+    "releaseDate": "1958",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02c8a1366f0f2073775e931aa3",
+    "genre": "a:0:{}",
+    "timeslice": "2026-12-03 09:29:44",
+    "rank": 865,
+    "additional_data": {
+      "xpn_rank": 865,
+      "movie": "Stranger Than Paradise",
+      "movie_year": "1984",
+      "other": ""
+    }
+  },
+  {
+    "id": "6602",
+    "artist": "Tim Buckley",
+    "song": "Once I Was",
+    "album": "Goodbye and Hello",
+    "releaseDate": "1967",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02c7ffb1c8fdc594efc8bc6e20",
+    "genre": "a:2:{i:0;s:9:\"folk rock\";i:1;s:4:\"folk\";}",
+    "timeslice": "2026-12-03 09:26:21",
+    "rank": 866,
+    "additional_data": {
+      "xpn_rank": 866,
+      "movie": "Coming Home",
+      "movie_year": "1978",
+      "other": ""
+    }
+  },
+  {
+    "id": "6601",
+    "artist": "Samuel E Wright",
+    "song": "Under The Sea",
+    "album": "Disney\\'s Sebastian: From The Little Mermaid",
+    "releaseDate": "1997",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e0296cb978bc45a49ad47e1a288",
+    "genre": "a:0:{}",
+    "timeslice": "2026-12-03 09:20:59",
+    "rank": 867,
+    "additional_data": {
+      "xpn_rank": 867,
+      "movie": "The Little Mermaid",
+      "movie_year": "1989",
+      "other": ""
+    }
+  },
+  {
+    "id": "6600",
+    "artist": "Prince & The Revolution",
+    "song": "The Beautiful Ones",
+    "album": "Purple Rain",
+    "releaseDate": "1984",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782",
+    "genre": "a:2:{i:0;s:4:\"funk\";i:1;s:9:\"funk rock\";}",
+    "timeslice": "2026-12-03 09:15:46",
+    "rank": 868,
+    "additional_data": {
+      "xpn_rank": 868,
+      "movie": "Purple Rain",
+      "movie_year": "1984",
+      "other": ""
+    }
+  },
+  {
+    "id": "6598",
+    "artist": "Europe",
+    "song": "The Final Countdown",
+    "album": "The Final Countdown",
+    "releaseDate": "1986",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02f5e30500f0eec7d92b159eae",
+    "genre": "a:1:{i:0;s:10:\"glam metal\";}",
+    "timeslice": "2026-12-03 09:10:22",
+    "rank": 869,
+    "additional_data": {
+      "xpn_rank": 869,
+      "movie": "Arrested Development",
+      "movie_year": "2003",
+      "other": ""
+    }
+  },
+  {
+    "id": "6599",
+    "artist": "Paul Williams",
+    "song": "The Hell of It\n",
+    "album": "Phantom of the Paradise",
+    "releaseDate": "1974",
+    "albumArt": null,
+    "genre": null,
+    "timeslice": "2026-12-03 09:05:00",
+    "rank": 870,
+    "additional_data": {
+      "xpn_rank": 870,
+      "movie": "Phantom of the Paradise",
+      "movie_year": "1974",
+      "other": ""
+    }
+  },
+  {
+    "id": "6597",
+    "artist": "Vince Guaraldi Trio",
+    "song": "Great Pumpkin Waltz",
+    "album": "It\\'s the Great Pumpkin, Charlie Brown: Music from the Soundtrack",
+    "releaseDate": "2022",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e029a0033a0a00626a5c430c74c",
+    "genre": "a:1:{i:0;s:4:\"jazz\";}",
+    "timeslice": "2026-12-03 09:00:45",
+    "rank": 871,
+    "additional_data": {
+      "xpn_rank": 871,
+      "movie": "It's the Great Pumpkin, Charlie Brown",
+      "movie_year": "1966",
+      "other": ""
+    }
+  },
+  {
+    "id": "6596",
+    "artist": "The 5.6.7.8\\'s",
+    "song": "Woo Hoo",
+    "album": "Kill Bill Vol 1 Soundtrack",
+    "releaseDate": "1996",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02498a500da664fb609a6b01d4",
+    "genre": "a:1:{i:0;s:10:\"rockabilly\";}",
+    "timeslice": "2026-12-03 08:58:06",
+    "rank": 872,
+    "additional_data": {
+      "xpn_rank": 872,
+      "movie": "Kill Bill: Volume 1",
+      "movie_year": "2003",
+      "other": ""
+    }
+  },
+  {
+    "id": "6595",
+    "artist": "Talking Heads",
+    "song": "Wild Wild Life",
+    "album": "True Stories",
+    "releaseDate": "1986",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e021a3e557815db12d57d385dd8",
+    "genre": "a:2:{i:0;s:8:\"new wave\";i:1;s:9:\"post-punk\";}",
+    "timeslice": "2026-12-03 08:54:12",
+    "rank": 873,
+    "additional_data": {
+      "xpn_rank": 873,
+      "movie": "True Stories",
+      "movie_year": "1986",
+      "other": ""
+    }
+  },
+  {
+    "id": "6594",
+    "artist": "Danny Elfman",
+    "song": "The Batman Theme",
+    "album": "Batman Returns Soundtrack",
+    "releaseDate": "1989",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02f5ee870e082d6f11d000554e",
+    "genre": "a:2:{i:0;s:10:\"soundtrack\";i:1;s:5:\"score\";}",
+    "timeslice": "2026-12-03 08:51:29",
+    "rank": 874,
+    "additional_data": {
+      "xpn_rank": 874,
+      "movie": "Batman (1989)",
+      "movie_year": "1989",
+      "other": ""
+    }
+  },
+  {
+    "id": "6592",
+    "artist": "John Powell",
+    "song": "Test Drive",
+    "album": "How to Train Your Dragon: Music from the Motion Picture",
+    "releaseDate": "2010",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02164edf20ddc765dff82d95cd",
+    "genre": "a:2:{i:0;s:10:\"soundtrack\";i:1;s:5:\"score\";}",
+    "timeslice": "2026-12-03 08:45:05",
+    "rank": 875,
+    "additional_data": {
+      "xpn_rank": 875,
+      "movie": "How to Train Your Dragon",
+      "movie_year": "2010",
+      "other": ""
+    }
+  },
+  {
+    "id": "6591",
+    "artist": "Bruce Channel",
+    "song": "Hey! Baby",
+    "album": "Hey! Baby",
+    "releaseDate": "1961",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e0281f3784ec48ecc18f120508d",
+    "genre": "a:0:{}",
+    "timeslice": "2026-12-03 08:42:48",
+    "rank": 876,
+    "additional_data": {
+      "xpn_rank": 876,
+      "movie": "Dirty Dancing",
+      "movie_year": "1987",
+      "other": ""
+    }
+  },
+  {
+    "id": "6590",
+    "artist": "The Brady Bunch",
+    "song": "It\\'s A Sunshine Day",
+    "album": "The Brady Bunch Sings",
+    "releaseDate": "1972",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02654ba4694358808f273eb064",
+    "genre": "a:1:{i:0;s:13:\"bubblegum pop\";}",
+    "timeslice": "2026-12-03 08:40:17",
+    "rank": 877,
+    "additional_data": {
+      "xpn_rank": 877,
+      "movie": "The Brady Bunch",
+      "movie_year": "1969",
+      "other": ""
+    }
+  },
+  {
+    "id": "6589",
+    "artist": "Roxette",
+    "song": "It Must Have Been Love",
+    "album": "Pretty Woman (soundtrack)",
+    "releaseDate": "1990",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e028c807d82d5aaacbba96a487b",
+    "genre": "a:1:{i:0;s:11:\"swedish pop\";}",
+    "timeslice": "2026-12-03 08:34:08",
+    "rank": 878,
+    "additional_data": {
+      "xpn_rank": 878,
+      "movie": "Pretty Woman",
+      "movie_year": "1990",
+      "other": ""
+    }
+  },
+  {
+    "id": "6588",
+    "artist": "Red Hot Chili Peppers",
+    "song": "Soul To Squeeze",
+    "album": "Coneheads: Music From The Motion Picture Soundtrack",
+    "releaseDate": "2003",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e025590b4ee88187cb06a5b102d",
+    "genre": "a:3:{i:0;s:9:\"funk rock\";i:1;s:16:\"alternative rock\";i:2;s:4:\"rock\";}",
+    "timeslice": "2026-12-03 08:29:21",
+    "rank": 879,
+    "additional_data": {
+      "xpn_rank": 879,
+      "movie": "Coneheads",
+      "movie_year": "1993",
+      "other": ""
+    }
+  },
+  {
+    "id": "6586",
+    "artist": "Seu Jorge",
+    "song": "Rebel Rebel",
+    "album": "The Life Aquatic Soundtrack",
+    "releaseDate": "2004",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02769806907c94f115020e0100",
+    "genre": "a:3:{i:0;s:3:\"mpb\";i:1;s:5:\"samba\";i:2;s:6:\"pagode\";}",
+    "timeslice": "2026-12-03 08:19:55",
+    "rank": 880,
+    "additional_data": {
+      "xpn_rank": 880,
+      "movie": "NBA on NBC",
+      "movie_year": "1990",
+      "other": ""
+    }
+  },
+  {
+    "id": "6585",
+    "artist": "Roberta Flack",
+    "song": "The First Time Ever I Saw Your Face",
+    "album": "First Take",
+    "releaseDate": "1969",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02685f8851f3be611c386c7cc0",
+    "genre": "a:2:{i:0;s:15:\"adult standards\";i:1;s:12:\"classic soul\";}",
+    "timeslice": "2026-12-03 08:13:41",
+    "rank": 881,
+    "additional_data": {
+      "xpn_rank": 881,
+      "movie": "The Life Aquatic with Steve Zissou",
+      "movie_year": "2004",
+      "other": ""
+    }
+  },
+  {
+    "id": "6584",
+    "artist": "The Five Blobs",
+    "song": "The Blob",
+    "album": "Family Scarytime Classics",
+    "releaseDate": "",
+    "albumArt": "",
+    "genre": "a:1:{i:0;s:9:\"nightcore\";}",
+    "timeslice": "2026-12-03 08:10:32",
+    "rank": 882,
+    "additional_data": {
+      "xpn_rank": 882,
+      "movie": "Play Misty for Me",
+      "movie_year": "1971",
+      "other": ""
+    }
+  },
+  {
+    "id": "6583",
+    "artist": "Glenn Frey",
+    "song": "You Belong To The City",
+    "album": "Miami Vice (soundtrack)",
+    "releaseDate": "2018",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e0221b1e09b108ad50b72b841c9",
+    "genre": "a:0:{}",
+    "timeslice": "2026-12-03 08:04:19",
+    "rank": 883,
+    "additional_data": {
+      "xpn_rank": 883,
+      "movie": "The Blob",
+      "movie_year": "1958",
+      "other": ""
+    }
+  },
+  {
+    "id": "6582",
+    "artist": "Peter Fernandez",
+    "song": "Go Speed Racer!",
+    "album": "single",
+    "releaseDate": "2026",
+    "albumArt": "https://i.scdn.co/image/ab67616d00001e02feb70eabed8b753df965fa85",
+    "genre": "a:0:{}",
+    "timeslice": "2026-12-03 08:02:53",
+    "rank": 884,
+    "additional_data": {
+      "xpn_rank": 884,
+      "movie": "Miami Vice",
+      "movie_year": "1984",
+      "other": ""
+    }
+  },
+  {
+    "id": "6593",
+    "artist": "John Tesh",
+    "song": "Roundball Rock",
+    "album": "Live at Red Rocks",
+    "releaseDate": "1995",
+    "albumArt": null,
+    "genre": null,
+    "timeslice": "2026-12-03 08:00:00",
+    "rank": 885,
+    "additional_data": {
+      "xpn_rank": 885,
+      "movie": "Speed Racer",
+      "movie_year": "1967",
+      "other": ""
+    }
+  }
+]
+
