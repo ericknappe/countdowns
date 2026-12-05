@@ -64,6 +64,41 @@
       font-size: 13px;
     }
 
+    #panel-picker-wrap { display: none; }
+
+    @media (max-width: 650px) {
+      #controls {
+        flex-direction: column;
+        align-items: center;
+        padding: 4px 10px 8px;
+      }
+      #controls-inner { border-radius: 999px; }
+      #panel-picker-wrap {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        max-width: 720px;
+        width: 100%;
+        padding: 4px 8px 0;
+      }
+      #panel-picker-wrap label {
+        white-space: nowrap;
+        font-size: 13px;
+        color: #eee;
+      }
+      #panel-picker {
+        flex: 1;
+        min-width: 0;
+        min-height: 36px;
+        padding: 5px 12px;
+        border: 1px solid #444;
+        border-radius: 999px;
+        background: #222;
+        color: #eee;
+        font: inherit;
+      }
+    }
+
     /* Finger-friendly slider */
     #frameSlider {
       flex: 1;
@@ -130,6 +165,10 @@
     .cell.is-expanded { grid-row: span 8; }
     .cell.is-collapsed { grid-row: span 1; padding-bottom: 0; }
     .cell.is-collapsed .cell-header { margin-bottom: 0; }
+    .cell.hash-highlight {
+      border-color: #ffd54a;
+      box-shadow: 0 0 0 2px rgba(255, 213, 74, 0.45), 0 0 18px rgba(255, 213, 74, 0.2);
+    }
 
     .cell-header {
       display: flex;
@@ -541,6 +580,12 @@
       <label for="frameSlider">Song number:</label>
       <input type="range" id="frameSlider" min="0" max="0" value="0" step="1" />
       <div id="frameLabel">0</div>
+    </div>
+    <div id="panel-picker-wrap">
+      <label for="panel-picker">Panel:</label>
+      <select id="panel-picker" aria-label="Choose a dashboard panel">
+        <option value="">Choose a panel…</option>
+      </select>
     </div>
   </div>
 
@@ -1273,6 +1318,9 @@ function applyModeSpec(spec) {
   showPanel("coverYears", PANEL.coverYears);
   showPanel("movies", PANEL.movies);
   showPanel("movieYears", PANEL.movieYears);
+
+  if (typeof refreshPanelPicker === "function") refreshPanelPicker();
+  if (typeof applyPanelHash === "function") applyPanelHash();
 
   renderSongListTableHeader(spec.songListColumns || ["Rank","Song","Artist","Original"]);
 }
@@ -2506,8 +2554,18 @@ function applyMobileDefaults() {
   var w = window.innerWidth || 9999;
   if (w > 650) return;
 
-  // Show only Current Song (cell2) and Next 10 Songs (cell9) by default
+  // Show Current Song and Last 10 by default. A shared panel link replaces Last 10
+  // in the two expanded slots so the linked panel and Current Song are immediately visible.
   var show = {"panel-current-song": true, "panel-results": true};
+  var linkedPanelId = "";
+  try {
+    linkedPanelId = decodeURIComponent((window.location.hash || "").slice(1));
+  } catch (err) { /* Ignore malformed URL fragments. */ }
+  var linkedPanel = linkedPanelId ? document.getElementById(linkedPanelId) : null;
+  if (linkedPanel && linkedPanel.classList.contains("draggable-cell")) {
+    show = {"panel-current-song": true};
+    show[linkedPanelId] = true;
+  }
   var cells = document.querySelectorAll(".cell");
   for (var i=0; i<cells.length; i++) {
     var cell = cells[i];
@@ -2518,14 +2576,107 @@ function applyMobileDefaults() {
 
     if (show[cell.id]) {
       body.classList.remove("is-hidden");
+      cell.classList.remove("is-collapsed");
+      cell.classList.add("is-expanded");
       if (btn) btn.textContent = "Hide";
     } else {
       cell.classList.add("is-collapsed");
+      cell.classList.remove("is-expanded");
       if (btn) btn.textContent = "Show";
     }
   }
 }
 window.addEventListener("load", applyMobileDefaults);
+
+/* ===================== Shareable panel links ===================== */
+var dashboardForPanelLinks = document.getElementById("dashboard");
+var originalDashboardOrder = dashboardForPanelLinks
+  ? Array.prototype.slice.call(dashboardForPanelLinks.children)
+  : [];
+
+function refreshPanelPicker() {
+  var picker = document.getElementById("panel-picker");
+  if (!picker || !dashboardForPanelLinks) return;
+
+  var selectedId = "";
+  try {
+    selectedId = decodeURIComponent((window.location.hash || "").slice(1));
+  } catch (err) { /* Ignore malformed URL fragments. */ }
+
+  picker.innerHTML = "";
+  var placeholder = document.createElement("option");
+  placeholder.value = "";
+  placeholder.textContent = "Choose a panel…";
+  picker.appendChild(placeholder);
+
+  dashboardForPanelLinks.querySelectorAll(".draggable-cell").forEach(function(panel) {
+    if (panel.id === "panel-current-song" || window.getComputedStyle(panel).display === "none") return;
+    var title = panel.querySelector(".cell-title");
+    if (!title) return;
+    var option = document.createElement("option");
+    option.value = panel.id;
+    option.textContent = title.textContent.trim();
+    picker.appendChild(option);
+  });
+
+  picker.value = selectedId;
+}
+
+function applyPanelHash() {
+  if (!dashboardForPanelLinks) return;
+
+  dashboardForPanelLinks.querySelectorAll(".hash-highlight").forEach(function(cell) {
+    cell.classList.remove("hash-highlight");
+  });
+
+  var panelId = "";
+  try {
+    panelId = decodeURIComponent((window.location.hash || "").slice(1));
+  } catch (err) { /* Ignore malformed URL fragments. */ }
+
+  var panel = panelId ? document.getElementById(panelId) : null;
+  if (!panel || !panel.classList.contains("draggable-cell") || panel.parentElement !== dashboardForPanelLinks || window.getComputedStyle(panel).display === "none") {
+    originalDashboardOrder.forEach(function(cell) { dashboardForPanelLinks.appendChild(cell); });
+    var picker = document.getElementById("panel-picker");
+    if (picker) picker.value = "";
+    applyMobileDefaults();
+    return;
+  }
+
+  var currentSong = document.getElementById("panel-current-song");
+  if (panel !== currentSong) {
+    dashboardForPanelLinks.insertBefore(panel, dashboardForPanelLinks.firstElementChild);
+    if (currentSong) dashboardForPanelLinks.insertBefore(currentSong, panel.nextElementSibling);
+  }
+
+  panel.classList.remove("is-collapsed");
+  panel.classList.add("is-expanded", "hash-highlight");
+  var body = panel.querySelector(".cell-body");
+  var toggle = panel.querySelector(".cell-toggle");
+  if (body) body.classList.remove("is-hidden");
+  if (toggle) toggle.textContent = "Hide";
+  var panelPicker = document.getElementById("panel-picker");
+  if (panelPicker) panelPicker.value = panel.id;
+  applyMobileDefaults();
+
+  window.requestAnimationFrame(function() {
+    panel.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+}
+
+var panelPickerControl = document.getElementById("panel-picker");
+if (panelPickerControl) {
+  panelPickerControl.addEventListener("change", function() {
+    if (panelPickerControl.value) {
+      window.location.hash = encodeURIComponent(panelPickerControl.value);
+    } else {
+      window.location.hash = "";
+    }
+  });
+}
+
+window.addEventListener("load", applyPanelHash);
+window.addEventListener("hashchange", applyPanelHash);
 
 /* ===================== Device class (phone vs tablet) ===================== */
 function applyResponsiveDeviceClass() {
