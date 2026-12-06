@@ -4,7 +4,7 @@ A static dashboard adapted from the repository's single-file countdown engine. T
 
 ## Data files
 
-- `data/cd2026.json` is the poller's source snapshot. It currently contains the provided initial sample (ranks 820–885); the first successful scheduled poll replaces it with the current XPN JSON.
+- `data/cd2026.json` is the countdown snapshot. The checked-in file is the starting sample; the Mac poller replaces it only when the fetched XPN data changes and then commits/pushes that file.
 - `data/media-links.json` contains optional Spotify, Apple Music, Deezer, and Bandcamp links keyed by the source song `id`. The poller never changes this file.
 - `data/media-links.example.json` shows the sidecar format. Its IDs and provider links are placeholders, not playable links.
 
@@ -37,11 +37,27 @@ Each sidecar entry is sparse: include only provider fields you have. For example
 
 ## Polling and open dashboards
 
-The workflow at the repository root (`.github/workflows/poll-greatest-movie-songs.yml`) polls XPN every five minutes from 8:00 a.m. through 7:55 p.m. `America/New_York` time. It writes and commits `data/cd2026.json` only when the response changes. It leaves `media-links.json` untouched. The `t` query value is refreshed using Unix minutes; the supplied `t=29939417` matches the minute of the URL's capture time.
+A macOS LaunchAgent runs `scripts/poll_countdown_macos.py` every five minutes. The script makes requests only from 8 a.m. through 7:59 p.m. `America/New_York` time. It checks the source JSON, compares it with `data/cd2026.json`, and commits/pushes only when the contents change. It stages no other file and leaves `media-links.json` untouched. The Mac must be logged in, awake, and online.
 
-An open dashboard checks the published JSON snapshot and link sidecar every five minutes during the same Eastern-time window. When data changes, it names newly added ranks and offers a **Reload dashboard** button. Reloading preserves the selected rank when it is still present. The browser does not poll XPN directly.
+The local push uses the owner's GitHub SSH credential and triggers the existing branch-based GitHub Pages publishing setup. Do not switch Pages to GitHub Actions for this polling method, and do not run the unneeded GitHub Actions poller at the same time.
 
-GitHub Actions scheduled jobs can be delayed. The poller checks the active time window again before fetching, so a delayed scheduled run after 8:00 p.m. is skipped. Scheduled workflow files must be on the repository's default branch, and the workflow needs permission to commit contents.
+Open dashboards check the published JSON snapshot and link sidecar every five minutes during the same Eastern-time window. When data changes, they name newly added ranks and offer a **Reload dashboard** button. Reloading preserves the selected rank when it is still present. Browsers do not poll WXPN directly.
+
+GitHub Pages branch publishing can take time to appear. The poller checks the active time window before fetching, so LaunchAgent's idle runs outside the window make no network request.
+
+## Share a specific panel
+
+Add a panel's HTML ID as the URL fragment to bring that panel to the top, expand it, and highlight it. On mobile, it becomes the first panel and **Current Song** moves to second:
+
+```text
+https://ericknappe.github.io/countdowns/greatest-movies-and-tv-songs/#panel-movies
+```
+
+Other panel IDs include `panel-movie-years`, `panel-artists`, `panel-years`, and `panel-genres`. The normal layout is used when there is no valid panel fragment.
+
+On phones, the **Panel** picker below the song slider provides the same navigation without requiring someone to know the panel IDs. Choosing a panel also updates the URL, so the selected view can be shared.
+
+See `MAC_POLLING.md` for installation, logs, and rollback.
 
 ## Run locally
 
@@ -51,10 +67,10 @@ From the repository root, start a static server:
 python3 -m http.server
 ```
 
-Open `/greatest-movie-songs/` in a browser. The dashboard fetches JSON files, so do not open it with `file://`.
+Open `/greatest-movies-and-tv-songs/` in a browser. The dashboard fetches JSON files, so do not open it with `file://`.
 
 To run the poller manually:
 
 ```bash
-python3 greatest-movie-songs/scripts/poll_countdown.py
+python3 greatest-movies-and-tv-songs/scripts/poll_countdown.py
 ```

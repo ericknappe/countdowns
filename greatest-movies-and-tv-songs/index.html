@@ -2622,6 +2622,10 @@ function refreshPanelPicker() {
   picker.value = selectedId;
 }
 
+// The countdown boot runs before this script block, so applyModeSpec's first
+// refresh call cannot see this function. Populate now using the applied mode.
+refreshPanelPicker();
+
 function applyPanelHash() {
   if (!dashboardForPanelLinks) return;
 
