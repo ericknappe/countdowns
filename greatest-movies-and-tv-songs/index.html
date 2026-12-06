@@ -66,7 +66,7 @@
 
     #panel-picker-wrap { display: none; }
 
-    @media (max-width: 650px) {
+    @media (max-width: 1200px), (pointer: coarse) {
       #controls {
         flex-direction: column;
         align-items: center;
@@ -1425,7 +1425,7 @@ const filterState = (function(){
   }
 
   function allowedNow() {
-    return effectiveColumns() >= 3;
+    return effectiveColumns() >= 2;
   }
 
   function enabled(spec) {

@@ -58,7 +58,7 @@ https://ericknappe.github.io/countdowns/greatest-movies-and-tv-songs/#panel-movi
 
 Other panel IDs include `panel-movie-years`, `panel-artists`, `panel-years`, and `panel-genres`. The normal layout is used when there is no valid panel fragment.
 
-On phones, the **Panel** picker below the song slider provides the same navigation without requiring someone to know the panel IDs. Choosing a panel also updates the URL, so the selected view can be shared.
+On touch devices and narrower layouts, the **Panel** picker below the song slider provides the same navigation without requiring someone to know the panel IDs. Choosing a panel also updates the URL, so the selected view can be shared.
 
 See `MAC_POLLING.md` for installation, logs, and rollback.
 
