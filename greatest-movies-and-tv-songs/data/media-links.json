@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T07:13:53Z",
+  "updated_at": "2026-12-06T15:23:08Z",
   "tracks": {
     "7263": {
       "youtube": {
@@ -2130,7 +2130,13 @@
     },
     "6895": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Yvonne+Elliman+I+Don%5C%27t+Know+How+to+Love+Him+Jesus+Christ+Superstar"
+        "search_url": "https://www.youtube.com/results?search_query=Yvonne+Elliman+I+Don%5C%27t+Know+How+to+Love+Him+Jesus+Christ+Superstar",
+        "video_id": "cfrRxZRhmXo",
+        "url": "https://www.youtube.com/watch?v=cfrRxZRhmXo",
+        "embed_src": "https://www.youtube.com/embed/cfrRxZRhmXo",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Movieclips scene from Jesus Christ Superstar with Yvonne Elliman singing the listed song"
       }
     },
     "6894": {
@@ -2150,7 +2156,13 @@
     },
     "6893": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Donovan+Atlantis+Goodfellas"
+        "search_url": "https://www.youtube.com/results?search_query=Donovan+Atlantis+Goodfellas",
+        "video_id": "SAMYGzwUTK4",
+        "url": "https://www.youtube.com/watch?v=SAMYGzwUTK4",
+        "embed_src": "https://www.youtube.com/embed/SAMYGzwUTK4",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Donovan official audio for the exact recording"
       },
       "spotify": {
         "id": "0kcEK7YuNNfE7jiTnXS1cm",
@@ -2165,12 +2177,24 @@
     },
     "6892": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Prince+%26+The+Revolution+Take+Me+With+U+Purple+Rain"
+        "search_url": "https://www.youtube.com/results?search_query=Prince+%26+The+Revolution+Take+Me+With+U+Purple+Rain",
+        "video_id": "c80mYF6dR7s",
+        "url": "https://www.youtube.com/watch?v=c80mYF6dR7s",
+        "embed_src": "https://www.youtube.com/embed/c80mYF6dR7s",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Prince official 1985 live performance of Take Me with U"
       }
     },
     "6891": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Remy+Zero+Save+Me+Smallville"
+        "search_url": "https://www.youtube.com/results?search_query=Remy+Zero+Save+Me+Smallville",
+        "video_id": "RYQtT122Ep4",
+        "url": "https://www.youtube.com/watch?v=RYQtT122Ep4",
+        "embed_src": "https://www.youtube.com/embed/RYQtT122Ep4",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Remy Zero Save Me Smallville music video"
       },
       "spotify": {
         "id": "4pkFvX3AkuiSGPkv8gMlks",
@@ -2185,17 +2209,35 @@
     },
     "6890": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Dhani+Harrison%2C+Jeff+Lynne%2C+Prince%2C+Steve+Winwood%2C+%26+Tom+Petty+While+My+Guitar+Gently+Weeps+%28live%29+2004+Rock+and+Roll+Hall+of+Fame"
+        "search_url": "https://www.youtube.com/results?search_query=Dhani+Harrison%2C+Jeff+Lynne%2C+Prince%2C+Steve+Winwood%2C+%26+Tom+Petty+While+My+Guitar+Gently+Weeps+%28live%29+2004+Rock+and+Roll+Hall+of+Fame",
+        "video_id": "6SFNW5F8K9Y",
+        "url": "https://www.youtube.com/watch?v=6SFNW5F8K9Y",
+        "embed_src": "https://www.youtube.com/embed/6SFNW5F8K9Y",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official Rock Hall 2004 induction performance of the listed live song"
       }
     },
     "6889": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Yvonne+Elliman+If+I+Can%5C%27t+Have+You+Saturday+Night+Fever"
+        "search_url": "https://www.youtube.com/results?search_query=Yvonne+Elliman+If+I+Can%5C%27t+Have+You+Saturday+Night+Fever",
+        "video_id": "hPaUrBvFZp4",
+        "url": "https://www.youtube.com/watch?v=hPaUrBvFZp4",
+        "embed_src": "https://www.youtube.com/embed/hPaUrBvFZp4",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Saturday Night Fever movie clip for If I Can’t Have You"
       }
     },
     "6888": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Jack+Johnson+Upside+Down+Curious+George"
+        "search_url": "https://www.youtube.com/results?search_query=Jack+Johnson+Upside+Down+Curious+George",
+        "video_id": "4yYFj8N8-nk",
+        "url": "https://www.youtube.com/watch?v=4yYFj8N8-nk",
+        "embed_src": "https://www.youtube.com/embed/4yYFj8N8-nk",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Curious George production clip featuring Upside Down"
       },
       "spotify": {
         "id": "3YOigAKOgFTQuLjF9MBmd3",
@@ -2210,7 +2252,13 @@
     },
     "6887": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Edwyn+Collins+A+Girl+Like+You+Empire+Records"
+        "search_url": "https://www.youtube.com/results?search_query=Edwyn+Collins+A+Girl+Like+You+Empire+Records",
+        "video_id": "6oqJ0JpMj6I",
+        "url": "https://www.youtube.com/watch?v=6oqJ0JpMj6I",
+        "embed_src": "https://www.youtube.com/embed/6oqJ0JpMj6I",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Edwyn Collins official video for A Girl Like You"
       },
       "spotify": {
         "id": "0MteK167vtyb6hoJNC3Uz3",
@@ -2225,7 +2273,13 @@
     },
     "6886": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Tom+Petty+Free+Fallin%5C%27+Jerry+Maguire"
+        "search_url": "https://www.youtube.com/results?search_query=Tom+Petty+Free+Fallin%5C%27+Jerry+Maguire",
+        "video_id": "1lWJXDG2i0A",
+        "url": "https://www.youtube.com/watch?v=1lWJXDG2i0A",
+        "embed_src": "https://www.youtube.com/embed/1lWJXDG2i0A",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Tom Petty and the Heartbreakers official video for Free Fallin’"
       },
       "spotify": {
         "id": "5tVA6TkbaAH9QMITTQRrNv",
@@ -2255,7 +2309,13 @@
     },
     "6884": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Counting+Crows+A+Long+December+Teenage+Sex+and+Death+at+Camp+Miasma"
+        "search_url": "https://www.youtube.com/results?search_query=Counting+Crows+A+Long+December+Teenage+Sex+and+Death+at+Camp+Miasma",
+        "video_id": "vbnHaRNlW_k",
+        "url": "https://www.youtube.com/watch?v=vbnHaRNlW_k",
+        "embed_src": "https://www.youtube.com/embed/vbnHaRNlW_k",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Camp Miasma production promo candidate for A Long December"
       },
       "spotify": {
         "id": "1tjKIXd7DYNklhVSgBxREi",
@@ -2270,7 +2330,13 @@
     },
     "6883": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Ryuichi+Sakamoto+Merry+Christmas+Mr.+Lawrence+Merry+Christmas+Mr.+Lawrence"
+        "search_url": "https://www.youtube.com/results?search_query=Ryuichi+Sakamoto+Merry+Christmas+Mr.+Lawrence+Merry+Christmas+Mr.+Lawrence",
+        "video_id": "jElCDsfptVU",
+        "url": "https://www.youtube.com/watch?v=jElCDsfptVU",
+        "embed_src": "https://www.youtube.com/embed/jElCDsfptVU",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Sony Soundtracks VEVO recording from Merry Christmas, Mr. Lawrence"
       },
       "spotify": {
         "id": "4NFIUZzAAJ5cvw6WurI9Kl",
@@ -2290,7 +2356,13 @@
     },
     "6881": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Nancy+Sinatra+These+Boots+Are+Made+For+Walkin%5C%27+Full+Metal+Jacket"
+        "search_url": "https://www.youtube.com/results?search_query=Nancy+Sinatra+These+Boots+Are+Made+For+Walkin%5C%27+Full+Metal+Jacket",
+        "video_id": "9Qp_SrTgBBs",
+        "url": "https://www.youtube.com/watch?v=9Qp_SrTgBBs",
+        "embed_src": "https://www.youtube.com/embed/9Qp_SrTgBBs",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Nancy Sinatra official video for These Boots Are Made for Walkin’"
       },
       "spotify": {
         "id": "2PneNdtypG6XcgmWmGd9FI",
@@ -2300,7 +2372,13 @@
     },
     "6880": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Joe+Hisaishi+Merry-Go-Round+of+Life+Howl%27s+Moving+Castle"
+        "search_url": "https://www.youtube.com/results?search_query=Joe+Hisaishi+Merry-Go-Round+of+Life+Howl%27s+Moving+Castle",
+        "video_id": "2pQKqQ9sG50",
+        "url": "https://www.youtube.com/watch?v=2pQKqQ9sG50",
+        "embed_src": "https://www.youtube.com/embed/2pQKqQ9sG50",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Joe Hisaishi video for Merry-Go-Round of Life from Howl’s Moving Castle"
       }
     },
     "6719": {
@@ -2325,7 +2403,13 @@
     },
     "6717": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Elton+John+Friends+Friends+%281971+film%29"
+        "search_url": "https://www.youtube.com/results?search_query=Elton+John+Friends+Friends+%281971+film%29",
+        "video_id": "sOkFdue_XLU",
+        "url": "https://www.youtube.com/watch?v=sOkFdue_XLU",
+        "embed_src": "https://www.youtube.com/embed/sOkFdue_XLU",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Elton John Friends movie version"
       },
       "spotify": {
         "id": "0v76A4FVc6OYkhwJXA3xVc",
@@ -2335,12 +2419,24 @@
     },
     "6716": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Liza+Minelli+New+York%2C+New+York+New+York%2C+New+York"
+        "search_url": "https://www.youtube.com/results?search_query=Liza+Minelli+New+York%2C+New+York+New+York%2C+New+York",
+        "video_id": "RWEBTJdAWdI",
+        "url": "https://www.youtube.com/watch?v=RWEBTJdAWdI",
+        "embed_src": "https://www.youtube.com/embed/RWEBTJdAWdI",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "New York, New York film clip featuring Liza Minnelli"
       }
     },
     "6715": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+English+Beat+Mirror+in+the+Bathroom+Grosse+Pointe+Blank"
+        "search_url": "https://www.youtube.com/results?search_query=The+English+Beat+Mirror+in+the+Bathroom+Grosse+Pointe+Blank",
+        "video_id": "O3PwyGIZxX8",
+        "url": "https://www.youtube.com/watch?v=O3PwyGIZxX8",
+        "embed_src": "https://www.youtube.com/embed/O3PwyGIZxX8",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "The English Beat official video for Mirror in the Bathroom"
       },
       "spotify": {
         "id": "3XggELqP0NoiOxhMDhSWBp",
@@ -2350,7 +2446,13 @@
     },
     "6714": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Yoko+Takahashi+A+Cruel+Angel%5C%27s+Thesis+Neon+Genesis+Evangelion"
+        "search_url": "https://www.youtube.com/results?search_query=Yoko+Takahashi+A+Cruel+Angel%5C%27s+Thesis+Neon+Genesis+Evangelion",
+        "video_id": "Bk7aFeWWmhU",
+        "url": "https://www.youtube.com/watch?v=Bk7aFeWWmhU",
+        "embed_src": "https://www.youtube.com/embed/Bk7aFeWWmhU",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Neon Genesis Evangelion opening sequence with A Cruel Angel’s Thesis"
       }
     },
     "6713": {
@@ -2360,7 +2462,13 @@
     },
     "6712": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Donna+Summer+Last+Dance+Thank+God+It%27s+Friday"
+        "search_url": "https://www.youtube.com/results?search_query=Donna+Summer+Last+Dance+Thank+God+It%27s+Friday",
+        "video_id": "lrgomCRi9k4",
+        "url": "https://www.youtube.com/watch?v=lrgomCRi9k4",
+        "embed_src": "https://www.youtube.com/embed/lrgomCRi9k4",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Thank God It’s Friday movie clip for Last Dance"
       },
       "spotify": {
         "id": "5fKTkCOpnyJko7jZqpbJnX",
@@ -2370,7 +2478,13 @@
     },
     "6711": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Prince+Batdance+Batman+%281989%29"
+        "search_url": "https://www.youtube.com/results?search_query=Prince+Batdance+Batman+%281989%29",
+        "video_id": "ulOLYnOthIw",
+        "url": "https://www.youtube.com/watch?v=ulOLYnOthIw",
+        "embed_src": "https://www.youtube.com/embed/ulOLYnOthIw",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Prince official music video for Batdance"
       },
       "spotify": {
         "id": "4DbUk1qwcz9KKcUY4t8f8u",
@@ -2410,7 +2524,13 @@
     },
     "6706": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Paul+Simon+Father+And+Daughter+The+Wild+Thornberrys+Movie"
+        "search_url": "https://www.youtube.com/results?search_query=Paul+Simon+Father+And+Daughter+The+Wild+Thornberrys+Movie",
+        "video_id": "SpDx6Uky0kc",
+        "url": "https://www.youtube.com/watch?v=SpDx6Uky0kc",
+        "embed_src": "https://www.youtube.com/embed/SpDx6Uky0kc",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Paul Simon official live performance of Father and Daughter"
       },
       "spotify": {
         "id": "4aU1zq0W9Ftg1UAQSj4aHN",
@@ -2425,7 +2545,13 @@
     },
     "6705": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Ewan+McGregor+%26+Nicole+Kidman+Come+What+May+Moulin+Rouge"
+        "search_url": "https://www.youtube.com/results?search_query=Ewan+McGregor+%26+Nicole+Kidman+Come+What+May+Moulin+Rouge",
+        "video_id": "F8dW1ddAC_4",
+        "url": "https://www.youtube.com/watch?v=F8dW1ddAC_4",
+        "embed_src": "https://www.youtube.com/embed/F8dW1ddAC_4",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Movieclips scene from Moulin Rouge featuring Come What May"
       },
       "spotify": {
         "id": "4BL3kmGv1JrDrH5IISMKey",
@@ -2435,12 +2561,24 @@
     },
     "6704": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Irving+Szathmary+Theme+for+Get+Smart%21+Get+Smart"
+        "search_url": "https://www.youtube.com/results?search_query=Irving+Szathmary+Theme+for+Get+Smart%21+Get+Smart",
+        "video_id": "KQMmqGU7OFw",
+        "url": "https://www.youtube.com/watch?v=KQMmqGU7OFw",
+        "embed_src": "https://www.youtube.com/embed/KQMmqGU7OFw",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Get Smart opening and closing credits with the theme"
       }
     },
     "6703": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Ryan+Gosling+and+Emma+Stone+City+Of+Stars+La+La+Land"
+        "search_url": "https://www.youtube.com/results?search_query=Ryan+Gosling+and+Emma+Stone+City+Of+Stars+La+La+Land",
+        "video_id": "cZAw8qxn0ZE",
+        "url": "https://www.youtube.com/watch?v=cZAw8qxn0ZE",
+        "embed_src": "https://www.youtube.com/embed/cZAw8qxn0ZE",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official La La Land clip for City of Stars"
       },
       "applemusic": {
         "id": "1440864172",
@@ -2450,7 +2588,13 @@
     },
     "6702": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Judy+Garland+The+Trolley+Song+Meet+Me+in+St.+Louis"
+        "search_url": "https://www.youtube.com/results?search_query=Judy+Garland+The+Trolley+Song+Meet+Me+in+St.+Louis",
+        "video_id": "OL3EIVwZ60w",
+        "url": "https://www.youtube.com/watch?v=OL3EIVwZ60w",
+        "embed_src": "https://www.youtube.com/embed/OL3EIVwZ60w",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Warner Classics movie performance of The Trolley Song"
       },
       "spotify": {
         "id": "4vrjAkoiH5ec02zW6qZooM",
@@ -2465,17 +2609,35 @@
     },
     "6700": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Haddaway+What+Is+Love%3F+A+Night+at+the+Roxbury"
+        "search_url": "https://www.youtube.com/results?search_query=Haddaway+What+Is+Love%3F+A+Night+at+the+Roxbury",
+        "video_id": "JRVfysTXhNA",
+        "url": "https://www.youtube.com/watch?v=JRVfysTXhNA",
+        "embed_src": "https://www.youtube.com/embed/JRVfysTXhNA",
+        "type": "video",
+        "source": "user_supplied",
+        "review_note": "User-supplied YouTube link for rank 768"
       }
     },
     "6699": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=David+Rose+Bonanza+Theme+Bonanza"
+        "search_url": "https://www.youtube.com/results?search_query=David+Rose+Bonanza+Theme+Bonanza",
+        "video_id": "mjdRgBAY278",
+        "url": "https://www.youtube.com/watch?v=mjdRgBAY278",
+        "embed_src": "https://www.youtube.com/embed/mjdRgBAY278",
+        "type": "video",
+        "source": "user_supplied",
+        "review_note": "User-supplied YouTube link for rank 769"
       }
     },
     "6698": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Laurie+Johnson+The+Avengers+Theme+The+Avengers+%281965%29"
+        "search_url": "https://www.youtube.com/results?search_query=Laurie+Johnson+The+Avengers+Theme+The+Avengers+%281965%29",
+        "video_id": "C-O9YR68Vvw",
+        "url": "https://www.youtube.com/watch?v=C-O9YR68Vvw",
+        "embed_src": "https://www.youtube.com/embed/C-O9YR68Vvw",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "ABC TV Avengers opening with Laurie Johnson’s theme"
       },
       "spotify": {
         "id": "1DawlclygSCIJYRqG3v5X6",
@@ -2505,7 +2667,13 @@
     },
     "6696": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=George+Harrison+Beware+Of+Darkness+Weapons"
+        "search_url": "https://www.youtube.com/results?search_query=George+Harrison+Beware+Of+Darkness+Weapons",
+        "video_id": "7wqio7YRUz0",
+        "url": "https://www.youtube.com/watch?v=7wqio7YRUz0",
+        "embed_src": "https://www.youtube.com/embed/7wqio7YRUz0",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Weapons opening scene with George Harrison’s Beware of Darkness"
       },
       "spotify": {
         "id": "5cMxqr10aoaP0B1PY8yYTc",
@@ -2520,7 +2688,13 @@
     },
     "6695": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+Blues+Brothers+She+Caught+The+Katy+The+Blues+Brothers"
+        "search_url": "https://www.youtube.com/results?search_query=The+Blues+Brothers+She+Caught+The+Katy+The+Blues+Brothers",
+        "video_id": "rkaaUCJLBHM",
+        "url": "https://www.youtube.com/watch?v=rkaaUCJLBHM",
+        "embed_src": "https://www.youtube.com/embed/rkaaUCJLBHM",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "She Caught the Katy movie scene from The Blues Brothers"
       },
       "spotify": {
         "id": "0Xrk5qLPV212FdgjlttQLM",
@@ -2530,12 +2704,24 @@
     },
     "6694": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+Vogues+Five+O%27Clock+World+The+Drew+Carey+Show"
+        "search_url": "https://www.youtube.com/results?search_query=The+Vogues+Five+O%27Clock+World+The+Drew+Carey+Show",
+        "video_id": "vovq5vV5gMw",
+        "url": "https://www.youtube.com/watch?v=vovq5vV5gMw",
+        "embed_src": "https://www.youtube.com/embed/vovq5vV5gMw",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "The Drew Carey Show opening with Five O’Clock World"
       }
     },
     "6693": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Jack+Elliott+Night+Court+Theme+Night+Court"
+        "search_url": "https://www.youtube.com/results?search_query=Jack+Elliott+Night+Court+Theme+Night+Court",
+        "video_id": "tUltrX-ICew",
+        "url": "https://www.youtube.com/watch?v=tUltrX-ICew",
+        "embed_src": "https://www.youtube.com/embed/tUltrX-ICew",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Night Court theme intro and outro"
       }
     },
     "6692": {
@@ -2555,12 +2741,24 @@
     },
     "6690": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Focus+Hocus+Pocus+Baby+Driver"
+        "search_url": "https://www.youtube.com/results?search_query=Focus+Hocus+Pocus+Baby+Driver",
+        "video_id": "7v6NDhHlf0A",
+        "url": "https://www.youtube.com/watch?v=7v6NDhHlf0A",
+        "embed_src": "https://www.youtube.com/embed/7v6NDhHlf0A",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Focus Hocus Pocus scene from Baby Driver"
       }
     },
     "6689": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=David+Bowie+Space+Oddity+The+Secret+Life+of+Walter+Mitty"
+        "search_url": "https://www.youtube.com/results?search_query=David+Bowie+Space+Oddity+The+Secret+Life+of+Walter+Mitty",
+        "video_id": "iYYRH4apXDo",
+        "url": "https://www.youtube.com/watch?v=iYYRH4apXDo",
+        "embed_src": "https://www.youtube.com/embed/iYYRH4apXDo",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "David Bowie official video for Space Oddity"
       }
     },
     "6688": {
@@ -2570,8 +2768,9 @@
         "url": "https://www.youtube.com/watch?v=dn3j6-yQKWQ",
         "embed_src": "https://www.youtube.com/embed/dn3j6-yQKWQ",
         "type": "video",
-        "source": "musicbrainz",
-        "recording_mbid": "f48ea67e-72b5-49c0-8d39-5ff84359ef50"
+        "source": "manual_web_search_user_approved",
+        "recording_mbid": "f48ea67e-72b5-49c0-8d39-5ff84359ef50",
+        "review_note": "Nine Inch Nails video for The Perfect Drug"
       },
       "applemusic": {
         "id": "1434900919",
@@ -2581,7 +2780,13 @@
     },
     "6687": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Madonna+This+Used+to+Be+My+Playground+A+League+of+Their+Own"
+        "search_url": "https://www.youtube.com/results?search_query=Madonna+This+Used+to+Be+My+Playground+A+League+of+Their+Own",
+        "video_id": "QAjK7tX0hJs",
+        "url": "https://www.youtube.com/watch?v=QAjK7tX0hJs",
+        "embed_src": "https://www.youtube.com/embed/QAjK7tX0hJs",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Madonna movie version of This Used to Be My Playground"
       },
       "spotify": {
         "id": "637V2ymBt4Ljlbz4EmRys8",
@@ -2596,17 +2801,35 @@
     },
     "6685": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Stone+Temple+Pilots+Big+Empty+The+Crow"
+        "search_url": "https://www.youtube.com/results?search_query=Stone+Temple+Pilots+Big+Empty+The+Crow",
+        "video_id": "n24GgIwWl8w",
+        "url": "https://www.youtube.com/watch?v=n24GgIwWl8w",
+        "embed_src": "https://www.youtube.com/embed/n24GgIwWl8w",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Stone Temple Pilots video for Big Empty"
       }
     },
     "6684": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=K.+T.+Tunstall+Suddenly+I+See+The+Devil+Wears+Prada"
+        "search_url": "https://www.youtube.com/results?search_query=K.+T.+Tunstall+Suddenly+I+See+The+Devil+Wears+Prada",
+        "video_id": "Wh2AEwOtFHA",
+        "url": "https://www.youtube.com/watch?v=Wh2AEwOtFHA",
+        "embed_src": "https://www.youtube.com/embed/Wh2AEwOtFHA",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "KT Tunstall official video for Suddenly I See"
       }
     },
     "6683": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Luciano+Michelini+Frolic+Curb+Your+Enthusiasm"
+        "search_url": "https://www.youtube.com/results?search_query=Luciano+Michelini+Frolic+Curb+Your+Enthusiasm",
+        "video_id": "c-fUGBfJHCY",
+        "url": "https://www.youtube.com/watch?v=c-fUGBfJHCY",
+        "embed_src": "https://www.youtube.com/embed/c-fUGBfJHCY",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Frolic, theme from Curb Your Enthusiasm"
       },
       "applemusic": {
         "id": "1657762046",
@@ -2616,7 +2839,13 @@
     },
     "6682": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Will+Smith+Men+In+Black+Men+in+Black"
+        "search_url": "https://www.youtube.com/results?search_query=Will+Smith+Men+In+Black+Men+in+Black",
+        "video_id": "fiBLgEx6svA",
+        "url": "https://www.youtube.com/watch?v=fiBLgEx6svA",
+        "embed_src": "https://www.youtube.com/embed/fiBLgEx6svA",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Will Smith official video for Men in Black"
       },
       "spotify": {
         "id": "2FK7fxjzQEXD7Z32HSF0Hl",
@@ -2626,7 +2855,13 @@
     },
     "6681": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Randy+Newman+I+Love+L.A.+The+Naked+Gun"
+        "search_url": "https://www.youtube.com/results?search_query=Randy+Newman+I+Love+L.A.+The+Naked+Gun",
+        "video_id": "KcADqxnQA_4",
+        "url": "https://www.youtube.com/watch?v=KcADqxnQA_4",
+        "embed_src": "https://www.youtube.com/embed/KcADqxnQA_4",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Randy Newman official video for I Love L.A."
       },
       "spotify": {
         "id": "1pJHnQCWY4hn8ZWuNJ75jt",
@@ -2641,7 +2876,13 @@
     },
     "6680": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Adam+Sandler+Grow+Old+With+You+The+Wedding+Singer"
+        "search_url": "https://www.youtube.com/results?search_query=Adam+Sandler+Grow+Old+With+You+The+Wedding+Singer",
+        "video_id": "TPsW2FYprfI",
+        "url": "https://www.youtube.com/watch?v=TPsW2FYprfI",
+        "embed_src": "https://www.youtube.com/embed/TPsW2FYprfI",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Movieclips scene from The Wedding Singer featuring Grow Old With You"
       },
       "applemusic": {
         "id": "375039310",
@@ -2651,7 +2892,13 @@
     },
     "6679": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+Church+Under+The+Milky+Way+Donnie+Darko"
+        "search_url": "https://www.youtube.com/results?search_query=The+Church+Under+The+Milky+Way+Donnie+Darko",
+        "video_id": "lgoHQfZoLB8",
+        "url": "https://www.youtube.com/watch?v=lgoHQfZoLB8",
+        "embed_src": "https://www.youtube.com/embed/lgoHQfZoLB8",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Under the Milky Way scene from Donnie Darko"
       },
       "spotify": {
         "id": "1WFXS0KJTw7IId9gouoDmM",
@@ -2666,12 +2913,24 @@
     },
     "6678": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+Who+Won%5C%27t+Get+Fooled+Again+CSI%3A+Miami"
+        "search_url": "https://www.youtube.com/results?search_query=The+Who+Won%5C%27t+Get+Fooled+Again+CSI%3A+Miami",
+        "video_id": "0fYRLEeNVKo",
+        "url": "https://www.youtube.com/watch?v=0fYRLEeNVKo",
+        "embed_src": "https://www.youtube.com/embed/0fYRLEeNVKo",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "CSI: Miami main title theme with Won’t Get Fooled Again"
       }
     },
     "6677": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Coldplay+Don%5C%27t+Panic+Garden+State"
+        "search_url": "https://www.youtube.com/results?search_query=Coldplay+Don%5C%27t+Panic+Garden+State",
+        "video_id": "yWeuUwpEQfs",
+        "url": "https://www.youtube.com/watch?v=yWeuUwpEQfs",
+        "embed_src": "https://www.youtube.com/embed/yWeuUwpEQfs",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Coldplay official video for Don’t Panic"
       },
       "spotify": {
         "id": "2QhURnm7mQDxBb5jWkbDug",
@@ -2687,12 +2946,13 @@
     "6676": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Eric+Carmen+Hungry+Eyes+Dirty+Dancing",
-        "video_id": "2ssCL292DQA",
-        "url": "https://www.youtube.com/watch?v=2ssCL292DQA",
-        "embed_src": "https://www.youtube.com/embed/2ssCL292DQA",
+        "video_id": "Xtk_Uklhnr0",
+        "url": "https://www.youtube.com/watch?v=Xtk_Uklhnr0",
+        "embed_src": "https://www.youtube.com/embed/Xtk_Uklhnr0",
         "type": "video",
-        "source": "musicbrainz",
-        "recording_mbid": "342f01b1-410e-4889-974d-49e1ad39a8db"
+        "source": "manual_web_search_user_approved",
+        "recording_mbid": "342f01b1-410e-4889-974d-49e1ad39a8db",
+        "review_note": "Hungry Eyes movie version from Dirty Dancing"
       }
     },
     "6675": {
@@ -2707,7 +2967,13 @@
     },
     "6674": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Lana+Del+Rey+Young+and+Beautiful+The+Great+Gatsby"
+        "search_url": "https://www.youtube.com/results?search_query=Lana+Del+Rey+Young+and+Beautiful+The+Great+Gatsby",
+        "video_id": "AnUHtjqEKjU",
+        "url": "https://www.youtube.com/watch?v=AnUHtjqEKjU",
+        "embed_src": "https://www.youtube.com/embed/AnUHtjqEKjU",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "The Great Gatsby extended TV spot featuring Young and Beautiful"
       },
       "spotify": {
         "id": "2nMeu6UenVvwUktBCpLMK9",
@@ -2727,12 +2993,24 @@
     },
     "6672": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=John+Cameron+Mitchell+The+Origin+Of+Love+Hedwig+and+the+Angry+Inch"
+        "search_url": "https://www.youtube.com/results?search_query=John+Cameron+Mitchell+The+Origin+Of+Love+Hedwig+and+the+Angry+Inch",
+        "video_id": "lEn5E6YCoMA",
+        "url": "https://www.youtube.com/watch?v=lEn5E6YCoMA",
+        "embed_src": "https://www.youtube.com/embed/lEn5E6YCoMA",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Movieclips scene from Hedwig and the Angry Inch featuring The Origin of Love"
       }
     },
     "6671": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+Who+Who+Are+You+CSI%3A+Crime+Scene+Investigation"
+        "search_url": "https://www.youtube.com/results?search_query=The+Who+Who+Are+You+CSI%3A+Crime+Scene+Investigation",
+        "video_id": "vf_a6BYAvzY",
+        "url": "https://www.youtube.com/watch?v=vf_a6BYAvzY",
+        "embed_src": "https://www.youtube.com/embed/vf_a6BYAvzY",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "CSI: Crime Scene Investigation opening theme sequence"
       },
       "spotify": {
         "id": "23IJ5wLRhEZ9DOuia5mPiZ",
@@ -2742,7 +3020,13 @@
     },
     "6670": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Maxine+Nightingale+Right+Back+Where+We+Started+From+Slap+Shot"
+        "search_url": "https://www.youtube.com/results?search_query=Maxine+Nightingale+Right+Back+Where+We+Started+From+Slap+Shot",
+        "video_id": "_bna2ni6h4c",
+        "url": "https://www.youtube.com/watch?v=_bna2ni6h4c",
+        "embed_src": "https://www.youtube.com/embed/_bna2ni6h4c",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Maxine Nightingale performance of Right Back Where We Started From"
       },
       "applemusic": {
         "id": "1538591638",
@@ -2751,7 +3035,13 @@
     },
     "6669": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+Presidents+Of+The+United+States+Of+America+Cleveland+Rocks+The+Drew+Carey+Show"
+        "search_url": "https://www.youtube.com/results?search_query=The+Presidents+Of+The+United+States+Of+America+Cleveland+Rocks+The+Drew+Carey+Show",
+        "video_id": "i47lyjYF5As",
+        "url": "https://www.youtube.com/watch?v=i47lyjYF5As",
+        "embed_src": "https://www.youtube.com/embed/i47lyjYF5As",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "The Drew Carey Show clip featuring Cleveland Rocks"
       },
       "spotify": {
         "id": "5rsiXpifJ6NLCpdhTgOWU6",
@@ -2766,7 +3056,13 @@
     },
     "6668": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Marvin+Gaye+%26+Tammi+Terrell+Ain%5C%27t+No+Mountain+High+Enough+Remember+the+Titans"
+        "search_url": "https://www.youtube.com/results?search_query=Marvin+Gaye+%26+Tammi+Terrell+Ain%5C%27t+No+Mountain+High+Enough+Remember+the+Titans",
+        "video_id": "IC5PL0XImjw",
+        "url": "https://www.youtube.com/watch?v=IC5PL0XImjw",
+        "embed_src": "https://www.youtube.com/embed/IC5PL0XImjw",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Marvin Gaye and Tammi Terrell recording of Ain’t No Mountain High Enough"
       },
       "spotify": {
         "id": "7tqhbajSfrz2F7E1Z75ASX",
@@ -2777,12 +3073,13 @@
     "6667": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Norman+Greenbaum+Spirit+In+The+Sky+Remember+the+Titans",
-        "video_id": "W2msh0jut2Y",
-        "url": "https://www.youtube.com/watch?v=W2msh0jut2Y",
-        "embed_src": "https://www.youtube.com/embed/W2msh0jut2Y",
+        "video_id": "YqYN-1vMM9k",
+        "url": "https://www.youtube.com/watch?v=YqYN-1vMM9k",
+        "embed_src": "https://www.youtube.com/embed/YqYN-1vMM9k",
         "type": "video",
-        "source": "musicbrainz",
-        "recording_mbid": "b2823384-7ee0-4cb3-942a-f93b52cb5389"
+        "source": "manual_web_search_user_approved",
+        "recording_mbid": "b2823384-7ee0-4cb3-942a-f93b52cb5389",
+        "review_note": "Norman Greenbaum official video for Spirit in the Sky"
       },
       "spotify": {
         "id": "2McFWe7VA8jgmSziDR1Eui",
@@ -2797,7 +3094,13 @@
     },
     "6666": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Counting+Crows+Colorblind+Cruel+Intentions"
+        "search_url": "https://www.youtube.com/results?search_query=Counting+Crows+Colorblind+Cruel+Intentions",
+        "video_id": "o4TK2w8ZpYk",
+        "url": "https://www.youtube.com/watch?v=o4TK2w8ZpYk",
+        "embed_src": "https://www.youtube.com/embed/o4TK2w8ZpYk",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Counting Crows Colorblind video associated with Cruel Intentions"
       },
       "spotify": {
         "id": "5ssj9xyYxA2TDlFu13fAkY",
@@ -2818,12 +3121,24 @@
     },
     "6664": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Whitney+Houston+I+Have+Nothing+The+Bodyguard"
+        "search_url": "https://www.youtube.com/results?search_query=Whitney+Houston+I+Have+Nothing+The+Bodyguard",
+        "video_id": "FxYw0XPEoKE",
+        "url": "https://www.youtube.com/watch?v=FxYw0XPEoKE",
+        "embed_src": "https://www.youtube.com/embed/FxYw0XPEoKE",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Whitney Houston official video for I Have Nothing"
       }
     },
     "6663": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Christina+Perri+A+Thousand+Years+The+Twilight+Saga%3A+Breaking+Dawn+%3F+Part+1"
+        "search_url": "https://www.youtube.com/results?search_query=Christina+Perri+A+Thousand+Years+The+Twilight+Saga%3A+Breaking+Dawn+%3F+Part+1",
+        "video_id": "rtOvBOTyX00",
+        "url": "https://www.youtube.com/watch?v=rtOvBOTyX00",
+        "embed_src": "https://www.youtube.com/embed/rtOvBOTyX00",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Christina Perri official video for A Thousand Years"
       },
       "spotify": {
         "id": "6lanRgr6wXibZr8KgzXxBl",
@@ -2858,22 +3173,46 @@
     },
     "6660": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Francis+Lai+Love+Story+Love+Story"
+        "search_url": "https://www.youtube.com/results?search_query=Francis+Lai+Love+Story+Love+Story",
+        "video_id": "sAJL5Os9H_E",
+        "url": "https://www.youtube.com/watch?v=sAJL5Os9H_E",
+        "embed_src": "https://www.youtube.com/embed/sAJL5Os9H_E",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Love Story soundtrack version of Francis Lai’s theme"
       }
     },
     "6659": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Gloria+Loring+The+Facts+Of+Life+Theme+Song+The+Facts+of+Life"
+        "search_url": "https://www.youtube.com/results?search_query=Gloria+Loring+The+Facts+Of+Life+Theme+Song+The+Facts+of+Life",
+        "video_id": "523rIb8EbXk",
+        "url": "https://www.youtube.com/watch?v=523rIb8EbXk",
+        "embed_src": "https://www.youtube.com/embed/523rIb8EbXk",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "The Facts of Life opening title sequence"
       }
     },
     "6658": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Louis+Prima+Pennies+From+Heaven+Elf"
+        "search_url": "https://www.youtube.com/results?search_query=Louis+Prima+Pennies+From+Heaven+Elf",
+        "video_id": "zAkj4Ewuw-c",
+        "url": "https://www.youtube.com/watch?v=zAkj4Ewuw-c",
+        "embed_src": "https://www.youtube.com/embed/zAkj4Ewuw-c",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Louis Prima official audio for Pennies from Heaven"
       }
     },
     "6657": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Creedence+Clearwater+Revival+Lookin%5C%27+Out+My+Back+Door+The+Big+Lebowski"
+        "search_url": "https://www.youtube.com/results?search_query=Creedence+Clearwater+Revival+Lookin%5C%27+Out+My+Back+Door+The+Big+Lebowski",
+        "video_id": "koPpC7JJPhU",
+        "url": "https://www.youtube.com/watch?v=koPpC7JJPhU",
+        "embed_src": "https://www.youtube.com/embed/koPpC7JJPhU",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Video candidate tied to Lookin’ Out My Back Door and The Big Lebowski"
       },
       "spotify": {
         "id": "1YqJSpIxdavjQ8BxAttU0r",
@@ -2888,12 +3227,24 @@
     },
     "6656": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Elmer+Bernstein+The+Great+Escape+The+Great+Escape"
+        "search_url": "https://www.youtube.com/results?search_query=Elmer+Bernstein+The+Great+Escape+The+Great+Escape",
+        "video_id": "J4MPdVMe_Qw",
+        "url": "https://www.youtube.com/watch?v=J4MPdVMe_Qw",
+        "embed_src": "https://www.youtube.com/embed/J4MPdVMe_Qw",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Soundtrack main title from The Great Escape"
       }
     },
     "6655": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Teenage+Fanclub+and+De+La+Soul+Fallin%5C%27+Judgment+Night"
+        "search_url": "https://www.youtube.com/results?search_query=Teenage+Fanclub+and+De+La+Soul+Fallin%5C%27+Judgment+Night",
+        "video_id": "lbRg-QkEYeU",
+        "url": "https://www.youtube.com/watch?v=lbRg-QkEYeU",
+        "embed_src": "https://www.youtube.com/embed/lbRg-QkEYeU",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Judgment Night movie-version soundtrack track Fallin’"
       },
       "applemusic": {
         "id": "209954512",
@@ -2903,7 +3254,13 @@
     },
     "6654": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Blue+Foundation+Eyes+On+Fire+Twilight"
+        "search_url": "https://www.youtube.com/results?search_query=Blue+Foundation+Eyes+On+Fire+Twilight",
+        "video_id": "iBhH1x543tM",
+        "url": "https://www.youtube.com/watch?v=iBhH1x543tM",
+        "embed_src": "https://www.youtube.com/embed/iBhH1x543tM",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Blue Foundation official video for Eyes on Fire"
       },
       "spotify": {
         "id": "3XHrTm6WE2BOHafLwTT3GR",
@@ -2923,12 +3280,24 @@
     },
     "6652": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Cast+Recording+La+Marseillaise+Casablanca"
+        "search_url": "https://www.youtube.com/results?search_query=Cast+Recording+La+Marseillaise+Casablanca",
+        "video_id": "Tmey95lE-98",
+        "url": "https://www.youtube.com/watch?v=Tmey95lE-98",
+        "embed_src": "https://www.youtube.com/embed/Tmey95lE-98",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "La Marseillaise scene from Casablanca"
       }
     },
     "6651": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Solomon+Burke+Cry+To+Me+Dirty+Dancing"
+        "search_url": "https://www.youtube.com/results?search_query=Solomon+Burke+Cry+To+Me+Dirty+Dancing",
+        "video_id": "-3IQauvDEdE",
+        "url": "https://www.youtube.com/watch?v=-3IQauvDEdE",
+        "embed_src": "https://www.youtube.com/embed/-3IQauvDEdE",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Solomon Burke Cry to Me scene from Dirty Dancing"
       },
       "spotify": {
         "id": "0sDeU2murnLh4yVHQ5IV70",
@@ -2938,12 +3307,24 @@
     },
     "6650": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Thievery+Corporation+Lebanese+Blonde+Garden+State"
+        "search_url": "https://www.youtube.com/results?search_query=Thievery+Corporation+Lebanese+Blonde+Garden+State",
+        "video_id": "cwFhrJBKjjM",
+        "url": "https://www.youtube.com/watch?v=cwFhrJBKjjM",
+        "embed_src": "https://www.youtube.com/embed/cwFhrJBKjjM",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Thievery Corporation video for Lebanese Blonde"
       }
     },
     "6649": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=David+Bowie+Underground+Labyrinth"
+        "search_url": "https://www.youtube.com/results?search_query=David+Bowie+Underground+Labyrinth",
+        "video_id": "Qga12-bAS4A",
+        "url": "https://www.youtube.com/watch?v=Qga12-bAS4A",
+        "embed_src": "https://www.youtube.com/embed/Qga12-bAS4A",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "David Bowie official video for Underground"
       },
       "spotify": {
         "id": "7aWKoiVtoKemrmehUGYH0i",
@@ -2953,7 +3334,13 @@
     },
     "6648": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Jack+Jones+The+Love+Boat+Theme+Love+Boat"
+        "search_url": "https://www.youtube.com/results?search_query=Jack+Jones+The+Love+Boat+Theme+Love+Boat",
+        "video_id": "yMTI0xdu8Zk",
+        "url": "https://www.youtube.com/watch?v=yMTI0xdu8Zk",
+        "embed_src": "https://www.youtube.com/embed/yMTI0xdu8Zk",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "The Love Boat season one intro with the Jack Jones theme"
       }
     },
     "6647": {
@@ -2963,7 +3350,13 @@
     },
     "6646": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Stu+Phillips+Knight+Rider+Theme+Knight+Rider"
+        "search_url": "https://www.youtube.com/results?search_query=Stu+Phillips+Knight+Rider+Theme+Knight+Rider",
+        "video_id": "KH24SrIMdgo",
+        "url": "https://www.youtube.com/watch?v=KH24SrIMdgo",
+        "embed_src": "https://www.youtube.com/embed/KH24SrIMdgo",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Knight Rider original series opening"
       },
       "spotify": {
         "id": "2bDwHNAKGjtEmOf3wtaaxn",
@@ -2973,7 +3366,13 @@
     },
     "6645": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+Marcels+Blue+Moon+An+American+Werewolf+in+London"
+        "search_url": "https://www.youtube.com/results?search_query=The+Marcels+Blue+Moon+An+American+Werewolf+in+London",
+        "video_id": "w7B2EYOJiWE",
+        "url": "https://www.youtube.com/watch?v=w7B2EYOJiWE",
+        "embed_src": "https://www.youtube.com/embed/w7B2EYOJiWE",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "The Marcels Blue Moon end credits from An American Werewolf in London"
       },
       "applemusic": {
         "id": "1439881925",
@@ -2983,12 +3382,24 @@
     },
     "6644": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+Brady+Bunch+The+Brady+Bunch+Theme+The+Brady+Bunch"
+        "search_url": "https://www.youtube.com/results?search_query=The+Brady+Bunch+The+Brady+Bunch+Theme+The+Brady+Bunch",
+        "video_id": "d2JooUMsDdA",
+        "url": "https://www.youtube.com/watch?v=d2JooUMsDdA",
+        "embed_src": "https://www.youtube.com/embed/d2JooUMsDdA",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "The Brady Bunch theme song intro"
       }
     },
     "6643": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Harry+Nilsson+Me+and+My+Arrow+The+Point%21"
+        "search_url": "https://www.youtube.com/results?search_query=Harry+Nilsson+Me+and+My+Arrow+The+Point%21",
+        "video_id": "UBLbdDAzNfM",
+        "url": "https://www.youtube.com/watch?v=UBLbdDAzNfM",
+        "embed_src": "https://www.youtube.com/embed/UBLbdDAzNfM",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Harry Nilsson Me and My Arrow segment from The Point!"
       },
       "spotify": {
         "id": "5KjRITicSHJM88w3U9LwLM",
@@ -3018,7 +3429,13 @@
     },
     "6641": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Bob+Dylan+Most+of+the+Time+High+Fidelity"
+        "search_url": "https://www.youtube.com/results?search_query=Bob+Dylan+Most+of+the+Time+High+Fidelity",
+        "video_id": "fdk_898CL5s",
+        "url": "https://www.youtube.com/watch?v=fdk_898CL5s",
+        "embed_src": "https://www.youtube.com/embed/fdk_898CL5s",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Most of the Time scene from High Fidelity"
       },
       "spotify": {
         "id": "7wLzlhL0tb3GhPhnIz7IpQ",
@@ -3038,7 +3455,13 @@
     },
     "6639": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Joan+Osborne+One+Of+Us+Joan+of+Arcadia"
+        "search_url": "https://www.youtube.com/results?search_query=Joan+Osborne+One+Of+Us+Joan+of+Arcadia",
+        "video_id": "2k128jHgN4M",
+        "url": "https://www.youtube.com/watch?v=2k128jHgN4M",
+        "embed_src": "https://www.youtube.com/embed/2k128jHgN4M",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Joan of Arcadia opening credits with One of Us"
       },
       "spotify": {
         "id": "1xNmF1Uep5OGutizZSbKvd",
@@ -3053,7 +3476,13 @@
     },
     "6638": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+Band+Caravan+The+Last+Waltz"
+        "search_url": "https://www.youtube.com/results?search_query=The+Band+Caravan+The+Last+Waltz",
+        "video_id": "vJXVD-nSSKE",
+        "url": "https://www.youtube.com/watch?v=vJXVD-nSSKE",
+        "embed_src": "https://www.youtube.com/embed/vJXVD-nSSKE",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "The Band and Van Morrison perform Caravan in The Last Waltz"
       },
       "applemusic": {
         "id": "1173536616",
@@ -3073,17 +3502,35 @@
     },
     "6636": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Jimi+Hendrix+Star+Spangled+Banner+Woodstock"
+        "search_url": "https://www.youtube.com/results?search_query=Jimi+Hendrix+Star+Spangled+Banner+Woodstock",
+        "video_id": "sooTnWOZz-U",
+        "url": "https://www.youtube.com/watch?v=sooTnWOZz-U",
+        "embed_src": "https://www.youtube.com/embed/sooTnWOZz-U",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Jimi Hendrix performing the Star Spangled Banner at Woodstock"
       }
     },
     "6635": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Thurl+Ravenscroft+You%5C%27re+A+Mean+One+Mr.+Grinch+How+the+Grinch+Stole+Christmas"
+        "search_url": "https://www.youtube.com/results?search_query=Thurl+Ravenscroft+You%5C%27re+A+Mean+One+Mr.+Grinch+How+the+Grinch+Stole+Christmas",
+        "video_id": "35WgpMq6e3o",
+        "url": "https://www.youtube.com/watch?v=35WgpMq6e3o",
+        "embed_src": "https://www.youtube.com/embed/35WgpMq6e3o",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "You’re a Mean One, Mr. Grinch from the 1966 TV special"
       }
     },
     "6634": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Boz+Scaggs+Look+What+You%5C%27ve+Done+To+Me+Urban+Cowboy"
+        "search_url": "https://www.youtube.com/results?search_query=Boz+Scaggs+Look+What+You%5C%27ve+Done+To+Me+Urban+Cowboy",
+        "video_id": "iU7ImTTCA_Q",
+        "url": "https://www.youtube.com/watch?v=iU7ImTTCA_Q",
+        "embed_src": "https://www.youtube.com/embed/iU7ImTTCA_Q",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Boz Scaggs recording of Look What You’ve Done to Me"
       }
     },
     "6633": {
@@ -3103,7 +3550,13 @@
     },
     "6632": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+Beach+Boys+Feel+Flows+Almost+Famous"
+        "search_url": "https://www.youtube.com/results?search_query=The+Beach+Boys+Feel+Flows+Almost+Famous",
+        "video_id": "RXBAgAxn1x4",
+        "url": "https://www.youtube.com/watch?v=RXBAgAxn1x4",
+        "embed_src": "https://www.youtube.com/embed/RXBAgAxn1x4",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "The Pusher in the Easy Rider opening scene"
       },
       "spotify": {
         "id": "7lNATn8yN0Yjr4KOKDBdW6",
@@ -3118,7 +3571,13 @@
     },
     "6631": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Steppenwolf+The+Pusher+Easy+Rider"
+        "search_url": "https://www.youtube.com/results?search_query=Steppenwolf+The+Pusher+Easy+Rider",
+        "video_id": "AFiHIYHOlfE",
+        "url": "https://www.youtube.com/watch?v=AFiHIYHOlfE",
+        "embed_src": "https://www.youtube.com/embed/AFiHIYHOlfE",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Ramones official 4K video for Pet Sematary"
       },
       "spotify": {
         "id": "29HbMTL672MugzhklYvStz",
@@ -3133,7 +3592,13 @@
     },
     "6630": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+Ramones+Pet+Sematary+Pet+Sematary"
+        "search_url": "https://www.youtube.com/results?search_query=The+Ramones+Pet+Sematary+Pet+Sematary",
+        "video_id": "vImGq7jj4nM",
+        "url": "https://www.youtube.com/watch?v=vImGq7jj4nM",
+        "embed_src": "https://www.youtube.com/embed/vImGq7jj4nM",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Drive It Like You Stole It song scene from Sing Street"
       },
       "spotify": {
         "id": "2PN0JeaGtkHrlcmwZFWzBM",
@@ -3148,7 +3613,13 @@
     },
     "6629": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Sing+Street+Drive+It+Like+You+Stole+It+Sing+Street"
+        "search_url": "https://www.youtube.com/results?search_query=Sing+Street+Drive+It+Like+You+Stole+It+Sing+Street",
+        "video_id": "wcV1UpZAWAc",
+        "url": "https://www.youtube.com/watch?v=wcV1UpZAWAc",
+        "embed_src": "https://www.youtube.com/embed/wcV1UpZAWAc",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "A Real Hero movie clip from Drive"
       },
       "spotify": {
         "id": "2ZBiHAwdeCnrKvXap6Yzef",
@@ -3183,7 +3654,13 @@
     },
     "6626": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Joshua+Radin+Winter+Scrubs"
+        "search_url": "https://www.youtube.com/results?search_query=Joshua+Radin+Winter+Scrubs",
+        "video_id": "cHlf08yTPiU",
+        "url": "https://www.youtube.com/watch?v=cHlf08yTPiU",
+        "embed_src": "https://www.youtube.com/embed/cHlf08yTPiU",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Joshua Radin video for Winter"
       },
       "applemusic": {
         "id": "220114113",
@@ -3193,22 +3670,46 @@
     },
     "6625": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Herb+Alpert+%26+The+Tijuana+Brass+Casino+Royale+Theme+%28Main+Title%29+Casino+Royale+%281967%29"
+        "search_url": "https://www.youtube.com/results?search_query=Herb+Alpert+%26+The+Tijuana+Brass+Casino+Royale+Theme+%28Main+Title%29+Casino+Royale+%281967%29",
+        "video_id": "SSEmKXzpQMQ",
+        "url": "https://www.youtube.com/watch?v=SSEmKXzpQMQ",
+        "embed_src": "https://www.youtube.com/embed/SSEmKXzpQMQ",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Casino Royale (1967) opening credits"
       }
     },
     "6624": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Andrew+Lloyd+Webber+Heaven+on+Their+Minds+Jesus+Christ+Superstar"
+        "search_url": "https://www.youtube.com/results?search_query=Andrew+Lloyd+Webber+Heaven+on+Their+Minds+Jesus+Christ+Superstar",
+        "video_id": "URWa0rbB1Kw",
+        "url": "https://www.youtube.com/watch?v=URWa0rbB1Kw",
+        "embed_src": "https://www.youtube.com/embed/URWa0rbB1Kw",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Movieclips scene for Heaven on Their Minds from Jesus Christ Superstar"
       }
     },
     "6623": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=John+Williams+Binary+Sunset+Star+Wars"
+        "search_url": "https://www.youtube.com/results?search_query=John+Williams+Binary+Sunset+Star+Wars",
+        "video_id": "rGUYAuAtRCk",
+        "url": "https://www.youtube.com/watch?v=rGUYAuAtRCk",
+        "embed_src": "https://www.youtube.com/embed/rGUYAuAtRCk",
+        "type": "video",
+        "source": "user_supplied",
+        "review_note": "User-supplied YouTube link for rank 845"
       }
     },
     "6622": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Barry+Louis+Polisar+All+I+Want+is+You+Juno"
+        "search_url": "https://www.youtube.com/results?search_query=Barry+Louis+Polisar+All+I+Want+is+You+Juno",
+        "video_id": "mjQ0b2d7IIE",
+        "url": "https://www.youtube.com/watch?v=mjQ0b2d7IIE",
+        "embed_src": "https://www.youtube.com/embed/mjQ0b2d7IIE",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Barry Louis Polisar performing All I Want Is You, used in Juno’s opening credits"
       },
       "spotify": {
         "id": "5sIBOrRLBI6ypREdEPj2wQ",
@@ -3223,7 +3724,13 @@
     },
     "6621": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Kelsey+Grammer+Tossed+Salads+and+Scrambled+Eggs+Frasier"
+        "search_url": "https://www.youtube.com/results?search_query=Kelsey+Grammer+Tossed+Salads+and+Scrambled+Eggs+Frasier",
+        "video_id": "Rj4Yu9Utdw0",
+        "url": "https://www.youtube.com/watch?v=Rj4Yu9Utdw0",
+        "embed_src": "https://www.youtube.com/embed/Rj4Yu9Utdw0",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "This Is Me production scene from The Greatest Showman"
       }
     },
     "6620": {
@@ -3238,7 +3745,13 @@
     },
     "6619": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Deneice+Williams+Let%5C%27s+Hear+It+For+The+Boy+Footloose"
+        "search_url": "https://www.youtube.com/results?search_query=Deneice+Williams+Let%5C%27s+Hear+It+For+The+Boy+Footloose",
+        "video_id": "mDUdVJx_XgQ",
+        "url": "https://www.youtube.com/watch?v=mDUdVJx_XgQ",
+        "embed_src": "https://www.youtube.com/embed/mDUdVJx_XgQ",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Movieclips scene for Let’s Hear It for the Boy from Footloose"
       }
     },
     "6618": {
@@ -3248,7 +3761,13 @@
     },
     "6617": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Justin+Timberlake+Can%5C%27t+Stop+The+Feeling+Trolls"
+        "search_url": "https://www.youtube.com/results?search_query=Justin+Timberlake+Can%5C%27t+Stop+The+Feeling+Trolls",
+        "video_id": "oWgTqLCLE8k",
+        "url": "https://www.youtube.com/watch?v=oWgTqLCLE8k",
+        "embed_src": "https://www.youtube.com/embed/oWgTqLCLE8k",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official Trolls movie clip for Can’t Stop the Feeling"
       },
       "spotify": {
         "id": "1WkMMavIMc4JZ8cfMmxHkI",
@@ -3278,7 +3797,13 @@
     },
     "6615": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Elton+John+Bennie+and+the+Jets+27+Dresses"
+        "search_url": "https://www.youtube.com/results?search_query=Elton+John+Bennie+and+the+Jets+27+Dresses",
+        "video_id": "nQkN62WGgo4",
+        "url": "https://www.youtube.com/watch?v=nQkN62WGgo4",
+        "embed_src": "https://www.youtube.com/embed/nQkN62WGgo4",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "27 Dresses bar scene featuring Bennie and the Jets"
       },
       "spotify": {
         "id": "6Ulcs1ZFV3yMQmQrSfixiM",
@@ -3288,22 +3813,46 @@
     },
     "6614": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Nick+Cave+%26+the+Bad+Seeds+O+Children+Harry+Potter+and+the+Deathly+Hallows+%3F+Part+1"
+        "search_url": "https://www.youtube.com/results?search_query=Nick+Cave+%26+the+Bad+Seeds+O+Children+Harry+Potter+and+the+Deathly+Hallows+%3F+Part+1",
+        "video_id": "_0dq6SL8WRc",
+        "url": "https://www.youtube.com/watch?v=_0dq6SL8WRc",
+        "embed_src": "https://www.youtube.com/embed/_0dq6SL8WRc",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Nick Cave video for O Children from Harry Potter and the Deathly Hallows"
       }
     },
     "6613": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Mouse+Rat+5000+Candles+In+The+Wind+Parks+and+Recreation"
+        "search_url": "https://www.youtube.com/results?search_query=Mouse+Rat+5000+Candles+In+The+Wind+Parks+and+Recreation",
+        "video_id": "sHVY55-x1Js",
+        "url": "https://www.youtube.com/watch?v=sHVY55-x1Js",
+        "embed_src": "https://www.youtube.com/embed/sHVY55-x1Js",
+        "type": "video",
+        "source": "user_supplied",
+        "review_note": "User-supplied YouTube link for rank 855"
       }
     },
     "6612": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Fred+Astaire+Cheek+To+Cheek+Top+Hat"
+        "search_url": "https://www.youtube.com/results?search_query=Fred+Astaire+Cheek+To+Cheek+Top+Hat",
+        "video_id": "P1u2G16fq_Y",
+        "url": "https://www.youtube.com/watch?v=P1u2G16fq_Y",
+        "embed_src": "https://www.youtube.com/embed/P1u2G16fq_Y",
+        "type": "video",
+        "source": "user_supplied",
+        "review_note": "User-supplied YouTube link for rank 856"
       }
     },
     "6611": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+Band+It+Makes+No+Difference+The+Last+Waltz"
+        "search_url": "https://www.youtube.com/results?search_query=The+Band+It+Makes+No+Difference+The+Last+Waltz",
+        "video_id": "Q7yOGAmItFY",
+        "url": "https://www.youtube.com/watch?v=Q7yOGAmItFY",
+        "embed_src": "https://www.youtube.com/embed/Q7yOGAmItFY",
+        "type": "video",
+        "source": "user_supplied",
+        "review_note": "User-supplied YouTube link for rank 857"
       },
       "applemusic": {
         "id": "1173536531",
@@ -3313,7 +3862,13 @@
     },
     "6610": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Dashboard+Confessional+Vindicated+Spider-Man+2"
+        "search_url": "https://www.youtube.com/results?search_query=Dashboard+Confessional+Vindicated+Spider-Man+2",
+        "video_id": "7-4no0aMa8k",
+        "url": "https://www.youtube.com/watch?v=7-4no0aMa8k",
+        "embed_src": "https://www.youtube.com/embed/7-4no0aMa8k",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Vindicated Spider-Man 2 music video"
       },
       "spotify": {
         "id": "1EotcFbWTbMCXeKFVEtX6Y",
@@ -3328,7 +3883,13 @@
     },
     "6609": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Trent+Reznor+and+Atticus+Ross+Hand+Covers+Bruise+The+Social+Network"
+        "search_url": "https://www.youtube.com/results?search_query=Trent+Reznor+and+Atticus+Ross+Hand+Covers+Bruise+The+Social+Network",
+        "video_id": "gG8S3_krTpI",
+        "url": "https://www.youtube.com/watch?v=gG8S3_krTpI",
+        "embed_src": "https://www.youtube.com/embed/gG8S3_krTpI",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Hand Covers Bruise soundtrack track from The Social Network"
       },
       "spotify": {
         "id": "1v0uVPU6BWcbog5BiWLWVa",
@@ -3343,7 +3904,13 @@
     },
     "6608": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Jefferson+Starship+Jane+Wet+Hot+American+Summer"
+        "search_url": "https://www.youtube.com/results?search_query=Jefferson+Starship+Jane+Wet+Hot+American+Summer",
+        "video_id": "KR1fbOHVP3Y",
+        "url": "https://www.youtube.com/watch?v=KR1fbOHVP3Y",
+        "embed_src": "https://www.youtube.com/embed/KR1fbOHVP3Y",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Jefferson Starship Jane video associated with Wet Hot American Summer"
       },
       "spotify": {
         "id": "2RNd6VgxG19db0zs0M1C4Z",
@@ -3363,7 +3930,13 @@
     },
     "6606": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+Monkees+I%5C%27m+A+Believer+The+Monkees"
+        "search_url": "https://www.youtube.com/results?search_query=The+Monkees+I%5C%27m+A+Believer+The+Monkees",
+        "video_id": "AZYPlNuljHE",
+        "url": "https://www.youtube.com/watch?v=AZYPlNuljHE",
+        "embed_src": "https://www.youtube.com/embed/AZYPlNuljHE",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "The Monkees official live video for I’m a Believer"
       },
       "spotify": {
         "id": "79DmrvvaYqqL56oAZUQroo",
@@ -3383,12 +3956,24 @@
     },
     "6604": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+Beatles+Get+Back+%28rooftop+version%29+Get+Back"
+        "search_url": "https://www.youtube.com/results?search_query=The+Beatles+Get+Back+%28rooftop+version%29+Get+Back",
+        "video_id": "f3Ta3dNdVS8",
+        "url": "https://www.youtube.com/watch?v=f3Ta3dNdVS8",
+        "embed_src": "https://www.youtube.com/embed/f3Ta3dNdVS8",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Get Back rooftop performance from The Beatles: Get Back"
       }
     },
     "6603": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Screamin%5C%27+Jay+Hawkins+I+Put+A+Spell+On+You+Stranger+Than+Paradise"
+        "search_url": "https://www.youtube.com/results?search_query=Screamin%5C%27+Jay+Hawkins+I+Put+A+Spell+On+You+Stranger+Than+Paradise",
+        "video_id": "8sNGHEhb3ZI",
+        "url": "https://www.youtube.com/watch?v=8sNGHEhb3ZI",
+        "embed_src": "https://www.youtube.com/embed/8sNGHEhb3ZI",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Screamin’ Jay Hawkins scene from Stranger Than Paradise"
       }
     },
     "6602": {
@@ -3403,7 +3988,13 @@
     },
     "6601": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Samuel+E+Wright+Under+The+Sea+The+Little+Mermaid"
+        "search_url": "https://www.youtube.com/results?search_query=Samuel+E+Wright+Under+The+Sea+The+Little+Mermaid",
+        "video_id": "qQxWRaYdHWA",
+        "url": "https://www.youtube.com/watch?v=qQxWRaYdHWA",
+        "embed_src": "https://www.youtube.com/embed/qQxWRaYdHWA",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Under the Sea scene from The Little Mermaid"
       },
       "spotify": {
         "id": "0b99364xASizeABMngCgDF",
@@ -3433,7 +4024,13 @@
     },
     "6599": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Paul+Williams+The+Hell+of+It%0A+Phantom+of+the+Paradise"
+        "search_url": "https://www.youtube.com/results?search_query=Paul+Williams+The+Hell+of+It%0A+Phantom+of+the+Paradise",
+        "video_id": "DKZ2p5tB6y4",
+        "url": "https://www.youtube.com/watch?v=DKZ2p5tB6y4",
+        "embed_src": "https://www.youtube.com/embed/DKZ2p5tB6y4",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Paul Williams video for The Hell of It"
       },
       "spotify": {
         "id": "27XT5AKqMi2dukOXdzmsau",
@@ -3448,7 +4045,13 @@
     },
     "6597": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Vince+Guaraldi+Trio+Great+Pumpkin+Waltz+It%27s+the+Great+Pumpkin%2C+Charlie+Brown"
+        "search_url": "https://www.youtube.com/results?search_query=Vince+Guaraldi+Trio+Great+Pumpkin+Waltz+It%27s+the+Great+Pumpkin%2C+Charlie+Brown",
+        "video_id": "uINn4mkqL0M",
+        "url": "https://www.youtube.com/watch?v=uINn4mkqL0M",
+        "embed_src": "https://www.youtube.com/embed/uINn4mkqL0M",
+        "type": "video",
+        "source": "user_supplied",
+        "review_note": "User-supplied YouTube link for rank 871"
       }
     },
     "6596": {
@@ -3458,7 +4061,13 @@
     },
     "6595": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Talking+Heads+Wild+Wild+Life+True+Stories"
+        "search_url": "https://www.youtube.com/results?search_query=Talking+Heads+Wild+Wild+Life+True+Stories",
+        "video_id": "11q4P8WVXEA",
+        "url": "https://www.youtube.com/watch?v=11q4P8WVXEA",
+        "embed_src": "https://www.youtube.com/embed/11q4P8WVXEA",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Talking Heads Wild Wild Life video from True Stories"
       },
       "spotify": {
         "id": "4yeaLecWINnWGpO5BOd4Mn",
@@ -3473,7 +4082,13 @@
     },
     "6594": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Danny+Elfman+The+Batman+Theme+Batman+%281989%29"
+        "search_url": "https://www.youtube.com/results?search_query=Danny+Elfman+The+Batman+Theme+Batman+%281989%29",
+        "video_id": "l11BPzYehUE",
+        "url": "https://www.youtube.com/watch?v=l11BPzYehUE",
+        "embed_src": "https://www.youtube.com/embed/l11BPzYehUE",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Batman (1989) opening title sequence"
       },
       "spotify": {
         "id": "50csT5Qb2qOF7lHdDQ1Sbx",
@@ -3488,7 +4103,13 @@
     },
     "6592": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=John+Powell+Test+Drive+How+to+Train+Your+Dragon"
+        "search_url": "https://www.youtube.com/results?search_query=John+Powell+Test+Drive+How+to+Train+Your+Dragon",
+        "video_id": "skA_ilW-gW4",
+        "url": "https://www.youtube.com/watch?v=skA_ilW-gW4",
+        "embed_src": "https://www.youtube.com/embed/skA_ilW-gW4",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "John Powell Test Drive score from How to Train Your Dragon"
       },
       "applemusic": {
         "id": "1440755450",
@@ -3503,7 +4124,13 @@
     },
     "6591": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Bruce+Channel+Hey%21+Baby+Dirty+Dancing"
+        "search_url": "https://www.youtube.com/results?search_query=Bruce+Channel+Hey%21+Baby+Dirty+Dancing",
+        "video_id": "knwhV_uUNb0",
+        "url": "https://www.youtube.com/watch?v=knwhV_uUNb0",
+        "embed_src": "https://www.youtube.com/embed/knwhV_uUNb0",
+        "type": "video",
+        "source": "user_supplied",
+        "review_note": "User-supplied YouTube link for rank 876"
       },
       "spotify": {
         "id": "6VzDKDrhxUvoSdNfQT5l7E",
@@ -3513,7 +4140,13 @@
     },
     "6590": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+Brady+Bunch+It%5C%27s+A+Sunshine+Day+The+Brady+Bunch"
+        "search_url": "https://www.youtube.com/results?search_query=The+Brady+Bunch+It%5C%27s+A+Sunshine+Day+The+Brady+Bunch",
+        "video_id": "NQVUXJkZJRo",
+        "url": "https://www.youtube.com/watch?v=NQVUXJkZJRo",
+        "embed_src": "https://www.youtube.com/embed/NQVUXJkZJRo",
+        "type": "video",
+        "source": "user_supplied",
+        "review_note": "User-supplied YouTube link for rank 877"
       },
       "spotify": {
         "id": "3QdzMMHt87dRzBKaQ9DBLG",
@@ -3523,7 +4156,13 @@
     },
     "6589": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Roxette+It+Must+Have+Been+Love+Pretty+Woman"
+        "search_url": "https://www.youtube.com/results?search_query=Roxette+It+Must+Have+Been+Love+Pretty+Woman",
+        "video_id": "lnl9U-hHp1I",
+        "url": "https://www.youtube.com/watch?v=lnl9U-hHp1I",
+        "embed_src": "https://www.youtube.com/embed/lnl9U-hHp1I",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "It Must Have Been Love film version from Pretty Woman"
       },
       "spotify": {
         "id": "6kvoHl80mfCVTv7XnZkjQn",
@@ -3533,7 +4172,13 @@
     },
     "6588": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Red+Hot+Chili+Peppers+Soul+To+Squeeze+Coneheads"
+        "search_url": "https://www.youtube.com/results?search_query=Red+Hot+Chili+Peppers+Soul+To+Squeeze+Coneheads",
+        "video_id": "0XcN12uVHeQ",
+        "url": "https://www.youtube.com/watch?v=0XcN12uVHeQ",
+        "embed_src": "https://www.youtube.com/embed/0XcN12uVHeQ",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Red Hot Chili Peppers official video for Soul to Squeeze"
       },
       "spotify": {
         "id": "6pkzrU2RKoPcQJHT7dwlbP",
@@ -3548,7 +4193,13 @@
     },
     "6586": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Seu+Jorge+Rebel+Rebel+NBA+on+NBC"
+        "search_url": "https://www.youtube.com/results?search_query=Seu+Jorge+Rebel+Rebel+NBA+on+NBC",
+        "video_id": "XwQhZ5B1F5w",
+        "url": "https://www.youtube.com/watch?v=XwQhZ5B1F5w",
+        "embed_src": "https://www.youtube.com/embed/XwQhZ5B1F5w",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Seu Jorge performs Rebel Rebel in The Life Aquatic"
       },
       "spotify": {
         "id": "5mZYRyOPWVlTtPGWHJCbAL",
@@ -3578,7 +4229,13 @@
     },
     "6583": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Glenn+Frey+You+Belong+To+The+City+The+Blob"
+        "search_url": "https://www.youtube.com/results?search_query=Glenn+Frey+You+Belong+To+The+City+The+Blob",
+        "video_id": "603bv-FQMTw",
+        "url": "https://www.youtube.com/watch?v=603bv-FQMTw",
+        "embed_src": "https://www.youtube.com/embed/603bv-FQMTw",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Glenn Frey video for You Belong to the City"
       },
       "spotify": {
         "id": "26bNrOZYAO8MISgmJ0aj11",
@@ -3593,7 +4250,13 @@
     },
     "6593": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=John+Tesh+Roundball+Rock+Speed+Racer"
+        "search_url": "https://www.youtube.com/results?search_query=John+Tesh+Roundball+Rock+Speed+Racer",
+        "video_id": "d5Z6p1vhs0A",
+        "url": "https://www.youtube.com/watch?v=d5Z6p1vhs0A",
+        "embed_src": "https://www.youtube.com/embed/d5Z6p1vhs0A",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Roundball Rock opening theme from NBA on NBC"
       }
     }
   }
