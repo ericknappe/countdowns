@@ -2175,13 +2175,13 @@ function initCellToggles() {
     const body = cell.querySelector(".cell-body");
     if (!btn || !body) return;
 
-    const initiallyHidden = body.style.display === "none";
+    const initiallyHidden = body.style.display === "none" || cell.classList.contains("is-collapsed");
     cell.classList.toggle("is-collapsed", initiallyHidden);
     cell.classList.toggle("is-expanded", !initiallyHidden);
     btn.textContent = initiallyHidden ? "Show" : "Hide";
 
     btn.addEventListener("click", () => {
-      const isHidden = body.style.display === "none";
+      const isHidden = body.style.display === "none" || cell.classList.contains("is-collapsed");
       body.style.display = isHidden ? "" : "none";
 
       cell.classList.toggle("is-collapsed", !isHidden);
@@ -2653,10 +2653,15 @@ function applyPanelHash() {
     if (currentSong) dashboardForPanelLinks.insertBefore(currentSong, panel.nextElementSibling);
   }
 
-  panel.classList.remove("is-collapsed");
-  panel.classList.add("is-expanded", "hash-highlight");
   var body = panel.querySelector(".cell-body");
   var toggle = panel.querySelector(".cell-toggle");
+  var needsShow = panel.classList.contains("is-collapsed") ||
+    (body && body.style.display === "none") ||
+    (toggle && toggle.textContent.trim().toLowerCase() === "show");
+  if (needsShow && toggle) toggle.click();
+
+  panel.classList.remove("is-collapsed");
+  panel.classList.add("is-expanded", "hash-highlight");
   if (body) body.classList.remove("is-hidden");
   if (toggle) toggle.textContent = "Hide";
   var panelPicker = document.getElementById("panel-picker");
