@@ -313,7 +313,8 @@
     .player-actions button:hover { background:#333; }
 
     .player-links { margin-top: 8px; display:flex; gap:10px; flex-wrap:wrap; justify-content:center; }
-    .player-links a {
+    .player-links a, .player-links button.provider-play-link {
+      font: inherit;
       text-decoration:none;
       border:1px solid rgba(255,255,255,.16);
       padding:4px 8px;
@@ -321,7 +322,8 @@
       color:#eee;
       font-size: 11px;
     }
-    .player-links a:hover { border-color: rgba(255,255,255,.28); }
+    .player-links a:hover, .player-links button.provider-play-link:hover { border-color: rgba(255,255,255,.28); }
+    .player-links button.provider-play-link { background:transparent; cursor:pointer; }
 
     .player-embed audio {
       width: 100%;
@@ -773,7 +775,7 @@ function addMediaLinks(row, mediaLinks) {
   if (!sidecar || typeof sidecar !== "object") return row;
 
   const merged = Object.assign({}, row.media || {});
-  ["spotify", "applemusic", "deezer", "bandcamp"].forEach(function(provider) {
+  ["youtube", "spotify", "applemusic", "bandcamp"].forEach(function(provider) {
     const additions = sidecar[provider];
     if (!additions || typeof additions !== "object") return;
     const current = Object.assign({}, merged[provider] || {});
@@ -1697,32 +1699,94 @@ const playlistExport = (function(){
 ;
 
 /* ===================== Player (on-demand, floating) ===================== */
+function getYouTubeVideoId(youtube) {
+  if (!youtube || typeof youtube !== "object") return "";
+  var id = String(youtube.video_id || "").trim();
+  if (/^[A-Za-z0-9_-]{11}$/.test(id)) return id;
+
+  var candidate = youtube.embed_src || youtube.url || "";
+  try {
+    var url = new URL(candidate);
+    var host = url.hostname.toLowerCase();
+    if (host === "youtu.be") id = url.pathname.split("/").filter(Boolean)[0] || "";
+    else if (host === "youtube.com" || host.endsWith(".youtube.com")) {
+      id = url.pathname.indexOf("/embed/") === 0
+        ? url.pathname.split("/")[2] || ""
+        : url.searchParams.get("v") || "";
+    }
+  } catch (err) { /* No usable YouTube URL. */ }
+  return /^[A-Za-z0-9_-]{11}$/.test(id) ? id : "";
+}
+
+function getYouTubeSearchUrl(youtube, row) {
+  var supplied = youtube && typeof youtube.search_url === "string" ? youtube.search_url : "";
+  try {
+    var url = new URL(supplied);
+    if (url.protocol === "https:" && (url.hostname === "youtube.com" || url.hostname.endsWith(".youtube.com")) && url.pathname === "/results") {
+      return url.href;
+    }
+  } catch (err) { /* Build a search URL from the song details below. */ }
+
+  var parts = [row && row.artist, row && row.song, row && (row.movie || row.show)]
+    .filter(function(value) { return value != null && String(value).trim(); });
+  return "https://www.youtube.com/results?search_query=" + encodeURIComponent(parts.join(" "));
+}
+
 (function () {
   if (window.Race2Player) return;
 
   var state = { open: false, lastSong: null };
 
-  function pickProvider(media) {
+  function providerForKey(media, key) {
     if (!media) return null;
 
-    var bc = media.bandcamp;
-    if (bc && bc.embed_src) return { key: "bandcamp", embed_src: bc.embed_src, height: 120 };
+    if (key === "youtube") {
+      var videoId = getYouTubeVideoId(media.youtube);
+      return videoId ? {
+        key: "youtube",
+        embed_src: "https://www.youtube.com/embed/" + videoId + "?controls=1&playsinline=1&rel=0",
+        height: 220
+      } : null;
+    }
 
-    var sp = media.spotify;
-    if (sp && sp.embed_src) return { key: "spotify", embed_src: sp.embed_src, height: 152 };
-
-    var dz = media.deezer;
-    if (dz && dz.embed_src) return { key: "deezer", embed_src: dz.embed_src, height: 200 };
-
-    var am = media.applemusic || media.appleMusic || media.apple;
-    if (am) {
-      if (am.previewUrl) return { key: "applemusic", audio_src: am.previewUrl, height: 60 };
-      var u = am.url || am.trackViewUrl;
-      if (u && typeof u === "string" && u.indexOf("music.apple.com") !== -1) {
-        var embedUrl = u.replace("https://music.apple.com", "https://embed.music.apple.com")
-                        .replace("http://music.apple.com", "https://embed.music.apple.com");
-        return { key: "applemusic", embed_src: embedUrl, height: 175 };
+    if (key === "spotify") {
+      var sp = media.spotify;
+      if (!sp) return null;
+      var spotifyEmbed = sp.embed_src || "";
+      if (!spotifyEmbed && sp.id && /^[A-Za-z0-9]+$/.test(String(sp.id))) {
+        spotifyEmbed = "https://open.spotify.com/embed/track/" + encodeURIComponent(sp.id);
       }
+      if (!spotifyEmbed && sp.url) {
+        var spotifyMatch = String(sp.url).match(/^https:\/\/open\.spotify\.com\/track\/([A-Za-z0-9]+)/);
+        if (spotifyMatch) spotifyEmbed = "https://open.spotify.com/embed/track/" + spotifyMatch[1];
+      }
+      return spotifyEmbed ? { key: "spotify", embed_src: spotifyEmbed, height: 152 } : null;
+    }
+
+    if (key === "applemusic") {
+      var am = media.applemusic || media.appleMusic || media.apple;
+      if (!am) return null;
+      var appleUrl = am.url || am.trackViewUrl;
+      if (appleUrl && typeof appleUrl === "string" && appleUrl.indexOf("music.apple.com") !== -1) {
+        var appleEmbed = appleUrl.replace("https://music.apple.com", "https://embed.music.apple.com")
+                                 .replace("http://music.apple.com", "https://embed.music.apple.com");
+        return { key: "applemusic", embed_src: appleEmbed, height: 175 };
+      }
+      if (am.previewUrl) return { key: "applemusic", audio_src: am.previewUrl, height: 60 };
+      return null;
+    }
+
+    if (key === "bandcamp" && media.bandcamp && media.bandcamp.embed_src) {
+      return { key: "bandcamp", embed_src: media.bandcamp.embed_src, height: 120 };
+    }
+    return null;
+  }
+
+  function pickProvider(media, preferredKey) {
+    var order = preferredKey ? [preferredKey] : ["youtube", "bandcamp", "spotify", "applemusic"];
+    for (var i = 0; i < order.length; i++) {
+      var provider = providerForKey(media, order[i]);
+      if (provider) return provider;
     }
     return null;
   }
@@ -1754,12 +1818,11 @@ const playlistExport = (function(){
     }
   }
 
-  function renderFloating(row) {
+  function renderFloating(row, provider) {
     var embedEl = document.getElementById("floating-player-embed");
     var linksEl = document.getElementById("floating-player-links");
     if (!embedEl || !linksEl) return;
 
-    var provider = pickProvider(row && row.media);
     if (provider && provider.audio_src) {
       embedEl.innerHTML = "";
       var audio = document.createElement("audio");
@@ -1777,27 +1840,29 @@ const playlistExport = (function(){
         ' src="' + provider.embed_src + '"' +
         ' style="width:100%;height:' + provider.height + 'px;border:0;border-radius:10px;margin-top:10px"' +
         ' allow="autoplay; encrypted-media; fullscreen; picture-in-picture"' +
-        ' referrerpolicy="no-referrer"></iframe>';
+        ' referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
     } else {
       embedEl.innerHTML = '<div class="song-meta" style="margin-top:10px;color:#aaa;">No embedded player available.</div>';
     }
 
     var m = (row && row.media) ? row.media : {};
     var links = [];
+    var youtubeId = getYouTubeVideoId(m.youtube);
+    var youtubeUrl = youtubeId ? "https://www.youtube.com/watch?v=" + youtubeId : getYouTubeSearchUrl(m.youtube, row);
+    links.push('<a target="_blank" rel="noopener" href="' + youtubeUrl + '">' + (youtubeId ? "Open in YouTube" : "Search YouTube") + '</a>');
     if (m.applemusic && (m.applemusic.url || m.applemusic.trackViewUrl)) links.push('<a target="_blank" rel="noopener" href="' + (m.applemusic.url || m.applemusic.trackViewUrl) + '">Open in Apple Music</a>');
     if (m.spotify && m.spotify.url)  links.push('<a href="' + m.spotify.url + '">Open in Spotify</a>');
-    if (m.deezer  && m.deezer.url)   links.push('<a href="' + m.deezer.url + '">Open in Deezer</a>');
-    if (m.bandcamp && m.bandcamp.url) links.push('<a href="' + m.bandcamp.url + '">Support on Bandcamp</a>');
+    if (m.bandcamp && m.bandcamp.url) links.push('<a target="_blank" rel="noopener" href="' + m.bandcamp.url + '">Support on Bandcamp</a>');
     linksEl.innerHTML = links.join("");
   }
 
-  function open(row) {
+  function open(row, provider) {
     var floating = document.getElementById("floating-player");
     if (!floating) return;
     state.open = true;
     floating.classList.remove("hidden");
     setFloatingTitle(row);
-    renderFloating(row);
+    renderFloating(row, provider);
   }
 
   function close() {
@@ -1809,11 +1874,11 @@ const playlistExport = (function(){
     if (embedEl) embedEl.innerHTML = "";
   }
 
-  function play() {
+  function play(preferredKey) {
     var row = state.lastSong;
-    var provider = pickProvider(row && row.media);
+    var provider = pickProvider(row && row.media, preferredKey);
     if (!provider || (!provider.embed_src && !provider.audio_src)) return;
-    open(row);
+    open(row, provider);
     var playBtn = document.getElementById("player-play-btn");
     if (playBtn) playBtn.textContent = "Playing";
   }
@@ -1842,15 +1907,40 @@ document.addEventListener("click", function(e){
 function renderExternalLinksForRow(row, containerEl) {
   if (!containerEl) return;
   var m = (row && row.media) ? row.media : {};
-  var links = [];
+  containerEl.innerHTML = "";
 
-  var amUrl = (m.applemusic && (m.applemusic.url || m.applemusic.trackViewUrl)) ? (m.applemusic.url || m.applemusic.trackViewUrl) : null;
-  if (amUrl) links.push('<a target="_blank" rel="noopener" href="' + amUrl + '">Apple</a>');
-  if (m.spotify && m.spotify.url) links.push('<a target="_blank" rel="noopener" href="' + m.spotify.url + '">Spotify</a>');
-  if (m.deezer && m.deezer.url) links.push('<a target="_blank" rel="noopener" href="' + m.deezer.url + '">Deezer</a>');
-  if (m.bandcamp && m.bandcamp.url) links.push('<a target="_blank" rel="noopener" href="' + m.bandcamp.url + '">Bandcamp</a>');
+  function addPlayButton(providerKey, label) {
+    var button = document.createElement("button");
+    button.type = "button";
+    button.className = "provider-play-link";
+    button.textContent = label;
+    button.addEventListener("click", function() {
+      if (window.Race2Player && typeof window.Race2Player.play === "function") {
+        window.Race2Player.play(providerKey);
+      }
+    });
+    containerEl.appendChild(button);
+  }
 
-  containerEl.innerHTML = links.join("");
+  var youtubeId = getYouTubeVideoId(m.youtube);
+  if (youtubeId) {
+    addPlayButton("youtube", "Play YouTube");
+  } else {
+    var searchLink = document.createElement("a");
+    searchLink.target = "_blank";
+    searchLink.rel = "noopener";
+    searchLink.href = getYouTubeSearchUrl(m.youtube, row);
+    searchLink.textContent = "Search YouTube";
+    containerEl.appendChild(searchLink);
+  }
+
+  var spotify = m.spotify;
+  if (spotify && (spotify.embed_src || spotify.id || spotify.url)) addPlayButton("spotify", "Play Spotify");
+
+  var apple = m.applemusic || m.appleMusic || m.apple;
+  if (apple && (apple.previewUrl || apple.url || apple.trackViewUrl)) addPlayButton("applemusic", "Play Apple Music");
+
+  if (m.bandcamp && (m.bandcamp.embed_src || m.bandcamp.url)) addPlayButton("bandcamp", "Play Bandcamp");
 }
 
 /* ===================== Charts ===================== */

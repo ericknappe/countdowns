@@ -5,7 +5,7 @@ A static dashboard adapted from the repository's single-file countdown engine. T
 ## Data files
 
 - `data/cd2026.json` is the countdown snapshot. The checked-in file is the starting sample; the Mac poller replaces it only when the fetched XPN data changes and then commits/pushes that file.
-- `data/media-links.json` contains optional Spotify, Apple Music, Deezer, and Bandcamp links keyed by the source song `id`. The poller never changes this file.
+- `data/media-links.json` contains optional YouTube, Spotify, and Apple Music links keyed by the source song `id`. The poller never changes this file.
 - `data/media-links.example.json` shows the sidecar format. Its IDs and provider links are placeholders, not playable links.
 
 Each sidecar entry is sparse: include only provider fields you have. For example:
@@ -25,15 +25,18 @@ Each sidecar entry is sparse: include only provider fields you have. For example
         "url": "https://music.apple.com/us/song/APPLE_SONG_ID",
         "previewUrl": "https://audio-ssl.itunes.apple.com/EXAMPLE_PREVIEW.m4a"
       },
-      "deezer": {
-        "id": "DEEZER_TRACK_ID",
-        "url": "https://www.deezer.com/track/DEEZER_TRACK_ID",
-        "embed_src": "https://widget.deezer.com/widget/auto/track/DEEZER_TRACK_ID"
+      "youtube": {
+        "video_id": "VIDEOID1234",
+        "url": "https://www.youtube.com/watch?v=VIDEOID1234",
+        "embed_src": "https://www.youtube.com/embed/VIDEOID1234",
+        "search_url": "https://www.youtube.com/results?search_query=ARTIST+SONG+MOVIE"
       }
     }
   }
 }
 ```
+
+When a YouTube video ID is available, the floating player prefers the YouTube embed and displays its controls. If an entry has only `search_url` (or no YouTube data), the dashboard offers a **Search YouTube** link instead; Spotify and Apple Music remain available when present.
 
 ## Polling and open dashboards
 

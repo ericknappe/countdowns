@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T04:19:43Z",
+  "updated_at": "2026-12-06T07:13:53Z",
   "tracks": {
     "7263": {
       "youtube": {
@@ -21,12 +21,12 @@
     "7262": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Aimee+Mann+One+Magnolia",
-        "video_id": "Yf3LojyK7PA",
-        "url": "https://www.youtube.com/watch?v=Yf3LojyK7PA",
-        "embed_src": "https://www.youtube.com/embed/Yf3LojyK7PA",
+        "video_id": "LWN-glGMDkc",
+        "url": "https://www.youtube.com/watch?v=LWN-glGMDkc",
+        "embed_src": "https://www.youtube.com/embed/LWN-glGMDkc",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Aimee Mann recording of One used in Magnolia"
+        "review_note": "Magnolia opening sequence with Aimee Mann’s One"
       }
     },
     "7261": {
@@ -101,12 +101,12 @@
     "7257": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Harry+Nilsson+Coconut+Practical+Magic",
-        "video_id": "TsSuueEGQSM",
-        "url": "https://www.youtube.com/watch?v=TsSuueEGQSM",
-        "embed_src": "https://www.youtube.com/embed/TsSuueEGQSM",
+        "video_id": "Dl83duj3Bww",
+        "url": "https://www.youtube.com/watch?v=Dl83duj3Bww",
+        "embed_src": "https://www.youtube.com/embed/Dl83duj3Bww",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "official Harry Nilsson audio for Coconut"
+        "review_note": "Practical Magic Midnight Margaritas movie clip"
       },
       "spotify": {
         "id": "4o5GyaeGMgDsrclBsL3au7",
@@ -121,7 +121,13 @@
     },
     "7256": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Olivia+Newton-John+Magic+Xanadu"
+        "search_url": "https://www.youtube.com/results?search_query=Olivia+Newton-John+Magic+Xanadu",
+        "video_id": "vRFVy_9iy5s",
+        "url": "https://www.youtube.com/watch?v=vRFVy_9iy5s",
+        "embed_src": "https://www.youtube.com/embed/vRFVy_9iy5s",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Xanadu movie footage with Magic; unofficial upload"
       },
       "spotify": {
         "id": "56BSwBKWHYldQOgYLHiehs",
@@ -132,12 +138,12 @@
     "7255": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Coyote+Shivers+Sugar+High+Empire+Records",
-        "video_id": "DXyL8vHBZXk",
-        "url": "https://www.youtube.com/watch?v=DXyL8vHBZXk",
-        "embed_src": "https://www.youtube.com/embed/DXyL8vHBZXk",
+        "video_id": "jwIYdlO7yWk",
+        "url": "https://www.youtube.com/watch?v=jwIYdlO7yWk",
+        "embed_src": "https://www.youtube.com/embed/jwIYdlO7yWk",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Coyote Shivers official music video for Sugarhigh"
+        "review_note": "Empire Records rooftop performance with Renee Zellweger and Coyote Shivers; unofficial upload"
       }
     },
     "7254": {
@@ -148,7 +154,7 @@
         "embed_src": "https://www.youtube.com/embed/RvnkAtWcKYg",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "official Paramore video; described as from Twilight soundtrack"
+        "review_note": "Official Paramore video for Decode from the Twilight soundtrack"
       },
       "spotify": {
         "id": "1ZLtE9tSJdaUiIJ9YoKHQe",
@@ -164,12 +170,12 @@
     "7252": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Blackway+%26+Black+Caviar+What%5C%27s+Up+Danger+Spider-Man%3A+Into+the+Spider-Verse",
-        "video_id": "nZFNut0RGlQ",
-        "url": "https://www.youtube.com/watch?v=nZFNut0RGlQ",
-        "embed_src": "https://www.youtube.com/embed/nZFNut0RGlQ",
+        "video_id": "K8tzS0CmlXE",
+        "url": "https://www.youtube.com/watch?v=K8tzS0CmlXE",
+        "embed_src": "https://www.youtube.com/embed/K8tzS0CmlXE",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Republic Records video for Whats Up Danger from Spider-Man: Into the Spider-Verse soundtrack"
+        "review_note": "Spider-Man: Into the Spider-Verse scene with What’s Up Danger; unofficial upload"
       },
       "spotify": {
         "id": "4vYQDYuoCOSYGdQgr4IBKw",
@@ -180,12 +186,12 @@
     "7251": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Righteous+Brothers+You%5C%27ve+Lost+That+Lovin%5C%27+Feelin%5C%27+Top+Gun",
-        "video_id": "wMvH4OrYBGs",
-        "url": "https://www.youtube.com/watch?v=wMvH4OrYBGs",
-        "embed_src": "https://www.youtube.com/embed/wMvH4OrYBGs",
+        "video_id": "Y7YyC3Z1dbg",
+        "url": "https://www.youtube.com/watch?v=Y7YyC3Z1dbg",
+        "embed_src": "https://www.youtube.com/embed/Y7YyC3Z1dbg",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "UMG single-version audio for the Righteous Brothers recording"
+        "review_note": "Verified Fandango Top Gun movie clip"
       },
       "spotify": {
         "id": "5GMw6X6BbCDGO9gApQYRSa",
@@ -196,12 +202,12 @@
     "7250": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Van+Halen+Everybody+Wants+Some%21%21+Better+Off+Dead",
-        "video_id": "4EI8JN-fSLo",
-        "url": "https://www.youtube.com/watch?v=4EI8JN-fSLo",
-        "embed_src": "https://www.youtube.com/embed/4EI8JN-fSLo",
+        "video_id": "YDsKGyu0F98",
+        "url": "https://www.youtube.com/watch?v=YDsKGyu0F98",
+        "embed_src": "https://www.youtube.com/embed/YDsKGyu0F98",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "official Van Halen audio; Women and Children First album version"
+        "review_note": "Better Off Dead hamburger scene with Everybody Wants Some; unofficial upload"
       },
       "spotify": {
         "id": "58u7QHx8UqAU6R0qFpK57c",
@@ -227,13 +233,7 @@
     },
     "7248": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Richard+O%5C%27Brien+Science+Fiction%2FDouble+Feature+Rocky+Horror+Picture+Show",
-        "video_id": "mBRzk-YFAis",
-        "url": "https://www.youtube.com/watch?v=mBRzk-YFAis",
-        "embed_src": "https://www.youtube.com/embed/mBRzk-YFAis",
-        "type": "video",
-        "source": "manual_web_search_user_approved",
-        "review_note": "Richard O’Brien and Richard Hartley original Rocky Horror soundtrack audio"
+        "search_url": "https://www.youtube.com/results?search_query=Richard+O%5C%27Brien+Science+Fiction%2FDouble+Feature+Rocky+Horror+Picture+Show"
       },
       "spotify": {
         "id": "7BUzG8aSzgPQdIuvWFzZvm",
@@ -243,7 +243,13 @@
     },
     "7247": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Randy+Newman+It%5C%27s+A+Jungle+Out+There+Monk"
+        "search_url": "https://www.youtube.com/results?search_query=Randy+Newman+It%5C%27s+A+Jungle+Out+There+Monk",
+        "video_id": "L_IOsLYVKkY",
+        "url": "https://www.youtube.com/watch?v=L_IOsLYVKkY",
+        "embed_src": "https://www.youtube.com/embed/L_IOsLYVKkY",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Monk opening intro with It’s a Jungle Out There; unofficial upload"
       },
       "applemusic": {
         "id": "1239383120",
@@ -258,23 +264,35 @@
     },
     "7246": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Cast+Recording+Springtime+For+Hitler+The+Producers"
+        "search_url": "https://www.youtube.com/results?search_query=Cast+Recording+Springtime+For+Hitler+The+Producers",
+        "video_id": "ovCf9VRLnDY",
+        "url": "https://www.youtube.com/watch?v=ovCf9VRLnDY",
+        "embed_src": "https://www.youtube.com/embed/ovCf9VRLnDY",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "The Producers (1968) Springtime for Hitler scene; unofficial upload"
       }
     },
     "7245": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Liza+Minelli+Cabaret+Cabaret"
+        "search_url": "https://www.youtube.com/results?search_query=Liza+Minelli+Cabaret+Cabaret",
+        "video_id": "MY2_Nlx1q4I",
+        "url": "https://www.youtube.com/watch?v=MY2_Nlx1q4I",
+        "embed_src": "https://www.youtube.com/embed/MY2_Nlx1q4I",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Licensed Movieclips Cabaret performance"
       }
     },
     "7244": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Ryan+Bingham+The+Weary+Kind+Crazy+Heart",
-        "video_id": "6ZMnIP7Qs6M",
-        "url": "https://www.youtube.com/watch?v=6ZMnIP7Qs6M",
-        "embed_src": "https://www.youtube.com/embed/6ZMnIP7Qs6M",
+        "video_id": "zelvaxvTaUk",
+        "url": "https://www.youtube.com/watch?v=zelvaxvTaUk",
+        "embed_src": "https://www.youtube.com/embed/zelvaxvTaUk",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Ryan Bingham official audio titled Theme from Crazy Heart"
+        "review_note": "Searchlight Pictures performance clip for The Weary Kind"
       },
       "spotify": {
         "id": "5uqQQtXsY2HJLbPVPwcz6C",
@@ -284,7 +302,13 @@
     },
     "7243": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Nancy+Sinatra+You+Only+Live+Twice+You+Only+Live+Twice"
+        "search_url": "https://www.youtube.com/results?search_query=Nancy+Sinatra+You+Only+Live+Twice+You+Only+Live+Twice",
+        "video_id": "5H-vx87Arq8",
+        "url": "https://www.youtube.com/watch?v=5H-vx87Arq8",
+        "embed_src": "https://www.youtube.com/embed/5H-vx87Arq8",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "You Only Live Twice film opening titles with Nancy Sinatra title song"
       }
     },
     "7242": {
@@ -304,23 +328,35 @@
     },
     "7241": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+Muppets+Movin%5C%27+Right+Along+The+Muppet+Movie"
+        "search_url": "https://www.youtube.com/results?search_query=The+Muppets+Movin%5C%27+Right+Along+The+Muppet+Movie",
+        "video_id": "6w316aA8ed8",
+        "url": "https://www.youtube.com/watch?v=6w316aA8ed8",
+        "embed_src": "https://www.youtube.com/embed/6w316aA8ed8",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Movin’ Right Along scene from The Muppet Movie; unofficial upload"
       }
     },
     "7240": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Talking+Heads+Life+During+Wartime+%28Live%29+Stop+Making+Sense",
-        "video_id": "HBdncu7C2OU",
-        "url": "https://www.youtube.com/watch?v=HBdncu7C2OU",
-        "embed_src": "https://www.youtube.com/embed/HBdncu7C2OU",
+        "video_id": "bVsGuHi7Fdc",
+        "url": "https://www.youtube.com/watch?v=bVsGuHi7Fdc",
+        "embed_src": "https://www.youtube.com/embed/bVsGuHi7Fdc",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Talking Heads live album version from Stop Making Sense"
+        "review_note": "Talking Heads performance of Life During Wartime from Stop Making Sense"
       }
     },
     "7239": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Aretha+Franklin+Respect+The+Blues+Brothers"
+        "search_url": "https://www.youtube.com/results?search_query=Aretha+Franklin+Respect+The+Blues+Brothers",
+        "video_id": "7ZaMN8fTSJw",
+        "url": "https://www.youtube.com/watch?v=7ZaMN8fTSJw",
+        "embed_src": "https://www.youtube.com/embed/7ZaMN8fTSJw",
+        "type": "video",
+        "source": "user_supplied",
+        "review_note": "User-selected YouTube link for rank 605"
       },
       "spotify": {
         "id": "7s25THrKz86DM225dOYwnr",
@@ -430,12 +466,12 @@
     "7232": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Joan+Osborne+What+Becomes+Of+The+Brokenhearted+Standing+in+the+Shadows+of+Motown",
-        "video_id": "MBzuNZ9DlnI",
-        "url": "https://www.youtube.com/watch?v=MBzuNZ9DlnI",
-        "embed_src": "https://www.youtube.com/embed/MBzuNZ9DlnI",
+        "video_id": "gA0GcXV2njY",
+        "url": "https://www.youtube.com/watch?v=gA0GcXV2njY",
+        "embed_src": "https://www.youtube.com/embed/gA0GcXV2njY",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Motown video: Funk Brothers featuring Joan Osborne from Standing in the Shadows of Motown"
+        "review_note": "Joan Osborne and the Funk Brothers perform the song in Standing in the Shadows of Motown; unofficial upload"
       },
       "spotify": {
         "id": "50cxXpavbGn2ynDwjuN6qM",
@@ -531,12 +567,12 @@
     "7226": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Dr.+Teeth+and+the+Electric+Mayhem+Can+You+Picture+That%3F+The+Muppet+Movie",
-        "video_id": "Yu3KJEKC7ew",
-        "url": "https://www.youtube.com/watch?v=Yu3KJEKC7ew",
-        "embed_src": "https://www.youtube.com/embed/Yu3KJEKC7ew",
+        "video_id": "XoKFBjd5-F8",
+        "url": "https://www.youtube.com/watch?v=XoKFBjd5-F8",
+        "embed_src": "https://www.youtube.com/embed/XoKFBjd5-F8",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Universal Music Group soundtrack version of Can You Picture That?"
+        "review_note": "Can You Picture That? performance from The Muppet Movie; unofficial upload"
       },
       "spotify": {
         "id": "3XbiTbEktENk8Y242Y2Sy5",
@@ -547,12 +583,12 @@
     "7225": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Wilson+Phillips+Hold+On+Bridesmaids",
-        "video_id": "uIbXvaE39wM",
-        "url": "https://www.youtube.com/watch?v=uIbXvaE39wM",
-        "embed_src": "https://www.youtube.com/embed/uIbXvaE39wM",
+        "video_id": "tf4fLKnv7sw",
+        "url": "https://www.youtube.com/watch?v=tf4fLKnv7sw",
+        "embed_src": "https://www.youtube.com/embed/tf4fLKnv7sw",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Official Wilson Phillips music video for Hold On; selected over Bridesmaids clip"
+        "review_note": "Bridesmaids wedding scene with Wilson Phillips performing Hold On"
       }
     },
     "7224": {
@@ -585,12 +621,12 @@
     "7222": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Billy+Joel+Vienna+13+Going+on+30",
-        "video_id": "wccRif2DaGs",
-        "url": "https://www.youtube.com/watch?v=wccRif2DaGs",
-        "embed_src": "https://www.youtube.com/embed/wccRif2DaGs",
+        "video_id": "4T2rWBNGliI",
+        "url": "https://www.youtube.com/watch?v=4T2rWBNGliI",
+        "embed_src": "https://www.youtube.com/embed/4T2rWBNGliI",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Billy Joel official audio for Vienna"
+        "review_note": "13 Going on 30 scene featuring Billy Joel’s Vienna"
       },
       "spotify": {
         "id": "7gREIuHognJFspylIDJ94p",
@@ -606,12 +642,12 @@
     "7221": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=George+Harrison+What+Is+Life+Goodfellas",
-        "video_id": "fiH9edd25Bc",
-        "url": "https://www.youtube.com/watch?v=fiH9edd25Bc",
-        "embed_src": "https://www.youtube.com/embed/fiH9edd25Bc",
+        "video_id": "qo86tUH22dg",
+        "url": "https://www.youtube.com/watch?v=qo86tUH22dg",
+        "embed_src": "https://www.youtube.com/embed/qo86tUH22dg",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "George Harrison official video for What Is Life"
+        "review_note": "Goodfellas helicopter scene featuring George Harrison’s What Is Life"
       },
       "spotify": {
         "id": "0Nux6Q8aJZ1i4vUpPDBvlX",
@@ -622,23 +658,23 @@
     "7220": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Peggy+Wood+Climb+Ev%5C%27ry+Mountain+The+Sound+of+Music",
-        "video_id": "LjmAPh_sdtE",
-        "url": "https://www.youtube.com/watch?v=LjmAPh_sdtE",
-        "embed_src": "https://www.youtube.com/embed/LjmAPh_sdtE",
+        "video_id": "iu4Tid9AzSM",
+        "url": "https://www.youtube.com/watch?v=iu4Tid9AzSM",
+        "embed_src": "https://www.youtube.com/embed/iu4Tid9AzSM",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Peggy Wood soundtrack recording of Climb Ev’ry Mountain"
+        "review_note": "Rodgers & Hammerstein official Sound of Music video performed by Peggy Wood"
       }
     },
     "7219": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Noel+Harrison+Windmills+Of+Your+Mind+The+Thomas+Crown+Affair+%281968%29",
-        "video_id": "WEhS9Y9HYjU",
-        "url": "https://www.youtube.com/watch?v=WEhS9Y9HYjU",
-        "embed_src": "https://www.youtube.com/embed/WEhS9Y9HYjU",
+        "video_id": "aEG7VZnN0mg",
+        "url": "https://www.youtube.com/watch?v=aEG7VZnN0mg",
+        "embed_src": "https://www.youtube.com/embed/aEG7VZnN0mg",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Noel Harrison sings the Thomas Crown Affair recording"
+        "review_note": "Thomas Crown Affair glider scene featuring Noel Harrison’s song"
       },
       "spotify": {
         "id": "0CPQIqBFrj299pqNSglTb1",
@@ -681,12 +717,12 @@
     "7216": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Ewan+McGregor+Your+Song+Moulin+Rouge",
-        "video_id": "HatxxtiVCzs",
-        "url": "https://www.youtube.com/watch?v=HatxxtiVCzs",
-        "embed_src": "https://www.youtube.com/embed/HatxxtiVCzs",
+        "video_id": "lgRkMyW_J5U",
+        "url": "https://www.youtube.com/watch?v=lgRkMyW_J5U",
+        "embed_src": "https://www.youtube.com/embed/lgRkMyW_J5U",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Ewan McGregor soundtrack audio for Your Song"
+        "review_note": "Moulin Rouge scene featuring Ewan McGregor singing Your Song"
       },
       "spotify": {
         "id": "1rDklEm1rIKphZ7EvWinHm",
@@ -697,12 +733,12 @@
     "7215": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Rhythm+Heritage+Theme+from+%5C%22S.W.A.T.%5C%22+S.W.A.T.",
-        "video_id": "z6-EjIA-vPk",
-        "url": "https://www.youtube.com/watch?v=z6-EjIA-vPk",
-        "embed_src": "https://www.youtube.com/embed/z6-EjIA-vPk",
+        "video_id": "BcQzjVdfpX4",
+        "url": "https://www.youtube.com/watch?v=BcQzjVdfpX4",
+        "embed_src": "https://www.youtube.com/embed/BcQzjVdfpX4",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Rhythm Heritage Theme from S.W.A.T., Disco-Fied album version"
+        "review_note": "Official Rhythm Heritage recording; the S.W.A.T. show used a different recording"
       },
       "applemusic": {
         "id": "1443205286",
@@ -713,12 +749,12 @@
     "7214": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Who+Baba+O%5C%27Riley+Joe+Pera+Talks+with+You",
-        "video_id": "rIbMbXjbW98",
-        "url": "https://www.youtube.com/watch?v=rIbMbXjbW98",
-        "embed_src": "https://www.youtube.com/embed/rIbMbXjbW98",
+        "video_id": "I79YNDYrUno",
+        "url": "https://www.youtube.com/watch?v=I79YNDYrUno",
+        "embed_src": "https://www.youtube.com/embed/I79YNDYrUno",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "The Who original Who’s Next album audio for Baba O’Riley"
+        "review_note": "Adult Swim Joe Pera clip discovering The Who and Baba O’Riley"
       }
     },
     "7213": {
@@ -728,7 +764,13 @@
     },
     "7212": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=U2+Until+The+End+Of+The+World+Until+the+End+of+the+World"
+        "search_url": "https://www.youtube.com/results?search_query=U2+Until+The+End+Of+The+World+Until+the+End+of+the+World",
+        "video_id": "ekEhwwudVRA",
+        "url": "https://www.youtube.com/watch?v=ekEhwwudVRA",
+        "embed_src": "https://www.youtube.com/embed/ekEhwwudVRA",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "U2 official music video"
       },
       "spotify": {
         "id": "04i90Qo67c3MKp9OBtR48I",
@@ -743,7 +785,13 @@
     },
     "7211": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Glenn+Frey+Smuggler%5C%27s+Blues+Miami+Vice"
+        "search_url": "https://www.youtube.com/results?search_query=Glenn+Frey+Smuggler%5C%27s+Blues+Miami+Vice",
+        "video_id": "LSXKyHM133c",
+        "url": "https://www.youtube.com/watch?v=LSXKyHM133c",
+        "embed_src": "https://www.youtube.com/embed/LSXKyHM133c",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Glenn Frey verified music video"
       },
       "spotify": {
         "id": "2mUSUOsodxXcJ3HloZyYtk",
@@ -758,7 +806,13 @@
     },
     "7210": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Jon+Bon+Jovi+Blaze+Of+Glory+Young+Guns+II"
+        "search_url": "https://www.youtube.com/results?search_query=Jon+Bon+Jovi+Blaze+Of+Glory+Young+Guns+II",
+        "video_id": "MfmYCM4CS8o",
+        "url": "https://www.youtube.com/watch?v=MfmYCM4CS8o",
+        "embed_src": "https://www.youtube.com/embed/MfmYCM4CS8o",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Jon Bon Jovi official music video"
       },
       "spotify": {
         "id": "1sUTfgduT0WIQO8kXKXxLC",
@@ -768,17 +822,35 @@
     },
     "7209": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Fleetwood+Mac+Tusk+The+Americans"
+        "search_url": "https://www.youtube.com/results?search_query=Fleetwood+Mac+Tusk+The+Americans",
+        "video_id": "HUEnClgFXbI",
+        "url": "https://www.youtube.com/watch?v=HUEnClgFXbI",
+        "embed_src": "https://www.youtube.com/embed/HUEnClgFXbI",
+        "type": "video",
+        "source": "user_provided",
+        "review_note": "User-provided YouTube link for rank 635"
       }
     },
     "7208": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Earle+Hagen+and+Andy+Griffith+The+Fishin%5C%27+Hole+The+Andy+Griffith+Show"
+        "search_url": "https://www.youtube.com/results?search_query=Earle+Hagen+and+Andy+Griffith+The+Fishin%5C%27+Hole+The+Andy+Griffith+Show",
+        "video_id": "bytOoyF4Eqk",
+        "url": "https://www.youtube.com/watch?v=bytOoyF4Eqk",
+        "embed_src": "https://www.youtube.com/embed/bytOoyF4Eqk",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "The Andy Griffith Show opening theme"
       }
     },
     "7207": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Sophie+Ellis-Bextor+Murder+on+the+Dancefloor+Saltburn"
+        "search_url": "https://www.youtube.com/results?search_query=Sophie+Ellis-Bextor+Murder+on+the+Dancefloor+Saltburn",
+        "video_id": "hAx6mYeC6pY",
+        "url": "https://www.youtube.com/watch?v=hAx6mYeC6pY",
+        "embed_src": "https://www.youtube.com/embed/hAx6mYeC6pY",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Sophie Ellis-Bextor official music video"
       },
       "spotify": {
         "id": "4tKGFmENO69tZR9ahgZu48",
@@ -793,12 +865,24 @@
     },
     "7206": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Mickey+%26+Sylvia+Love+Is+Strange+Dirty+Dancing"
+        "search_url": "https://www.youtube.com/results?search_query=Mickey+%26+Sylvia+Love+Is+Strange+Dirty+Dancing",
+        "video_id": "8NDvPq6KFYM",
+        "url": "https://www.youtube.com/watch?v=8NDvPq6KFYM",
+        "embed_src": "https://www.youtube.com/embed/8NDvPq6KFYM",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Dirty Dancing scene with the song playing"
       }
     },
     "7205": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=David+Bowie+Absolute+Beginners+Absolute+Beginners"
+        "search_url": "https://www.youtube.com/results?search_query=David+Bowie+Absolute+Beginners+Absolute+Beginners",
+        "video_id": "iCJLOXqnT2I",
+        "url": "https://www.youtube.com/watch?v=iCJLOXqnT2I",
+        "embed_src": "https://www.youtube.com/embed/iCJLOXqnT2I",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "David Bowie official music video for the film theme"
       },
       "spotify": {
         "id": "5PBFhuXB9tgBaP31nfbkS5",
@@ -808,12 +892,24 @@
     },
     "7204": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Donovan+The+Hurdy+Gurdy+Man+Zodiac"
+        "search_url": "https://www.youtube.com/results?search_query=Donovan+The+Hurdy+Gurdy+Man+Zodiac",
+        "video_id": "aVr4IAIaJNc",
+        "url": "https://www.youtube.com/watch?v=aVr4IAIaJNc",
+        "embed_src": "https://www.youtube.com/embed/aVr4IAIaJNc",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Donovan official music video"
       }
     },
     "7203": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+Clash+Should+I+Stay+Or+Should+I+Go%3F+Stranger+Things"
+        "search_url": "https://www.youtube.com/results?search_query=The+Clash+Should+I+Stay+Or+Should+I+Go%3F+Stranger+Things",
+        "video_id": "vhFPHYgILN0",
+        "url": "https://www.youtube.com/watch?v=vhFPHYgILN0",
+        "embed_src": "https://www.youtube.com/embed/vhFPHYgILN0",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Netflix Stranger Things season 5 flashback: Will sings the song; original season 1 clip not located"
       },
       "spotify": {
         "id": "39shmbIHICJ2Wxnk1fPSdz",
@@ -823,7 +919,13 @@
     },
     "7202": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Madonna+Live+To+Tell+At+Close+Range"
+        "search_url": "https://www.youtube.com/results?search_query=Madonna+Live+To+Tell+At+Close+Range",
+        "video_id": "CiunxIajteE",
+        "url": "https://www.youtube.com/watch?v=CiunxIajteE",
+        "embed_src": "https://www.youtube.com/embed/CiunxIajteE",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "At Close Range movie footage with Live to Tell; fan-uploaded clip"
       },
       "spotify": {
         "id": "095MMFhB9qxPx2VsmvjnUs",
@@ -838,12 +940,24 @@
     },
     "7201": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+Rolling+Stones+Can%5C%27t+You+Hear+Me+Knockin%5C%27+Casino"
+        "search_url": "https://www.youtube.com/results?search_query=The+Rolling+Stones+Can%5C%27t+You+Hear+Me+Knockin%5C%27+Casino",
+        "video_id": "d5CTEQ8SeIs",
+        "url": "https://www.youtube.com/watch?v=d5CTEQ8SeIs",
+        "embed_src": "https://www.youtube.com/embed/d5CTEQ8SeIs",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Casino montage with the full Rolling Stones recording"
       }
     },
     "7200": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Folk+Implosion+Natural+One+Kids"
+        "search_url": "https://www.youtube.com/results?search_query=Folk+Implosion+Natural+One+Kids",
+        "video_id": "BZuJpgX_j9c",
+        "url": "https://www.youtube.com/watch?v=BZuJpgX_j9c",
+        "embed_src": "https://www.youtube.com/embed/BZuJpgX_j9c",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official Folk Implosion video; Natural One was on the Kids soundtrack but not in the film"
       },
       "spotify": {
         "id": "1dJ16Kc7WYHlDlazaWU7nj",
@@ -853,7 +967,13 @@
     },
     "7199": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Cast+of+Rent+Seasons+Of+Love+Rent"
+        "search_url": "https://www.youtube.com/results?search_query=Cast+of+Rent+Seasons+Of+Love+Rent",
+        "video_id": "UvyHuse6buY",
+        "url": "https://www.youtube.com/watch?v=UvyHuse6buY",
+        "embed_src": "https://www.youtube.com/embed/UvyHuse6buY",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Rent film opening performance of Seasons of Love; fan-uploaded clip"
       },
       "spotify": {
         "id": "3SnXIPWciHwAS04oKdPC0l",
@@ -863,7 +983,13 @@
     },
     "7295": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Kermit+The+Frog%0D%0A+Bein%27+Green+Sesame+Street"
+        "search_url": "https://www.youtube.com/results?search_query=Kermit+The+Frog%0D%0A+Bein%27+Green+Sesame+Street",
+        "video_id": "RIOiwg2iHio",
+        "url": "https://www.youtube.com/watch?v=RIOiwg2iHio",
+        "embed_src": "https://www.youtube.com/embed/RIOiwg2iHio",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Kermit’s original Sesame Street performance, 1969"
       },
       "spotify": {
         "id": "6dJMoUQzWFnHDcp660gn3X",
@@ -873,7 +999,13 @@
     },
     "7198": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Van+Morrison+Glad+Tidings+The+Sopranos"
+        "search_url": "https://www.youtube.com/results?search_query=Van+Morrison+Glad+Tidings+The+Sopranos",
+        "video_id": "ONWKzOVSh5A",
+        "url": "https://www.youtube.com/watch?v=ONWKzOVSh5A",
+        "embed_src": "https://www.youtube.com/embed/ONWKzOVSh5A",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "The Sopranos scene with Glad Tidings during Tony B’s death"
       },
       "spotify": {
         "id": "1V3Eip6APhGPat25IFCqzB",
@@ -888,7 +1020,13 @@
     },
     "7197": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=M.I.A.+Paper+Planes+Slumdog+Millionaire"
+        "search_url": "https://www.youtube.com/results?search_query=M.I.A.+Paper+Planes+Slumdog+Millionaire",
+        "video_id": "mV912uiRM_A",
+        "url": "https://www.youtube.com/watch?v=mV912uiRM_A",
+        "embed_src": "https://www.youtube.com/embed/mV912uiRM_A",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Searchlight Pictures Slumdog Millionaire train clip; film uses the DFA remix"
       },
       "spotify": {
         "id": "1ixbwbeBi5ufN4noUKmW5a",
@@ -903,7 +1041,13 @@
     },
     "7196": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Rick+Springfield+Jessie%5C%27s+Girl+Boogie+Nights"
+        "search_url": "https://www.youtube.com/results?search_query=Rick+Springfield+Jessie%5C%27s+Girl+Boogie+Nights",
+        "video_id": "HFWY5oIQvkE",
+        "url": "https://www.youtube.com/watch?v=HFWY5oIQvkE",
+        "embed_src": "https://www.youtube.com/embed/HFWY5oIQvkE",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Boogie Nights mixtape scene; includes Jessie’s Girl in a song medley"
       },
       "spotify": {
         "id": "5RsUlxLto4NZbhJpqJbHfN",
@@ -918,7 +1062,13 @@
     },
     "7195": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Iron+Butterfly+In-a-gadda-da-vida+Manhunter"
+        "search_url": "https://www.youtube.com/results?search_query=Iron+Butterfly+In-a-gadda-da-vida+Manhunter",
+        "video_id": "qqvpWlQyAOQ",
+        "url": "https://www.youtube.com/watch?v=qqvpWlQyAOQ",
+        "embed_src": "https://www.youtube.com/embed/qqvpWlQyAOQ",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official UMG soundtrack audio; no suitable Manhunter scene clip located"
       },
       "spotify": {
         "id": "4IVWQqrvQhcaEzmFoUjoHd",
@@ -928,7 +1078,13 @@
     },
     "7194": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Roxy+Music+More+Than+This+Lost+in+Translation"
+        "search_url": "https://www.youtube.com/results?search_query=Roxy+Music+More+Than+This+Lost+in+Translation",
+        "video_id": "kOnde5c7OG8",
+        "url": "https://www.youtube.com/watch?v=kOnde5c7OG8",
+        "embed_src": "https://www.youtube.com/embed/kOnde5c7OG8",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official Roxy Music music video; original recording"
       },
       "spotify": {
         "id": "6N7gPTru90HYLRUIVDQ185",
@@ -943,12 +1099,24 @@
     },
     "7193": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=%5C%27Mike+Curb+Congregation+Burning+Bridges+Kelly%27s+Heroes"
+        "search_url": "https://www.youtube.com/results?search_query=%5C%27Mike+Curb+Congregation+Burning+Bridges+Kelly%27s+Heroes",
+        "video_id": "A81OKux4aks",
+        "url": "https://www.youtube.com/watch?v=A81OKux4aks",
+        "embed_src": "https://www.youtube.com/embed/A81OKux4aks",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official Curb Records audio from Kelly’s Heroes"
       }
     },
     "7192": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Prince+%26+The+Revolution+I+Would+Die+4+U+Purple+Rain"
+        "search_url": "https://www.youtube.com/results?search_query=Prince+%26+The+Revolution+I+Would+Die+4+U+Purple+Rain",
+        "video_id": "SVEFRQavTNI",
+        "url": "https://www.youtube.com/watch?v=SVEFRQavTNI",
+        "embed_src": "https://www.youtube.com/embed/SVEFRQavTNI",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official Prince video; live 1984 performance"
       },
       "spotify": {
         "id": "0wZugT8i5Oaq8HyJHxbkCj",
@@ -958,7 +1126,13 @@
     },
     "7191": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Emilia+Jones+Both+Sides+Now+CODA"
+        "search_url": "https://www.youtube.com/results?search_query=Emilia+Jones+Both+Sides+Now+CODA",
+        "video_id": "_2AoLkzqJlU",
+        "url": "https://www.youtube.com/watch?v=_2AoLkzqJlU",
+        "embed_src": "https://www.youtube.com/embed/_2AoLkzqJlU",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Emilia Jones performance from CODA"
       },
       "spotify": {
         "id": "5w94qYPwVF5UNW1RoE80AA",
@@ -988,7 +1162,13 @@
     },
     "7189": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Olivia+Newton-John+Hopelessly+Devoted+To+You+Grease"
+        "search_url": "https://www.youtube.com/results?search_query=Olivia+Newton-John+Hopelessly+Devoted+To+You+Grease",
+        "video_id": "aqIYxDk4vh8",
+        "url": "https://www.youtube.com/watch?v=aqIYxDk4vh8",
+        "embed_src": "https://www.youtube.com/embed/aqIYxDk4vh8",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Licensed Grease scene from Movieclips"
       },
       "spotify": {
         "id": "5nNpVC9AC6DWgrT5RX0e0b",
@@ -998,7 +1178,13 @@
     },
     "7188": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Vanessa+Carlton+A+Thousand+Miles+White+Chicks"
+        "search_url": "https://www.youtube.com/results?search_query=Vanessa+Carlton+A+Thousand+Miles+White+Chicks",
+        "video_id": "hKxqZRuRIr4",
+        "url": "https://www.youtube.com/watch?v=hKxqZRuRIr4",
+        "embed_src": "https://www.youtube.com/embed/hKxqZRuRIr4",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "White Chicks scene clip; unofficial upload"
       },
       "spotify": {
         "id": "4w1lzcaoZ1IC2K5TwjalRP",
@@ -1028,7 +1214,13 @@
     },
     "6969": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=School+Of+Rock+Cast+School+of+Rock+School+of+Rock"
+        "search_url": "https://www.youtube.com/results?search_query=School+Of+Rock+Cast+School+of+Rock+School+of+Rock",
+        "video_id": "felGSDNwI1g",
+        "url": "https://www.youtube.com/watch?v=felGSDNwI1g",
+        "embed_src": "https://www.youtube.com/embed/felGSDNwI1g",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official School of Rock soundtrack audio"
       },
       "spotify": {
         "id": "5khUNWckizKC1tDTRRjvJp",
@@ -1043,7 +1235,13 @@
     },
     "6968": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Ray+Charles+Mess+Around+Planes%2C+Trains+and+Automobiles"
+        "search_url": "https://www.youtube.com/results?search_query=Ray+Charles+Mess+Around+Planes%2C+Trains+and+Automobiles",
+        "video_id": "Fnf9omA4jRI",
+        "url": "https://www.youtube.com/watch?v=Fnf9omA4jRI",
+        "embed_src": "https://www.youtube.com/embed/Fnf9omA4jRI",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Mess Around scene from Planes, Trains and Automobiles"
       },
       "applemusic": {
         "id": "46592140",
@@ -1058,7 +1256,13 @@
     },
     "6966": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Kym+Mazelle+Young+Hearts+Run+Free+Romeo+%2B+Juliet+%281996%29"
+        "search_url": "https://www.youtube.com/results?search_query=Kym+Mazelle+Young+Hearts+Run+Free+Romeo+%2B+Juliet+%281996%29",
+        "video_id": "O-E67BS7nSg",
+        "url": "https://www.youtube.com/watch?v=O-E67BS7nSg",
+        "embed_src": "https://www.youtube.com/embed/O-E67BS7nSg",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Romeo + Juliet film footage with the song; unofficial upload"
       }
     },
     "6965": {
@@ -1103,7 +1307,13 @@
     },
     "6962": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Clannad+I+Will+Find+You+The+Last+of+the+Mohicans"
+        "search_url": "https://www.youtube.com/results?search_query=Clannad+I+Will+Find+You+The+Last+of+the+Mohicans",
+        "video_id": "lv6VW4tMZbE",
+        "url": "https://www.youtube.com/watch?v=lv6VW4tMZbE",
+        "embed_src": "https://www.youtube.com/embed/lv6VW4tMZbE",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Fan-made Last of the Mohicans footage montage with the song"
       },
       "spotify": {
         "id": "7cBGyF4lxX2yguDPWywLgB",
@@ -1118,7 +1328,13 @@
     },
     "6961": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Flight+Of+The+Conchords+Business+Time+Flight+of+the+Conchords"
+        "search_url": "https://www.youtube.com/results?search_query=Flight+Of+The+Conchords+Business+Time+Flight+of+the+Conchords",
+        "video_id": "Hqfsukw9S6Y",
+        "url": "https://www.youtube.com/watch?v=Hqfsukw9S6Y",
+        "embed_src": "https://www.youtube.com/embed/Hqfsukw9S6Y",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official Flight of the Conchords performance from HBO One Night Stand"
       },
       "spotify": {
         "id": "0zQ3C5dOxBsiETst9j16FT",
@@ -1133,7 +1349,13 @@
     },
     "6959": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Cab+Calloway+Minnie+the+Moocher+%28Theme+Song%29+The+Blues+Brothers"
+        "search_url": "https://www.youtube.com/results?search_query=Cab+Calloway+Minnie+the+Moocher+%28Theme+Song%29+The+Blues+Brothers",
+        "video_id": "js9lgprVki4",
+        "url": "https://www.youtube.com/watch?v=js9lgprVki4",
+        "embed_src": "https://www.youtube.com/embed/js9lgprVki4",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Cab Calloway performance from The Blues Brothers"
       },
       "spotify": {
         "id": "2JOJBxwRHWYcdXiOxZmoFv",
@@ -1153,12 +1375,24 @@
     },
     "6957": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Santo+%26+Johnny+Sleepwalk+La+Bamba"
+        "search_url": "https://www.youtube.com/results?search_query=Santo+%26+Johnny+Sleepwalk+La+Bamba",
+        "video_id": "nxPUz0LdQD4",
+        "url": "https://www.youtube.com/watch?v=nxPUz0LdQD4",
+        "embed_src": "https://www.youtube.com/embed/nxPUz0LdQD4",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "official track audio; production clip not found"
       }
     },
     "6956": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Curtis+Mayfield+Move+On+Up+Bend+It+Like+Beckham"
+        "search_url": "https://www.youtube.com/results?search_query=Curtis+Mayfield+Move+On+Up+Bend+It+Like+Beckham",
+        "video_id": "0E6z_MVSsQw",
+        "url": "https://www.youtube.com/watch?v=0E6z_MVSsQw",
+        "embed_src": "https://www.youtube.com/embed/0E6z_MVSsQw",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "official Curtis Mayfield audio; production clip not found"
       },
       "spotify": {
         "id": "2qrOktpT4UcQKldz0QRCmD",
@@ -1168,7 +1402,13 @@
     },
     "6955": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Warren+Zevon+Werewolves+Of+London+The+Color+of+Money"
+        "search_url": "https://www.youtube.com/results?search_query=Warren+Zevon+Werewolves+Of+London+The+Color+of+Money",
+        "video_id": "jM-BDa7Dt6I",
+        "url": "https://www.youtube.com/watch?v=jM-BDa7Dt6I",
+        "embed_src": "https://www.youtube.com/embed/jM-BDa7Dt6I",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "production scene: The Color of Money"
       },
       "spotify": {
         "id": "6kotXaSQaGYxE62hVpdHWu",
@@ -1183,7 +1423,13 @@
     },
     "6954": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Boy+George+The+Crying+Game+The+Crying+Game"
+        "search_url": "https://www.youtube.com/results?search_query=Boy+George+The+Crying+Game+The+Crying+Game",
+        "video_id": "-EPGhjxm0G0",
+        "url": "https://www.youtube.com/watch?v=-EPGhjxm0G0",
+        "embed_src": "https://www.youtube.com/embed/-EPGhjxm0G0",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "official Boy George video"
       },
       "spotify": {
         "id": "3txSqHwGING6J7waJXN8RJ",
@@ -1198,12 +1444,21 @@
     },
     "6953": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Louis+Prima+I+Wanna+Be+Like+You+%28The+Monkey+Song%29+Jungle+Book"
+        "search_url": "https://www.youtube.com/results?search_query=Louis+Prima+I+Wanna+Be+Like+You+%28The+Monkey+Song%29+Jungle+Book",
+        "type": "search",
+        "source": "manual_web_search_user_approved",
+        "review_note": "approved search fallback; no direct video verified"
       }
     },
     "6952": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Bodeans+Closer+To+Free+Party+of+Five"
+        "search_url": "https://www.youtube.com/results?search_query=Bodeans+Closer+To+Free+Party+of+Five",
+        "video_id": "mpv8prvZufk",
+        "url": "https://www.youtube.com/watch?v=mpv8prvZufk",
+        "embed_src": "https://www.youtube.com/embed/mpv8prvZufk",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "official BoDeans video associated with Party of Five"
       },
       "spotify": {
         "id": "0xw22cJECqEQ8RlH0H4sHr",
@@ -1218,7 +1473,13 @@
     },
     "6951": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Minutemen+Corona+Jackass"
+        "search_url": "https://www.youtube.com/results?search_query=Minutemen+Corona+Jackass",
+        "video_id": "CvHhkiDnPtg",
+        "url": "https://www.youtube.com/watch?v=CvHhkiDnPtg",
+        "embed_src": "https://www.youtube.com/embed/CvHhkiDnPtg",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "official soundtrack audio: Minutemen recording"
       },
       "spotify": {
         "id": "2LUVo82IKIpCuBNSaqF0G8",
@@ -1233,7 +1494,13 @@
     },
     "6950": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Joe+Cocker+You+Can+Leave+Your+Hat+On+9+1%2F2+Weeks"
+        "search_url": "https://www.youtube.com/results?search_query=Joe+Cocker+You+Can+Leave+Your+Hat+On+9+1%2F2+Weeks",
+        "video_id": "4b04jq7NB1s",
+        "url": "https://www.youtube.com/watch?v=4b04jq7NB1s",
+        "embed_src": "https://www.youtube.com/embed/4b04jq7NB1s",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "official Joe Cocker video"
       },
       "spotify": {
         "id": "1x9iOd3K1JC6tdjGZJpFgZ",
@@ -1248,12 +1515,21 @@
     },
     "6949": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+English+Beat+March+Of+The+Swivelheads+Ferris+Bueller%27s+Day+Off"
+        "search_url": "https://www.youtube.com/results?search_query=The+English+Beat+March+Of+The+Swivelheads+Ferris+Bueller%27s+Day+Off",
+        "type": "search",
+        "source": "manual_web_search_user_approved",
+        "review_note": "approved search fallback; no direct video verified"
       }
     },
     "6948": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Sonny+Rhodes+Firefly+Main+Title+Firefly"
+        "search_url": "https://www.youtube.com/results?search_query=Sonny+Rhodes+Firefly+Main+Title+Firefly",
+        "video_id": "EZJpewvSZwo",
+        "url": "https://www.youtube.com/watch?v=EZJpewvSZwo",
+        "embed_src": "https://www.youtube.com/embed/EZJpewvSZwo",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "official soundtrack audio: Firefly main title"
       },
       "spotify": {
         "id": "08S2t26PLnzBAfN561cszM",
@@ -1268,7 +1544,13 @@
     },
     "6947": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Damien+Rice+The+Blower%5C%27s+Daughter+Closer"
+        "search_url": "https://www.youtube.com/results?search_query=Damien+Rice+The+Blower%5C%27s+Daughter+Closer",
+        "video_id": "5YXVMCHG-Nk",
+        "url": "https://www.youtube.com/watch?v=5YXVMCHG-Nk",
+        "embed_src": "https://www.youtube.com/embed/5YXVMCHG-Nk",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "official Damien Rice video featuring scenes from Closer"
       },
       "applemusic": {
         "id": "2249495",
@@ -1283,12 +1565,24 @@
     },
     "6946": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Tomoyasu+Hotei+Battle+Without+Honor+or+Humanity+Kill+Bill%3A+Volume+1"
+        "search_url": "https://www.youtube.com/results?search_query=Tomoyasu+Hotei+Battle+Without+Honor+or+Humanity+Kill+Bill%3A+Volume+1",
+        "video_id": "uFQZapU29eQ",
+        "url": "https://www.youtube.com/watch?v=uFQZapU29eQ",
+        "embed_src": "https://www.youtube.com/embed/uFQZapU29eQ",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "production scene: Kill Bill Vol. 1"
       }
     },
     "6945": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Julie+Andrews+%26+Dick+Van+Dyke+Supercalifragilisticexpialidocious+Mary+Poppins"
+        "search_url": "https://www.youtube.com/results?search_query=Julie+Andrews+%26+Dick+Van+Dyke+Supercalifragilisticexpialidocious+Mary+Poppins",
+        "video_id": "6sJZNOwkCrI",
+        "url": "https://www.youtube.com/watch?v=6sJZNOwkCrI",
+        "embed_src": "https://www.youtube.com/embed/6sJZNOwkCrI",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "soundtrack video: Julie Andrews and Dick Van Dyke recording"
       },
       "spotify": {
         "id": "7fImDWw5bcUhRbZ0w1ny4J",
@@ -1298,12 +1592,24 @@
     },
     "6944": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Geto+Boys+Still+%28edit%29+Office+Space"
+        "search_url": "https://www.youtube.com/results?search_query=Geto+Boys+Still+%28edit%29+Office+Space",
+        "video_id": "dbAOQNVP7Xk",
+        "url": "https://www.youtube.com/watch?v=dbAOQNVP7Xk",
+        "embed_src": "https://www.youtube.com/embed/dbAOQNVP7Xk",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "production scene: Office Space; Geto Boys recording"
       }
     },
     "6943": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+The+This+is+the+Day+Empire+Records"
+        "search_url": "https://www.youtube.com/results?search_query=The+The+This+is+the+Day+Empire+Records",
+        "video_id": "Nxazmzy0vAo",
+        "url": "https://www.youtube.com/watch?v=Nxazmzy0vAo",
+        "embed_src": "https://www.youtube.com/embed/Nxazmzy0vAo",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "official The The video"
       },
       "applemusic": {
         "id": "210039343",
@@ -1318,7 +1624,13 @@
     },
     "6942": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Jimi+Hendrix+If+6+Was+9+Easy+Rider"
+        "search_url": "https://www.youtube.com/results?search_query=Jimi+Hendrix+If+6+Was+9+Easy+Rider",
+        "video_id": "vZuFq4CfRR8",
+        "url": "https://www.youtube.com/watch?v=vZuFq4CfRR8",
+        "embed_src": "https://www.youtube.com/embed/vZuFq4CfRR8",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "production scene: Easy Rider"
       },
       "spotify": {
         "id": "0J3CHAStO3pNGTnYnxKZod",
@@ -1328,7 +1640,13 @@
     },
     "6941": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Miguel+%26+Natalia+Lafourcade+Remember+Me+Coco"
+        "search_url": "https://www.youtube.com/results?search_query=Miguel+%26+Natalia+Lafourcade+Remember+Me+Coco",
+        "video_id": "E7VPdpEV1m0",
+        "url": "https://www.youtube.com/watch?v=E7VPdpEV1m0",
+        "embed_src": "https://www.youtube.com/embed/E7VPdpEV1m0",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "official DisneyMusicVEVO video: Miguel and Natalia Lafourcade"
       },
       "spotify": {
         "id": "3pCgIUkmRHKydu9HE03QKY",
@@ -1338,7 +1656,13 @@
     },
     "6940": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Fire+Inc+Tonight+Is+What+It+Means+to+Be+Young+Streets+of+Fire"
+        "search_url": "https://www.youtube.com/results?search_query=Fire+Inc+Tonight+Is+What+It+Means+to+Be+Young+Streets+of+Fire",
+        "video_id": "iVr15gWYUek",
+        "url": "https://www.youtube.com/watch?v=iVr15gWYUek",
+        "embed_src": "https://www.youtube.com/embed/iVr15gWYUek",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "official soundtrack audio: Fire Inc"
       },
       "spotify": {
         "id": "5kipcj9XzSz7DD13xqF9sy",
@@ -1353,12 +1677,24 @@
     },
     "6939": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+Kingsmen+Louie+Louie+Animal+House"
+        "search_url": "https://www.youtube.com/results?search_query=The+Kingsmen+Louie+Louie+Animal+House",
+        "video_id": "xKt75jUuKJY",
+        "url": "https://www.youtube.com/watch?v=xKt75jUuKJY",
+        "embed_src": "https://www.youtube.com/embed/xKt75jUuKJY",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "exact Kingsmen recording; not the separate Animal House cast performance"
       }
     },
     "6938": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Cynthia+Erivo+%26+Ariana+Grande+Defying+Gravity+Wicked"
+        "search_url": "https://www.youtube.com/results?search_query=Cynthia+Erivo+%26+Ariana+Grande+Defying+Gravity+Wicked",
+        "video_id": "qeqj5GnoFUY",
+        "url": "https://www.youtube.com/watch?v=qeqj5GnoFUY",
+        "embed_src": "https://www.youtube.com/embed/qeqj5GnoFUY",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "official Wicked soundtrack video: Cynthia Erivo and Ariana Grande"
       },
       "spotify": {
         "id": "5QMrH5nszZZR3nefIj6Mar",
@@ -1663,7 +1999,13 @@
     },
     "6908": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Vince+Guaraldi+Trio+Skating+A+Charlie+Brown+Christmas"
+        "search_url": "https://www.youtube.com/results?search_query=Vince+Guaraldi+Trio+Skating+A+Charlie+Brown+Christmas",
+        "video_id": "Kn4Y3sHyfsg",
+        "url": "https://www.youtube.com/watch?v=Kn4Y3sHyfsg",
+        "embed_src": "https://www.youtube.com/embed/Kn4Y3sHyfsg",
+        "type": "video",
+        "source": "user_supplied",
+        "review_note": "User-selected VEVO video for rank 720"
       }
     },
     "6907": {
