@@ -1744,7 +1744,7 @@ function getYouTubeSearchUrl(youtube, row) {
       var videoId = getYouTubeVideoId(media.youtube);
       return videoId ? {
         key: "youtube",
-        embed_src: "https://www.youtube.com/embed/" + videoId + "?controls=1&playsinline=1&rel=0",
+        embed_src: "https://www.youtube.com/embed/" + videoId + "?autoplay=1&controls=1&playsinline=1&rel=0",
         height: 220
       } : null;
     }
