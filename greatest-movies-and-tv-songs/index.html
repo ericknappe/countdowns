@@ -2500,9 +2500,23 @@ try {
     frameSlider.min = 0;
     frameSlider.max = numFrames - 1;
     let initialFrameIndex = 0;
+    // Allow shareable song deep links such as ?593 or ?song=593. A numeric
+    // final path segment is also understood when the host serves the app there.
+    let requestedRank = null;
+    try {
+      const params = new URLSearchParams(window.location.search || "");
+      const namedRank = params.get("song");
+      const compactRank = (window.location.search || "").match(/^\?(\d+)$/);
+      const pathRank = (window.location.pathname || "").match(/\/(\d+)\/?$/);
+      const rankText = namedRank || (compactRank && compactRank[1]) || (pathRank && pathRank[1]);
+      if (rankText && /^\d+$/.test(rankText)) requestedRank = String(Number(rankText));
+    } catch (e) { /* Ignore malformed or unavailable URL data. */ }
+    if (requestedRank != null && Object.prototype.hasOwnProperty.call(rankToFrameIndex, requestedRank)) {
+      initialFrameIndex = rankToFrameIndex[requestedRank];
+    }
     try {
       const savedRank = sessionStorage.getItem(CURRENT_RANK_STORAGE_KEY);
-      if (savedRank != null && Object.prototype.hasOwnProperty.call(rankToFrameIndex, savedRank)) {
+      if (requestedRank == null && savedRank != null && Object.prototype.hasOwnProperty.call(rankToFrameIndex, savedRank)) {
         initialFrameIndex = rankToFrameIndex[savedRank];
       }
       sessionStorage.removeItem(CURRENT_RANK_STORAGE_KEY);
