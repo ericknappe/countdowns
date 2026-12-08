@@ -382,6 +382,8 @@
       gap: 8px;
     }
     .floating-title {
+      flex: 1 1 auto;
+      min-width: 0;
       font-size: 12px;
       font-weight: 600;
       color: #eee;
@@ -399,6 +401,48 @@
       cursor: pointer;
     }
     .floating-bar button:hover { background:#333; }
+    .floating-bar button:disabled { opacity:.65; cursor:wait; }
+    .youtube-player-message {
+      margin-top: 7px;
+      color: #ccc;
+      font-size: 11px;
+      text-align: center;
+    }
+    .youtube-player-shell {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      min-height: 200px;
+      margin-top: 10px;
+      overflow: hidden;
+      border-radius: 10px;
+      background: #080808;
+    }
+    .player-embed .youtube-player-shell iframe,
+    .youtube-player-shell #youtube-player-target {
+      display: block;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      border: 0;
+      border-radius: 0;
+    }
+    .youtube-player-shell img.youtube-loading-poster {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      pointer-events: none;
+    }
+    .youtube-ad-note {
+      margin-top: 6px;
+      color: #aaa;
+      font-size: 10px;
+      text-align: center;
+    }
 
     /* ===== Recent songs list ===== */
     .recent-songs { width:100%; overflow:auto; max-height:100%; padding: 6px 10px 10px; box-sizing: border-box; }
@@ -716,6 +760,7 @@
   <div id="floating-player" class="floating-player hidden" aria-live="polite">
     <div class="floating-bar">
       <div class="floating-title" id="floating-title">Now Playing</div>
+      <button id="player-sound-btn" class="hidden" type="button" aria-pressed="false">Turn sound on</button>
       <button id="player-close-btn" type="button">Close</button>
     </div>
     <div style="padding:10px;">
@@ -750,6 +795,7 @@ const MEDIA_LINKS_ENDPOINT =
 
 const CURRENT_RANK_STORAGE_KEY = "greatest-movie-songs-current-rank";
 const PENDING_UPDATE_STORAGE_KEY = "greatest-movie-songs-pending-update";
+const YOUTUBE_MUTED_STORAGE_KEY = "greatest-movie-songs-youtube-muted";
 
 async function fetchJson(url) {
   const response = await fetch(url, { cache: "no-cache" });
@@ -1735,7 +1781,176 @@ function getYouTubeSearchUrl(youtube, row) {
 (function () {
   if (window.Race2Player) return;
 
-  var state = { open: false, lastSong: null };
+  var state = { open: false, lastSong: null, youtubePlayer: null, youtubeMuted: true, youtubeMutePoll: null, youtubeRequestId: 0 };
+  var youtubeApiPromise = null;
+
+  function getSavedYouTubeMuted() {
+    try {
+      var saved = localStorage.getItem(YOUTUBE_MUTED_STORAGE_KEY);
+      return saved == null ? true : saved !== "false";
+    } catch (err) { return true; }
+  }
+
+  function saveYouTubeMuted(muted) {
+    state.youtubeMuted = !!muted;
+    try { localStorage.setItem(YOUTUBE_MUTED_STORAGE_KEY, state.youtubeMuted ? "true" : "false"); }
+    catch (err) { /* Storage may be unavailable; the current player still works. */ }
+    updateYouTubeSoundButton();
+  }
+
+  function updateYouTubeSoundButton() {
+    var button = document.getElementById("player-sound-btn");
+    if (!button) return;
+    button.textContent = state.youtubeMuted ? "Turn sound on" : "Mute sound";
+    button.setAttribute("aria-pressed", state.youtubeMuted ? "false" : "true");
+  }
+
+  function ensureYouTubeApi() {
+    if (window.YT && window.YT.Player) return Promise.resolve();
+    if (youtubeApiPromise) return youtubeApiPromise;
+    youtubeApiPromise = new Promise(function(resolve, reject) {
+      var previousCallback = window.onYouTubeIframeAPIReady;
+      window.onYouTubeIframeAPIReady = function() {
+        if (typeof previousCallback === "function") {
+          try { previousCallback(); } catch (err) { /* Preserve the player callback. */ }
+        }
+        resolve();
+      };
+      var script = document.createElement("script");
+      script.src = "https://www.youtube.com/iframe_api";
+      script.async = true;
+      script.onerror = function() {
+        youtubeApiPromise = null;
+        reject(new Error("Could not load the YouTube player API"));
+      };
+      document.head.appendChild(script);
+    });
+    return youtubeApiPromise;
+  }
+
+  function stopYouTubeMutePolling() {
+    if (state.youtubeMutePoll != null) window.clearInterval(state.youtubeMutePoll);
+    state.youtubeMutePoll = null;
+  }
+
+  function disposeYouTubePlayer() {
+    stopYouTubeMutePolling();
+    state.youtubeRequestId++;
+    if (state.youtubePlayer && typeof state.youtubePlayer.destroy === "function") {
+      try { state.youtubePlayer.destroy(); } catch (err) { /* The player may already be gone. */ }
+    }
+    state.youtubePlayer = null;
+    var soundButton = document.getElementById("player-sound-btn");
+    if (soundButton) {
+      soundButton.classList.add("hidden");
+      soundButton.disabled = true;
+    }
+  }
+
+  function showYouTubeMessage(message) {
+    var el = document.getElementById("youtube-player-message");
+    if (!el) return;
+    el.textContent = message || "";
+    el.classList.toggle("hidden", !message);
+  }
+
+  function startYouTubeMutePolling(player) {
+    stopYouTubeMutePolling();
+    state.youtubeMutePoll = window.setInterval(function() {
+      if (state.youtubePlayer !== player || !state.open || typeof player.isMuted !== "function") return;
+      try {
+        var actualMuted = player.isMuted();
+        if (actualMuted !== state.youtubeMuted) saveYouTubeMuted(actualMuted);
+      } catch (err) { /* Ignore transient cross-frame player errors. */ }
+    }, 750);
+  }
+
+  function createYouTubePoster(provider) {
+    var image = document.createElement("img");
+    image.src = "https://i.ytimg.com/vi/" + encodeURIComponent(provider.video_id) + "/hqdefault.jpg";
+    image.alt = "YouTube video thumbnail";
+    image.className = "youtube-loading-poster";
+    image.referrerPolicy = "no-referrer";
+    image.onerror = function() {
+      if (image.src.indexOf("mqdefault.jpg") === -1) {
+        image.src = "https://i.ytimg.com/vi/" + encodeURIComponent(provider.video_id) + "/mqdefault.jpg";
+      } else {
+        image.classList.add("hidden");
+      }
+    };
+
+    return image;
+  }
+
+  function createYouTubePlayer(provider, embedEl) {
+    var requestId = ++state.youtubeRequestId;
+    state.youtubeMuted = getSavedYouTubeMuted();
+    embedEl.innerHTML = '<div class="youtube-player-shell"><div id="youtube-player-target"></div></div><div class="youtube-ad-note">YouTube may show ads.</div><div id="youtube-player-message" class="youtube-player-message hidden" role="status" aria-live="polite"></div>';
+    var playerShell = embedEl.querySelector(".youtube-player-shell");
+    var poster = createYouTubePoster(provider);
+    playerShell.appendChild(poster);
+    var soundButton = document.getElementById("player-sound-btn");
+    if (soundButton) {
+      soundButton.classList.remove("hidden");
+      soundButton.disabled = true;
+      updateYouTubeSoundButton();
+    }
+    showYouTubeMessage("");
+    ensureYouTubeApi().then(function() {
+      if (requestId !== state.youtubeRequestId || !state.open || !embedEl.isConnected) return;
+      var player = new window.YT.Player("youtube-player-target", {
+        width: "100%",
+        height: provider.height || 220,
+        videoId: provider.video_id,
+        playerVars: { autoplay: 0, controls: 1, playsinline: 1, rel: 0 },
+        events: {
+          onReady: function(event) {
+            if (requestId !== state.youtubeRequestId || !state.open) return;
+            state.youtubePlayer = event.target;
+            state.youtubeMuted = getSavedYouTubeMuted();
+            if (state.youtubeMuted) event.target.mute();
+            else event.target.unMute();
+            if (poster.parentNode) poster.parentNode.removeChild(poster);
+            updateYouTubeSoundButton();
+            if (soundButton) soundButton.disabled = false;
+            startYouTubeMutePolling(event.target);
+            showYouTubeMessage("");
+            event.target.playVideo();
+          },
+          onAutoplayBlocked: function() {
+            if (requestId === state.youtubeRequestId && state.open) {
+              showYouTubeMessage("Playback was blocked. Press Play in the YouTube video.");
+            }
+          },
+          onError: function() {
+            if (requestId === state.youtubeRequestId && state.open) {
+              showYouTubeMessage("This video could not play here. Try Open in YouTube below.");
+            }
+          }
+        }
+      });
+      state.youtubePlayer = player;
+    }).catch(function() {
+      if (requestId === state.youtubeRequestId && state.open) {
+        showYouTubeMessage("YouTube could not load. Try Open in YouTube below.");
+        if (soundButton) soundButton.classList.add("hidden");
+      }
+    });
+  }
+
+  function toggleYouTubeSound() {
+    var player = state.youtubePlayer;
+    if (!player) return;
+    var muted = true;
+    try { muted = player.isMuted(); } catch (err) { muted = state.youtubeMuted; }
+    if (muted) {
+      player.unMute();
+      saveYouTubeMuted(false);
+    } else {
+      player.mute();
+      saveYouTubeMuted(true);
+    }
+  }
 
   function providerForKey(media, key) {
     if (!media) return null;
@@ -1744,7 +1959,8 @@ function getYouTubeSearchUrl(youtube, row) {
       var videoId = getYouTubeVideoId(media.youtube);
       return videoId ? {
         key: "youtube",
-        embed_src: "https://www.youtube.com/embed/" + videoId + "?autoplay=1&controls=1&playsinline=1&rel=0",
+        video_id: videoId,
+        embed_src: "https://www.youtube.com/embed/" + videoId + "?controls=1&playsinline=1&rel=0",
         height: 220
       } : null;
     }
@@ -1823,7 +2039,10 @@ function getYouTubeSearchUrl(youtube, row) {
     var linksEl = document.getElementById("floating-player-links");
     if (!embedEl || !linksEl) return;
 
-    if (provider && provider.audio_src) {
+    disposeYouTubePlayer();
+    if (provider && provider.key === "youtube" && provider.video_id) {
+      createYouTubePlayer(provider, embedEl);
+    } else if (provider && provider.audio_src) {
       embedEl.innerHTML = "";
       var audio = document.createElement("audio");
       audio.controls = true;
@@ -1870,6 +2089,7 @@ function getYouTubeSearchUrl(youtube, row) {
     if (!floating) return;
     state.open = false;
     floating.classList.add("hidden");
+    disposeYouTubePlayer();
     var embedEl = document.getElementById("floating-player-embed");
     if (embedEl) embedEl.innerHTML = "";
   }
@@ -1889,7 +2109,7 @@ function getYouTubeSearchUrl(youtube, row) {
     if (state.open) return;
   }
 
-  window.Race2Player = { update: update, play: play, close: close };
+  window.Race2Player = { update: update, play: play, close: close, toggleYouTubeSound: toggleYouTubeSound };
 })();
 
 document.addEventListener("click", function(e){
@@ -1901,6 +2121,11 @@ document.addEventListener("click", function(e){
     if (window.Race2Player && typeof window.Race2Player.close === "function") window.Race2Player.close();
     var playBtn = document.getElementById("player-play-btn");
     if (playBtn) playBtn.textContent = "Play";
+  }
+  if (e.target.id === "player-sound-btn") {
+    if (window.Race2Player && typeof window.Race2Player.toggleYouTubeSound === "function") {
+      window.Race2Player.toggleYouTubeSound();
+    }
   }
 });
 

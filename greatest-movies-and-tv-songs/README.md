@@ -36,7 +36,7 @@ Each sidecar entry is sparse: include only provider fields you have. For example
 }
 ```
 
-When a YouTube video ID is available, the floating player prefers the YouTube embed and displays its controls. If an entry has only `search_url` (or no YouTube data), the dashboard offers a **Search YouTube** link instead; Spotify and Apple Music remain available when present.
+When a YouTube video ID is available, the floating player uses a thumbnail derived from that ID as a loading poster; no separate thumbnail files are needed. The **Play YouTube** action attempts muted playback as soon as the player is ready. The **Turn sound on** control unmutes it; that choice is remembered in the browser for later YouTube videos. If browser policy blocks playback, the player prompts the user to start it from YouTube's controls. The poster notes that YouTube may show ads. If an entry has only `search_url` (or no YouTube data), the dashboard offers a **Search YouTube** link instead; Spotify and Apple Music remain available when present.
 
 ## Polling and open dashboards
 
