@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T18:52:28.106378+00:00",
+  "updated_at": "2026-12-08T21:13:06.760Z",
   "tracks": {
     "6582": {
       "youtube": {
@@ -4759,6 +4759,11 @@
         "id": "2Qmx8W62PEz88T7cGjHDug",
         "url": "https://open.spotify.com/track/2Qmx8W62PEz88T7cGjHDug",
         "embed_src": "https://open.spotify.com/embed/track/2Qmx8W62PEz88T7cGjHDug"
+      },
+      "applemusic": {
+        "id": "1632842842",
+        "url": "https://music.apple.com/us/album/it-might-be-you/1632842622?i=1632842842&uo=4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/15/1f/6f151fe6-4623-89d0-513e-8d5c3af724ea/mzaf_1473551581941571918.plus.aac.p.m4a"
       }
     },
     "7384": {
@@ -7914,7 +7919,7 @@
     },
     "7907": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Phil+Collins+You%27ll+Be+In+My+Heart+Tarzan",
+        "search_url": "https://www.youtube.com/results?search_query=Phil+Collins+You%5C%27ll+Be+In+My+Heart+Tarzan",
         "video_id": "Bl0Gtp5FMd4",
         "url": "https://www.youtube.com/watch?v=Bl0Gtp5FMd4",
         "embed_src": "https://www.youtube.com/embed/Bl0Gtp5FMd4",
@@ -8132,7 +8137,7 @@
     },
     "7921": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Ryan+Gosling+I%27m+Just+Ken+Barbie",
+        "search_url": "https://www.youtube.com/results?search_query=Ryan+Gosling+I%5C%27m+Just+Ken+Barbie",
         "video_id": "467B06wsp30",
         "url": "https://www.youtube.com/watch?v=467B06wsp30",
         "embed_src": "https://www.youtube.com/embed/467B06wsp30",
@@ -8154,7 +8159,7 @@
     },
     "7922": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+Rolling+Stones+%28I+Can%27t+Get+No%29+Satisfaction+Apocalypse+Now",
+        "search_url": "https://www.youtube.com/results?search_query=The+Rolling+Stones+%28I+Can%5C%27t+Get+No%29+Satisfaction+Apocalypse+Now",
         "video_id": "qcdPz2BIM2s",
         "url": "https://www.youtube.com/watch?v=qcdPz2BIM2s",
         "embed_src": "https://www.youtube.com/embed/qcdPz2BIM2s",
@@ -8205,7 +8210,7 @@
     },
     "7925": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Bauhaus+Bela+Lugosi%27s+Dead+The+Hunger",
+        "search_url": "https://www.youtube.com/results?search_query=Bauhaus+Bela+Lugosi%5C%27s+Dead+The+Hunger",
         "video_id": "t-RfDRv0c3s",
         "url": "https://www.youtube.com/watch?v=t-RfDRv0c3s",
         "embed_src": "https://www.youtube.com/embed/t-RfDRv0c3s",
@@ -8305,7 +8310,7 @@
     },
     "7930": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=The+Temptations+Ain%27t+Too+Proud+To+Beg+The+Big+Chill",
+        "search_url": "https://www.youtube.com/results?search_query=The+Temptations+Ain%5C%27t+Too+Proud+To+Beg+The+Big+Chill",
         "video_id": "v_OSdjw4MB4",
         "url": "https://www.youtube.com/watch?v=v_OSdjw4MB4",
         "embed_src": "https://www.youtube.com/embed/v_OSdjw4MB4",
@@ -8378,7 +8383,7 @@
     },
     "7934": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Lynyrd+Skynyrd+Tuesday%27s+Gone+Dazed+and+Confused",
+        "search_url": "https://www.youtube.com/results?search_query=Lynyrd+Skynyrd+Tuesday%5C%27s+Gone+Dazed+and+Confused",
         "video_id": "I9SLFSgzL7A",
         "url": "https://www.youtube.com/watch?v=I9SLFSgzL7A",
         "embed_src": "https://www.youtube.com/embed/I9SLFSgzL7A",
@@ -8422,7 +8427,7 @@
     },
     "7936": {
       "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Vera+Lynn+We%27ll+Meet+Again+Dr.+Strangelove",
+        "search_url": "https://www.youtube.com/results?search_query=Vera+Lynn+We%5C%27ll+Meet+Again+Dr.+Strangelove",
         "video_id": "E0arRwKqRbY",
         "url": "https://www.youtube.com/watch?v=E0arRwKqRbY",
         "embed_src": "https://www.youtube.com/embed/E0arRwKqRbY",
@@ -8763,6 +8768,551 @@
         "id": "29U7stRjqHU6rMiS8BfaI9",
         "url": "https://open.spotify.com/track/29U7stRjqHU6rMiS8BfaI9",
         "embed_src": "https://open.spotify.com/embed/track/29U7stRjqHU6rMiS8BfaI9"
+      }
+    },
+    "7956": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Bryan+Adams+%28Everything+I+Do%29+I+Do+It+For+You+Robin+Hood+Prince+of+Thieves",
+        "video_id": "Y0pdQU87dc8",
+        "url": "https://www.youtube.com/watch?v=Y0pdQU87dc8",
+        "embed_src": "https://www.youtube.com/embed/Y0pdQU87dc8",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official artist music video filmed in 1992",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      }
+    },
+    "7957": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Iris+Dement+Our+Town+Northern+Exposure",
+        "video_id": "niz2YJBOjCg",
+        "url": "https://www.youtube.com/watch?v=niz2YJBOjCg",
+        "embed_src": "https://www.youtube.com/embed/niz2YJBOjCg",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Artist performance with Emmylou Harris",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      },
+      "spotify": {
+        "id": "43nP4jKb7yRoyN6onAJ684",
+        "url": "https://open.spotify.com/track/43nP4jKb7yRoyN6onAJ684",
+        "embed_src": "https://open.spotify.com/embed/track/43nP4jKb7yRoyN6onAJ684"
+      },
+      "applemusic": {
+        "id": "1250228709",
+        "url": "https://music.apple.com/us/album/our-town/1250228683?i=1250228709&uo=4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/57/48/8a5748b9-6705-efe1-6bc3-8af5d1c5ba47/mzaf_3475466991584907008.plus.aac.p.m4a"
+      }
+    },
+    "7958": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Nino+Rota+Main+Title+%28The+Godfather+Waltz%29+The+Godfather",
+        "video_id": "gGqi8J9H4CA",
+        "url": "https://www.youtube.com/watch?v=gGqi8J9H4CA",
+        "embed_src": "https://www.youtube.com/embed/gGqi8J9H4CA",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Original soundtrack audio",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      },
+      "spotify": {
+        "id": "3WoSJF85H0qywD4qLp4HDd",
+        "url": "https://open.spotify.com/track/3WoSJF85H0qywD4qLp4HDd",
+        "embed_src": "https://open.spotify.com/embed/track/3WoSJF85H0qywD4qLp4HDd"
+      }
+    },
+    "7959": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Smash+Mouth+I%5C%27m+A+Believer+Shrek",
+        "video_id": "0mYBSayCsH0",
+        "url": "https://www.youtube.com/watch?v=0mYBSayCsH0",
+        "embed_src": "https://www.youtube.com/embed/0mYBSayCsH0",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official VEVO video, not Donkey version",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      },
+      "spotify": {
+        "id": "1RC5Mb0VhnlhnMlFDnrvE0",
+        "url": "https://open.spotify.com/track/1RC5Mb0VhnlhnMlFDnrvE0",
+        "embed_src": "https://open.spotify.com/embed/track/1RC5Mb0VhnlhnMlFDnrvE0"
+      },
+      "applemusic": {
+        "id": "1440517522",
+        "url": "https://music.apple.com/us/album/im-a-believer/1440517518?i=1440517522&uo=4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/fe/70/8afe70e7-668f-b674-7cb9-c91653486c6f/mzaf_12130408814718476286.plus.aac.p.m4a"
+      }
+    },
+    "7960": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Jay+Ungar+%26+Molly+Mason+Ashokan+Farewell+The+Civil+War",
+        "video_id": "r9TcXmBNbtM",
+        "url": "https://www.youtube.com/watch?v=r9TcXmBNbtM",
+        "embed_src": "https://www.youtube.com/embed/r9TcXmBNbtM",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Original documentary soundtrack audio",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      },
+      "spotify": {
+        "id": "2VjV3PRfThNjqmQg2Y8g4j",
+        "url": "https://open.spotify.com/track/2VjV3PRfThNjqmQg2Y8g4j",
+        "embed_src": "https://open.spotify.com/embed/track/2VjV3PRfThNjqmQg2Y8g4j"
+      }
+    },
+    "7961": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Counting+Crows+Accidentally+In+Love+Shrek+2",
+        "video_id": "30ubO6big_w",
+        "url": "https://www.youtube.com/watch?v=30ubO6big_w",
+        "embed_src": "https://www.youtube.com/embed/30ubO6big_w",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "TUNE opening honeymoon montage",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      },
+      "spotify": {
+        "id": "4ccM2xBxicGigjLqt6A0YY",
+        "url": "https://open.spotify.com/track/4ccM2xBxicGigjLqt6A0YY",
+        "embed_src": "https://open.spotify.com/embed/track/4ccM2xBxicGigjLqt6A0YY"
+      }
+    },
+    "7962": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Alice+In+Chains+Would%3F+Singles",
+        "video_id": "AA4tHanHeoY",
+        "url": "https://www.youtube.com/watch?v=AA4tHanHeoY",
+        "embed_src": "https://www.youtube.com/embed/AA4tHanHeoY",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Blu-ray supplemental film performance footage",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      }
+    },
+    "7963": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=David+Bowie+Golden+Years+A+Knight%27s+Tale",
+        "video_id": "yygNdTxoHus",
+        "url": "https://www.youtube.com/watch?v=yygNdTxoHus",
+        "embed_src": "https://www.youtube.com/embed/yygNdTxoHus",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Movieclips dance sequence",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      }
+    },
+    "7964": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Vic+Mizzy+The+Addams+Family+Theme+Song+The+Addams+Family",
+        "video_id": "onFeK8lrHUo",
+        "url": "https://www.youtube.com/watch?v=onFeK8lrHUo",
+        "embed_src": "https://www.youtube.com/embed/onFeK8lrHUo",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Original 1964 television opening",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      }
+    },
+    "7965": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Dean+Martin+That%5C%27s+Amore+Moonstruck",
+        "video_id": "yHEojamzcTE",
+        "url": "https://www.youtube.com/watch?v=yHEojamzcTE",
+        "embed_src": "https://www.youtube.com/embed/yHEojamzcTE",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official Moonstruck soundtrack audio",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      },
+      "spotify": {
+        "id": "64MgjDp6ijaLvS3T83JHX9",
+        "url": "https://open.spotify.com/track/64MgjDp6ijaLvS3T83JHX9",
+        "embed_src": "https://open.spotify.com/embed/track/64MgjDp6ijaLvS3T83JHX9"
+      },
+      "applemusic": {
+        "id": "1562923813",
+        "url": "https://music.apple.com/us/album/thats-amore/1562923532?i=1562923813&uo=4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/66/be/ee66be29-ed55-08b7-725c-805c1106318b/mzaf_14259266841626794696.plus.aac.p.m4a"
+      }
+    },
+    "7966": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Tears+for+Fears+Head+Over+Heels+Donnie+Darko",
+        "video_id": "GNWCTAsl0cc",
+        "url": "https://www.youtube.com/watch?v=GNWCTAsl0cc",
+        "embed_src": "https://www.youtube.com/embed/GNWCTAsl0cc",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial original hallway scene",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      }
+    },
+    "7967": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Queen+Don%5C%27t+Stop+Me+Now+Shaun+of+the+Dead",
+        "video_id": "eySHWvXDrr8",
+        "url": "https://www.youtube.com/watch?v=eySHWvXDrr8",
+        "embed_src": "https://www.youtube.com/embed/eySHWvXDrr8",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "TUNE original zombie fight",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      },
+      "spotify": {
+        "id": "1NHWG8zxSEypSRF3UufrnO",
+        "url": "https://open.spotify.com/track/1NHWG8zxSEypSRF3UufrnO",
+        "embed_src": "https://open.spotify.com/embed/track/1NHWG8zxSEypSRF3UufrnO"
+      }
+    },
+    "7968": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=The+Plimsouls+A+Million+Miles+Away+Valley+Girl",
+        "video_id": "gfCMJ_VFbhM",
+        "url": "https://www.youtube.com/watch?v=gfCMJ_VFbhM",
+        "embed_src": "https://www.youtube.com/embed/gfCMJ_VFbhM",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Original nightclub performance; includes another song",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      },
+      "spotify": {
+        "id": "4jF4kZArkVKvvYXOlplMtA",
+        "url": "https://open.spotify.com/track/4jF4kZArkVKvvYXOlplMtA",
+        "embed_src": "https://open.spotify.com/embed/track/4jF4kZArkVKvvYXOlplMtA"
+      },
+      "applemusic": {
+        "id": "1444223648",
+        "url": "https://music.apple.com/us/album/a-million-miles-away/1444223628?i=1444223648&uo=4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/61/28/dd61289e-fb90-5c3a-1e3a-b9c9ff69c409/mzaf_4900795390602907339.plus.aac.p.m4a"
+      }
+    },
+    "7969": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Bob+Dylan+Hurricane+-+edit+Dazed+and+Confused",
+        "video_id": "LknJI5bIf6c",
+        "url": "https://www.youtube.com/watch?v=LknJI5bIf6c",
+        "embed_src": "https://www.youtube.com/embed/LknJI5bIf6c",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial Emporium entrance scene",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      }
+    },
+    "7970": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=The+Fifth+Dimension+Aquarius+%2F+Let+The+Sunshine+In+Hair",
+        "video_id": "VlrQ-bOzpkQ",
+        "url": "https://www.youtube.com/watch?v=VlrQ-bOzpkQ",
+        "embed_src": "https://www.youtube.com/embed/VlrQ-bOzpkQ",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official Fifth Dimension medley, not film cast",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      }
+    },
+    "7971": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Love+Spit+Love+How+Soon+Is+Now+Charmed",
+        "video_id": "B26rD3Q56xY",
+        "url": "https://www.youtube.com/watch?v=B26rD3Q56xY",
+        "embed_src": "https://www.youtube.com/embed/B26rD3Q56xY",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Original season-one opening, Love Spit Love cover",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      }
+    },
+    "7972": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Zero+7+In+The+Waiting+Line+Garden+State",
+        "video_id": "tJmhFp3fRW4",
+        "url": "https://www.youtube.com/watch?v=tJmhFp3fRW4",
+        "embed_src": "https://www.youtube.com/embed/tJmhFp3fRW4",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial original party scene",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      },
+      "spotify": {
+        "id": "1j81OLt0Pzt7LcuKq6BIvF",
+        "url": "https://open.spotify.com/track/1j81OLt0Pzt7LcuKq6BIvF",
+        "embed_src": "https://open.spotify.com/embed/track/1j81OLt0Pzt7LcuKq6BIvF"
+      },
+      "applemusic": {
+        "id": "2582215",
+        "url": "https://music.apple.com/us/album/in-the-waiting-line/2582275?i=2582215&uo=4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/27/db/01/27db01db-25a9-d0c2-da1e-0422a59d0c56/mzaf_2152883201285186794.plus.aac.p.m4a"
+      }
+    },
+    "7973": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Elton+John+Amoreena+Dog+Day+Afternoon",
+        "video_id": "UlJIfDFbfJc",
+        "url": "https://www.youtube.com/watch?v=UlJIfDFbfJc",
+        "embed_src": "https://www.youtube.com/embed/UlJIfDFbfJc",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial original opening credits",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      },
+      "spotify": {
+        "id": "7qilLNLdlGyALqKVecG3Lt",
+        "url": "https://open.spotify.com/track/7qilLNLdlGyALqKVecG3Lt",
+        "embed_src": "https://open.spotify.com/embed/track/7qilLNLdlGyALqKVecG3Lt"
+      }
+    },
+    "7974": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=George+Baker+Selection+Little+Green+Bag+Reservoir+Dogs",
+        "video_id": "q2Xi3ioasik",
+        "url": "https://www.youtube.com/watch?v=q2Xi3ioasik",
+        "embed_src": "https://www.youtube.com/embed/q2Xi3ioasik",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial original opening titles",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      }
+    },
+    "7975": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=The+Moldy+Peaches+Anyone+Else+But+You+Juno",
+        "video_id": "gWhg_wCCPNo",
+        "url": "https://www.youtube.com/watch?v=gWhg_wCCPNo",
+        "embed_src": "https://www.youtube.com/embed/gWhg_wCCPNo",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Original artist audio rather than cast duet",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      },
+      "spotify": {
+        "id": "2pKi1lRvXNASy7ybeQIDTy",
+        "url": "https://open.spotify.com/track/2pKi1lRvXNASy7ybeQIDTy",
+        "embed_src": "https://open.spotify.com/embed/track/2pKi1lRvXNASy7ybeQIDTy"
+      }
+    },
+    "7976": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Carly+Simon+Summer%5C%27s+Coming+Around+Again+Heartburn",
+        "video_id": "WZI8jlIa-AM",
+        "url": "https://www.youtube.com/watch?v=WZI8jlIa-AM",
+        "embed_src": "https://www.youtube.com/embed/WZI8jlIa-AM",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official music video; title differs from feed",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      },
+      "spotify": {
+        "id": "7jQjUzGXOIk42DmWFRAcRm",
+        "url": "https://open.spotify.com/track/7jQjUzGXOIk42DmWFRAcRm",
+        "embed_src": "https://open.spotify.com/embed/track/7jQjUzGXOIk42DmWFRAcRm"
+      }
+    },
+    "7977": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Foghat+Slow+Ride+Dazed+and+Confused",
+        "video_id": "DfwsXn5n8HU",
+        "url": "https://www.youtube.com/watch?v=DfwsXn5n8HU",
+        "embed_src": "https://www.youtube.com/embed/DfwsXn5n8HU",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official Rhino audio",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      },
+      "spotify": {
+        "id": "5aYVqxyetmT5OYmvZCA90X",
+        "url": "https://open.spotify.com/track/5aYVqxyetmT5OYmvZCA90X",
+        "embed_src": "https://open.spotify.com/embed/track/5aYVqxyetmT5OYmvZCA90X"
+      },
+      "applemusic": {
+        "id": "1100484310",
+        "url": "https://music.apple.com/us/album/slow-ride/1100483348?i=1100484310&uo=4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/f0/39/30f03989-7949-9273-c8df-b495ccff4042/mzaf_3416113569612372983.plus.aac.p.m4a"
+      }
+    },
+    "7978": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=John+Parr+St.+Elmo%5C%27s+Fire+%28Man+in+Motion%29+St.+Elmo%27s+Fire",
+        "video_id": "dx7vNdAb5e4",
+        "url": "https://www.youtube.com/watch?v=dx7vNdAb5e4",
+        "embed_src": "https://www.youtube.com/embed/dx7vNdAb5e4",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official soundtrack music video",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      },
+      "spotify": {
+        "id": "3IDOIG4EQlTqecwXAcZUT5",
+        "url": "https://open.spotify.com/track/3IDOIG4EQlTqecwXAcZUT5",
+        "embed_src": "https://open.spotify.com/embed/track/3IDOIG4EQlTqecwXAcZUT5"
+      },
+      "applemusic": {
+        "id": "1394019805",
+        "url": "https://music.apple.com/us/album/st-elmos-fire-man-in-motion/1394018234?i=1394019805&uo=4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/b0/a6/c9b0a648-af06-9e6f-19db-5f17ee174ff4/mzaf_12685655733956626836.plus.aac.p.m4a"
+      }
+    },
+    "7979": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Danny+Elfman+The+Simpsons+Main+Theme+The+Simpsons",
+        "video_id": "wizYJHnXW8o",
+        "url": "https://www.youtube.com/watch?v=wizYJHnXW8o",
+        "embed_src": "https://www.youtube.com/embed/wizYJHnXW8o",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial season-one opening",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      }
+    },
+    "7980": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Joe+Raposo+Sesame+Street+Theme+Sesame+Street",
+        "video_id": "EmjA1lWP4dM",
+        "url": "https://www.youtube.com/watch?v=EmjA1lWP4dM",
+        "embed_src": "https://www.youtube.com/embed/EmjA1lWP4dM",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Original 1969–70 opening",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      }
+    },
+    "7981": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Rick+James+Super+Freak+Little+Miss+Sunshine",
+        "video_id": "gGn98r8-6QA",
+        "url": "https://www.youtube.com/watch?v=gGn98r8-6QA",
+        "embed_src": "https://www.youtube.com/embed/gGn98r8-6QA",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial original pageant dance",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      },
+      "spotify": {
+        "id": "2dCmGcEOQrMQhMMS8Vj7Ca",
+        "url": "https://open.spotify.com/track/2dCmGcEOQrMQhMMS8Vj7Ca",
+        "embed_src": "https://open.spotify.com/embed/track/2dCmGcEOQrMQhMMS8Vj7Ca"
+      }
+    },
+    "7982": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=They+Might+Be+Giants+Boss+Of+Me+Malcolm+in+the+Middle",
+        "video_id": "2upZRA-dszM",
+        "url": "https://www.youtube.com/watch?v=2upZRA-dszM",
+        "embed_src": "https://www.youtube.com/embed/2upZRA-dszM",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official full-length music video",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      },
+      "spotify": {
+        "id": "5EdKxtUdAHrvIk1RHDYYXX",
+        "url": "https://open.spotify.com/track/5EdKxtUdAHrvIk1RHDYYXX",
+        "embed_src": "https://open.spotify.com/embed/track/5EdKxtUdAHrvIk1RHDYYXX"
+      },
+      "applemusic": {
+        "id": "1609311990",
+        "url": "https://music.apple.com/us/album/boss-of-me/1609311157?i=1609311990&uo=4"
+      }
+    },
+    "7983": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Tee+Vee+Toons+WKRP+In+Cincinnati+WKRP+in+Cincinnati",
+        "video_id": "YQvCNLIVydM",
+        "url": "https://www.youtube.com/watch?v=YQvCNLIVydM",
+        "embed_src": "https://www.youtube.com/embed/YQvCNLIVydM",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Original television opening",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      }
+    },
+    "7984": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Lisa+Loeb+Stay+%28I+Missed+You%29+Reality+Bites",
+        "video_id": "EoZ2J4ajiOA",
+        "url": "https://www.youtube.com/watch?v=EoZ2J4ajiOA",
+        "embed_src": "https://www.youtube.com/embed/EoZ2J4ajiOA",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official artist video",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      },
+      "spotify": {
+        "id": "0x7GBUMRiX4O3xy9prrsgU",
+        "url": "https://open.spotify.com/track/0x7GBUMRiX4O3xy9prrsgU",
+        "embed_src": "https://open.spotify.com/embed/track/0x7GBUMRiX4O3xy9prrsgU"
+      }
+    },
+    "7985": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Joni+Mitchell+Both+Sides%2C+Now+Love+Actually",
+        "video_id": "xLVsAXqd0dA",
+        "url": "https://www.youtube.com/watch?v=xLVsAXqd0dA",
+        "embed_src": "https://www.youtube.com/embed/xLVsAXqd0dA",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "TUNE original scene; later orchestral recording",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      },
+      "spotify": {
+        "id": "3NW1YMA8kfNVTzGJCGBS8m",
+        "url": "https://open.spotify.com/track/3NW1YMA8kfNVTzGJCGBS8m",
+        "embed_src": "https://open.spotify.com/embed/track/3NW1YMA8kfNVTzGJCGBS8m"
+      }
+    },
+    "7986": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Seu+Jorge+Life+On+Mars%3F+The+Life+Aquatic+with+Steve+Zissou",
+        "video_id": "O7oiJKi-qWU",
+        "url": "https://www.youtube.com/watch?v=O7oiJKi-qWU",
+        "embed_src": "https://www.youtube.com/embed/O7oiJKi-qWU",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Seu Jorge film performance",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      },
+      "spotify": {
+        "id": "6epNBXJdVO6VbRtvjWnu6a",
+        "url": "https://open.spotify.com/track/6epNBXJdVO6VbRtvjWnu6a",
+        "embed_src": "https://open.spotify.com/embed/track/6epNBXJdVO6VbRtvjWnu6a"
+      }
+    },
+    "7987": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=The+Who+A+Quick+One%2C+While+He%5C%27s+Away+Rushmore",
+        "video_id": "twIkfDx5yo8",
+        "url": "https://www.youtube.com/watch?v=twIkfDx5yo8",
+        "embed_src": "https://www.youtube.com/embed/twIkfDx5yo8",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Original revenge montage; live Who rendition",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      },
+      "applemusic": {
+        "id": "1440828444",
+        "url": "https://music.apple.com/us/album/a-quick-one-while-hes-away/1440828232?i=1440828444&uo=4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/10/72/6f107270-a0f1-e2a3-cd44-a620e33671e1/mzaf_6626163501161974930.plus.aac.p.m4a"
+      }
+    },
+    "7988": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Steely+Dan+Dirty+Work+The+Sopranos",
+        "video_id": "WPOJCYk3YmM",
+        "url": "https://www.youtube.com/watch?v=WPOJCYk3YmM",
+        "embed_src": "https://www.youtube.com/embed/WPOJCYk3YmM",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial Tony car singalong",
+        "reviewed_at": "2026-12-08T21:13:06.760Z"
+      },
+      "spotify": {
+        "id": "3IvTwPCCjfZczCN2k4qPiH",
+        "url": "https://open.spotify.com/track/3IvTwPCCjfZczCN2k4qPiH",
+        "embed_src": "https://open.spotify.com/embed/track/3IvTwPCCjfZczCN2k4qPiH"
+      },
+      "applemusic": {
+        "id": "1650885294",
+        "url": "https://music.apple.com/us/album/dirty-work/1650885288?i=1650885294&uo=4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/eb/f5/35ebf57d-4d71-2c0d-0ef3-0b1df7b174b6/mzaf_5485586382663816886.plus.aac.p.m4a"
       }
     }
   }
