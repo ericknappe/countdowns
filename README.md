@@ -21,7 +21,7 @@ Dashboards are published via **GitHub Pages** and accessed from the landing page
 for this repository.
 
 ```
-https://ericknappe.github.io/countdowns
+https://countdowndashoards.github.io/countdowns
 ```
 
 Each countdown lives in its own subdirectory and is implemented as a

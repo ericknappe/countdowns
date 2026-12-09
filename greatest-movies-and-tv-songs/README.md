@@ -53,8 +53,8 @@ GitHub Pages branch publishing can take time to appear. The poller checks the ac
 Add a panel's HTML ID as the URL fragment to bring that panel to the top, expand it, and highlight it. On mobile, it becomes the first panel and **Current Song** moves to second. Add a song rank as a query to open on that song; the compact `?593` form and the named `?song=593` form are both supported:
 
 ```text
-https://ericknappe.github.io/countdowns/greatest-movies-and-tv-songs/?593#panel-artists
-https://ericknappe.github.io/countdowns/greatest-movies-and-tv-songs/?song=593#panel-artists
+https://countdowndashboards.github.io/countdowns/greatest-movies-and-tv-songs/?593#panel-artists
+https://countdowndashboards.github.io/countdowns/greatest-movies-and-tv-songs/?song=593#panel-artists
 ```
 
 The rank and panel can be combined. GitHub Pages does not route an arbitrary trailing path such as `/593` to this dashboard, so use the query form there. A numeric final path segment is also understood if a web server is configured to serve the dashboard for that path. Other panel IDs include `panel-movie-years`, `panel-artists`, `panel-years`, and `panel-genres`. The normal layout is used when there is no valid panel fragment.

@@ -4,6 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Countdown Dashboard</title>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Countdown Dashboards">
+  <meta property="og:title" content="2026 Greatest Songs from Movies &amp; TV">
+  <meta property="og:description" content="Explore the WXPN countdown through interactive charts, rankings, music videos and playlists.">
+  <meta property="og:image" content="https://countdowndashboards.github.io/countdowns/greatest-movies-and-tv-songs/social-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://countdowndashboards.github.io/countdowns/greatest-movies-and-tv-songs/">
   <script src="https://d3js.org/d3.v7.min.js"></script>
   <style>
     * { box-sizing: border-box; }
@@ -300,7 +308,7 @@
     .spacer.is-expanded { grid-row: span 8; }
 
     /* ===== Current Song Player ===== */
-    .player-actions { margin-top: 8px; display:flex; gap:8px; justify-content:center; }
+    .player-actions { margin-top: 8px; display:flex; gap:8px; justify-content:center; align-items:center; flex-wrap:wrap; }
     .player-actions button {
       font-size: 11px;
       padding: 4px 10px;
@@ -311,6 +319,9 @@
       cursor: pointer;
     }
     .player-actions button:hover { background:#333; }
+    #share-song-btn { display:inline-flex; align-items:center; gap:5px; min-height:30px; }
+    #share-song-btn:disabled { opacity:.5; cursor:default; }
+    #share-song-status { font-size:11px; color:#ccc; text-align:center; margin-top:4px; }
 
     .player-links { margin-top: 8px; display:flex; gap:10px; flex-wrap:wrap; justify-content:center; }
     .player-links a, .player-links button.provider-play-link {
@@ -657,7 +668,9 @@
           <div id="current-player-actions" class="player-actions">
   <button id="player-play-btn" type="button">Play</button>
   <span id="player-unavailable-msg" class="player-unavailable hidden"></span>
+  <button id="share-song-btn" type="button" disabled><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M5 13v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7"/></svg>Share Song</button>
 </div>
+          <div id="share-song-status" role="status" aria-live="polite" class="hidden"></div>
           <div id="current-player-embed" class="player-embed"></div>
           <div id="current-player-links" class="player-links"></div>
         </div>
@@ -1745,23 +1758,47 @@ const playlistExport = (function(){
 ;
 
 /* ===================== Player (on-demand, floating) ===================== */
-function getYouTubeVideoId(youtube) {
-  if (!youtube || typeof youtube !== "object") return "";
-  var id = String(youtube.video_id || "").trim();
-  if (/^[A-Za-z0-9_-]{11}$/.test(id)) return id;
-
-  var candidate = youtube.embed_src || youtube.url || "";
+function parseYouTubeUrl(candidate) {
   try {
     var url = new URL(candidate);
     var host = url.hostname.toLowerCase();
+    var id = "";
     if (host === "youtu.be") id = url.pathname.split("/").filter(Boolean)[0] || "";
     else if (host === "youtube.com" || host.endsWith(".youtube.com")) {
       id = url.pathname.indexOf("/embed/") === 0
         ? url.pathname.split("/")[2] || ""
         : url.searchParams.get("v") || "";
     }
-  } catch (err) { /* No usable YouTube URL. */ }
-  return /^[A-Za-z0-9_-]{11}$/.test(id) ? id : "";
+    return /^[A-Za-z0-9_-]{11}$/.test(id) ? { id: id, url: url } : null;
+  } catch (err) { return null; }
+}
+
+function getYouTubeVideoId(youtube) {
+  if (!youtube || typeof youtube !== "object") return "";
+  var id = String(youtube.video_id || "").trim();
+  if (/^[A-Za-z0-9_-]{11}$/.test(id)) return id;
+  var parsed = parseYouTubeUrl(youtube.url) || parseYouTubeUrl(youtube.embed_src);
+  return parsed ? parsed.id : "";
+}
+
+function getYouTubeStartSeconds(youtube, videoId) {
+  if (!youtube || !videoId) return 0;
+  var candidates = [youtube.url, youtube.embed_src];
+  for (var i = 0; i < candidates.length; i++) {
+    var parsed = parseYouTubeUrl(candidates[i]);
+    if (!parsed || parsed.id !== videoId) continue;
+    var query = parsed.url.searchParams;
+    var raw = query.get("t") || query.get("start") || new URLSearchParams(parsed.url.hash.slice(1)).get("t") || "";
+    var seconds;
+    if (/^\d+$/.test(raw)) seconds = Number(raw);
+    else {
+      var parts = raw.match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s)?$/i);
+      if (!parts || !raw) continue;
+      seconds = Number(parts[1] || 0) * 3600 + Number(parts[2] || 0) * 60 + Number(parts[3] || 0);
+    }
+    if (Number.isSafeInteger(seconds) && seconds >= 0) return seconds;
+  }
+  return 0;
 }
 
 function getYouTubeSearchUrl(youtube, row) {
@@ -1902,7 +1939,7 @@ function getYouTubeSearchUrl(youtube, row) {
         width: "100%",
         height: provider.height || 220,
         videoId: provider.video_id,
-        playerVars: { autoplay: 0, controls: 1, playsinline: 1, rel: 0 },
+        playerVars: { autoplay: 0, controls: 1, playsinline: 1, rel: 0, start: provider.start_seconds || 0 },
         events: {
           onReady: function(event) {
             if (requestId !== state.youtubeRequestId || !state.open) return;
@@ -1960,6 +1997,7 @@ function getYouTubeSearchUrl(youtube, row) {
       return videoId ? {
         key: "youtube",
         video_id: videoId,
+        start_seconds: getYouTubeStartSeconds(media.youtube, videoId),
         embed_src: "https://www.youtube.com/embed/" + videoId + "?controls=1&playsinline=1&rel=0",
         height: 220
       } : null;
@@ -2068,6 +2106,8 @@ function getYouTubeSearchUrl(youtube, row) {
     var links = [];
     var youtubeId = getYouTubeVideoId(m.youtube);
     var youtubeUrl = youtubeId ? "https://www.youtube.com/watch?v=" + youtubeId : getYouTubeSearchUrl(m.youtube, row);
+    var startSeconds = getYouTubeStartSeconds(m.youtube, youtubeId);
+    if (startSeconds) youtubeUrl += "&amp;t=" + startSeconds + "s";
     links.push('<a target="_blank" rel="noopener" href="' + youtubeUrl + '">' + (youtubeId ? "Open in YouTube" : "Search YouTube") + '</a>');
     if (m.applemusic && (m.applemusic.url || m.applemusic.trackViewUrl)) links.push('<a target="_blank" rel="noopener" href="' + (m.applemusic.url || m.applemusic.trackViewUrl) + '">Open in Apple Music</a>');
     if (m.spotify && m.spotify.url)  links.push('<a href="' + m.spotify.url + '">Open in Spotify</a>');
@@ -2576,6 +2616,55 @@ let metrics = [];
 let metricState = {};
 let currentFrameIndex = 0;
 
+/* ===================== Share Current Song ===================== */
+const shareSongButton = document.getElementById("share-song-btn");
+const shareSongStatus = document.getElementById("share-song-status");
+let shareStatusTimer = null;
+
+function showShareSongStatus(message) {
+  clearTimeout(shareStatusTimer);
+  shareSongStatus.textContent = message;
+  shareSongStatus.classList.toggle("hidden", !message);
+  if (message) shareStatusTimer = setTimeout(() => {
+    shareSongStatus.textContent = "";
+    shareSongStatus.classList.add("hidden");
+  }, 3500);
+}
+
+async function shareCurrentSong() {
+  const row = sortedSongs[currentFrameIndex];
+  if (!row || row.rank == null) return;
+  const url = new URL(window.location.href);
+  url.pathname = url.pathname.replace(/\/(\d+)\/?$/, "/");
+  url.search = "";
+  url.searchParams.set("song", String(row.rank));
+  // Keep a valid selected panel when sharing from a panel deep link.
+  const panel = document.getElementById(url.hash.slice(1));
+  if (!panel || !panel.classList.contains("draggable-cell")) url.hash = "";
+  const link = url.href;
+  const title = "#" + row.rank + " — " + cleanLabelText(row.song || "") + " — " + cleanLabelText(row.artist || "");
+  const movie = cleanLabelText(row.movie || "");
+  const data = { title: title, text: title + (movie ? " · " + movie : ""), url: link };
+  const mobile = window.matchMedia("(pointer: coarse)").matches || /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (mobile && typeof navigator.share === "function") {
+    try {
+      await navigator.share(data);
+      return;
+    } catch (err) {
+      if (err && err.name === "AbortError") return;
+    }
+  }
+  try {
+    if (!navigator.clipboard || !navigator.clipboard.writeText) throw new Error("Clipboard unavailable");
+    await navigator.clipboard.writeText(link);
+    showShareSongStatus("Song link copied!");
+  } catch (err) {
+    window.prompt("Copy song link:", link);
+  }
+}
+
+shareSongButton.addEventListener("click", shareCurrentSong);
+
 function rowCellsForSpec(row, spec) {
   const cols = spec.songListColumns || ["Rank","Song","Artist","Original"];
   const cells = [];
@@ -2838,6 +2927,8 @@ function updateDashboard(frameIndex, spec) {
 
   const row = sortedSongs[currentFrameIndex];
   const imgUrl = row.albumArt || "";
+  shareSongButton.disabled = row.rank == null;
+  showShareSongStatus("");
   const altText = cleanLabelText(row.song || "") + " - " + cleanLabelText(row.artist || "");
   scheduleAlbumArtUpdate(imgUrl, altText, !__isScrubbing);
 
