@@ -2644,7 +2644,7 @@ async function shareCurrentSong() {
   const link = url.href;
   const title = "#" + row.rank + " — " + cleanLabelText(row.song || "") + " — " + cleanLabelText(row.artist || "");
   const movie = cleanLabelText(row.movie || "");
-  const data = { title: title, text: title + (movie ? " · " + movie : ""), url: link };
+  const data = { text: title + (movie ? " · " + movie : "") + "\n\n" + link };
   const mobile = window.matchMedia("(pointer: coarse)").matches || /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   if (mobile && typeof navigator.share === "function") {
     try {
