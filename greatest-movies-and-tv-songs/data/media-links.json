@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T16:21:22Z",
+  "updated_at": "2026-12-10T17:24:39Z",
   "tracks": {
     "6582": {
       "youtube": {
@@ -12476,13 +12476,13 @@
     "8413": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Harry+Nilsson+Jump+Into+The+Fire+Goodfellas",
-        "video_id": "yguPcoTn7aA",
-        "url": "https://www.youtube.com/watch?v=yguPcoTn7aA",
-        "embed_src": "https://www.youtube.com/embed/yguPcoTn7aA",
+        "video_id": "qo86tUH22dg",
+        "url": "https://www.youtube.com/watch?v=qo86tUH22dg",
+        "embed_src": "https://www.youtube.com/embed/qo86tUH22dg",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Helicopter sequence candidate; may be reedited",
-        "reviewed_at": "2026-12-10T16:21:22Z"
+        "review_note": "User-approved original Goodfellas helicopter sequence from beginning; deliberately shared with #223 (256s) and #623 (299s). Nilsson is the recurring musical backbone of the sequence.",
+        "reviewed_at": "2026-12-10T16:48:07Z"
       },
       "spotify": {
         "id": "3hgHrfMdtnLtH54HYTdNHF",
@@ -12510,6 +12510,281 @@
         "id": "6lFZbCc7pn6Lme1NP7qQqQ",
         "url": "https://open.spotify.com/track/6lFZbCc7pn6Lme1NP7qQqQ",
         "embed_src": "https://open.spotify.com/embed/track/6lFZbCc7pn6Lme1NP7qQqQ"
+      }
+    },
+    "8415": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Billie+Eilish+What+Was+I+Made+For%3F+Barbie",
+        "video_id": "ML0zd8UAuq8",
+        "url": "https://www.youtube.com/watch?v=ML0zd8UAuq8",
+        "embed_src": "https://www.youtube.com/embed/ML0zd8UAuq8",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official Barbie montage",
+        "reviewed_at": "2026-12-10T17:12:03Z"
+      },
+      "spotify": {
+        "id": "14NK3uHQg0VGP1ywBnHJbz",
+        "url": "https://open.spotify.com/track/14NK3uHQg0VGP1ywBnHJbz",
+        "embed_src": "https://open.spotify.com/embed/track/14NK3uHQg0VGP1ywBnHJbz"
+      },
+      "applemusic": {
+        "id": "1689239800",
+        "url": "https://music.apple.com/us/album/what-was-i-made-for/1689238301?i=1689239800&uo=4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/69/77/16697701-c8c4-6d9c-4491-7423e3fde6e8/mzaf_13139724549993369958.plus.aac.p.m4a"
+      }
+    },
+    "8416": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Lady+Gaga%2C+Bradley+Cooper+Shallow+A+Star+Is+Born+%282018%29",
+        "video_id": "bo_efYhYU2A",
+        "url": "https://www.youtube.com/watch?v=bo_efYhYU2A",
+        "embed_src": "https://www.youtube.com/embed/bo_efYhYU2A",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official soundtrack music video",
+        "reviewed_at": "2026-12-10T17:12:03Z"
+      },
+      "spotify": {
+        "id": "2VxeLyX666F8uXCJ0dZF8B",
+        "url": "https://open.spotify.com/track/2VxeLyX666F8uXCJ0dZF8B",
+        "embed_src": "https://open.spotify.com/embed/track/2VxeLyX666F8uXCJ0dZF8B"
+      }
+    },
+    "8417": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Henry+Mancini+Peter+Gunn+Peter+Gunn",
+        "video_id": "vXBX-vb46Bg",
+        "url": "https://www.youtube.com/watch?v=vXBX-vb46Bg",
+        "embed_src": "https://www.youtube.com/embed/vXBX-vb46Bg",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Original television opening",
+        "reviewed_at": "2026-12-10T17:12:03Z"
+      },
+      "spotify": {
+        "id": "3RRdmSE4Vytb60hakTWNb3",
+        "url": "https://open.spotify.com/track/3RRdmSE4Vytb60hakTWNb3",
+        "embed_src": "https://open.spotify.com/embed/track/3RRdmSE4Vytb60hakTWNb3"
+      }
+    },
+    "8418": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Carly+Simon+Let+The+River+Run+Working+Girl",
+        "video_id": "83nPqpqtXKQ",
+        "url": "https://www.youtube.com/watch?v=83nPqpqtXKQ",
+        "embed_src": "https://www.youtube.com/embed/83nPqpqtXKQ",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Original ferry opening credits",
+        "reviewed_at": "2026-12-10T17:12:03Z"
+      },
+      "spotify": {
+        "id": "3McvK4b1x9B7z9Rjc45oyG",
+        "url": "https://open.spotify.com/track/3McvK4b1x9B7z9Rjc45oyG",
+        "embed_src": "https://open.spotify.com/embed/track/3McvK4b1x9B7z9Rjc45oyG"
+      },
+      "applemusic": {
+        "id": "666065246",
+        "url": "https://music.apple.com/us/album/let-the-river-run/666064899?i=666065246&uo=4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/e4/a8/fee4a8a0-d520-45ff-52ce-e2051b48962c/mzaf_7282004697909911422.plus.aac.p.m4a"
+      }
+    },
+    "8419": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=John+Williams+Theme+from+Jaws+Jaws",
+        "video_id": "0g3tTGWfRwU",
+        "url": "https://www.youtube.com/watch?v=0g3tTGWfRwU",
+        "embed_src": "https://www.youtube.com/embed/0g3tTGWfRwU",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Original opening titles",
+        "reviewed_at": "2026-12-10T17:12:03Z"
+      },
+      "spotify": {
+        "id": "6avTDXTAOplulfOIE4fj46",
+        "url": "https://open.spotify.com/track/6avTDXTAOplulfOIE4fj46",
+        "embed_src": "https://open.spotify.com/embed/track/6avTDXTAOplulfOIE4fj46"
+      }
+    },
+    "8420": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Q+Lazzarus+Goodbye+Horses+The+Silence+of+the+Lambs",
+        "video_id": "6Cg3lG8pq9I",
+        "url": "https://www.youtube.com/watch?v=6Cg3lG8pq9I",
+        "embed_src": "https://www.youtube.com/embed/6Cg3lG8pq9I",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official label audio; avoids disturbing imagery",
+        "reviewed_at": "2026-12-10T17:12:03Z"
+      },
+      "spotify": {
+        "id": "6ZAFKcdoIZq9SSwaXUoUMv",
+        "url": "https://open.spotify.com/track/6ZAFKcdoIZq9SSwaXUoUMv",
+        "embed_src": "https://open.spotify.com/embed/track/6ZAFKcdoIZq9SSwaXUoUMv"
+      }
+    },
+    "8421": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Kate+Bush+This+Woman%5C%27s+Work+She%27s+Having+a+Baby",
+        "video_id": "9MZWrEfB_VM",
+        "url": "https://www.youtube.com/watch?v=9MZWrEfB_VM",
+        "embed_src": "https://www.youtube.com/embed/9MZWrEfB_VM",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Original hospital scene; unofficial",
+        "reviewed_at": "2026-12-10T17:12:03Z"
+      }
+    },
+    "8422": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Cat+Stevens+If+You+Want+To+Sing+Out%2C+Sing+Out+Harold+and+Maude",
+        "video_id": "KGun4jqDGKo",
+        "url": "https://www.youtube.com/watch?v=KGun4jqDGKo",
+        "embed_src": "https://www.youtube.com/embed/KGun4jqDGKo",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official soundtrack ending version",
+        "reviewed_at": "2026-12-10T17:12:03Z"
+      },
+      "spotify": {
+        "id": "5lQDZKY9ciCWqFIUGxkROC",
+        "url": "https://open.spotify.com/track/5lQDZKY9ciCWqFIUGxkROC",
+        "embed_src": "https://open.spotify.com/embed/track/5lQDZKY9ciCWqFIUGxkROC"
+      }
+    },
+    "8423": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Aretha+Franklin+Think+The+Blues+Brothers",
+        "video_id": "RTXszRHc0qs",
+        "url": "https://www.youtube.com/watch?v=RTXszRHc0qs",
+        "embed_src": "https://www.youtube.com/embed/RTXszRHc0qs",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Original 4K HDR diner performance",
+        "reviewed_at": "2026-12-10T17:12:03Z"
+      },
+      "spotify": {
+        "id": "4yQw7FR9lcvL6RHtegbJBh",
+        "url": "https://open.spotify.com/track/4yQw7FR9lcvL6RHtegbJBh",
+        "embed_src": "https://open.spotify.com/embed/track/4yQw7FR9lcvL6RHtegbJBh"
+      },
+      "applemusic": {
+        "id": "933583587",
+        "url": "https://music.apple.com/us/album/think/933583586?i=933583587&uo=4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/5b/aa/535baa8c-acfc-ea5f-e2a2-61e0751e3803/mzaf_16361304394230201360.plus.aac.p.m4a"
+      }
+    },
+    "8424": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Underworld+Born+Slippy+%28Nuxx%29+Trainspotting",
+        "video_id": "9DGJ6yRJU6M",
+        "url": "https://www.youtube.com/watch?v=9DGJ6yRJU6M",
+        "embed_src": "https://www.youtube.com/embed/9DGJ6yRJU6M",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Choose Life ending; radio edit; narration and spoilers",
+        "reviewed_at": "2026-12-10T17:12:03Z"
+      },
+      "spotify": {
+        "id": "7xQYVjs4wZNdCwO0EeAWMC",
+        "url": "https://open.spotify.com/track/7xQYVjs4wZNdCwO0EeAWMC",
+        "embed_src": "https://open.spotify.com/embed/track/7xQYVjs4wZNdCwO0EeAWMC"
+      }
+    },
+    "8425": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Vangelis+Chariots+of+Fire+Chariots+of+Fire",
+        "video_id": "bgO0XA3LkYM",
+        "url": "https://www.youtube.com/watch?v=bgO0XA3LkYM",
+        "embed_src": "https://www.youtube.com/embed/bgO0XA3LkYM",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Original beach-running opening; unofficial HD",
+        "reviewed_at": "2026-12-10T17:12:03Z"
+      },
+      "spotify": {
+        "id": "040obLemwuMK65xG55cnOz",
+        "url": "https://open.spotify.com/track/040obLemwuMK65xG55cnOz",
+        "embed_src": "https://open.spotify.com/embed/track/040obLemwuMK65xG55cnOz"
+      },
+      "applemusic": {
+        "id": "1453157093",
+        "url": "https://music.apple.com/us/album/chariots-of-fire/1453155332?i=1453157093&uo=4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/cc/bc/30ccbc97-eafd-2b20-e0cb-9d3532e1097c/mzaf_14152421158963180460.plus.aac.p.m4a"
+      }
+    },
+    "8426": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Barbra+Streisand+The+Way+We+Were+The+Way+We+Were",
+        "video_id": "kqYuMkbsGvw",
+        "url": "https://www.youtube.com/watch?v=kqYuMkbsGvw",
+        "embed_src": "https://www.youtube.com/embed/kqYuMkbsGvw",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official soundtrack version",
+        "reviewed_at": "2026-12-10T17:12:03Z"
+      },
+      "spotify": {
+        "id": "1vZTgn4JXWMahR8r99ug5H",
+        "url": "https://open.spotify.com/track/1vZTgn4JXWMahR8r99ug5H",
+        "embed_src": "https://open.spotify.com/embed/track/1vZTgn4JXWMahR8r99ug5H"
+      },
+      "applemusic": {
+        "id": "193022060",
+        "url": "https://music.apple.com/us/album/the-way-we-were/193021926?i=193022060&uo=4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/61/1e/68611ec9-1dd5-cdfe-6cdf-b249f67701d9/mzaf_8471848861989189940.plus.aac.p.m4a"
+      }
+    },
+    "8427": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Lyle+Lovett+%26+Randy+Newman+You%27ve+Got+A+Friend+In+Me+Toy+Story",
+        "video_id": "xrrZJWi3uWo",
+        "url": "https://www.youtube.com/watch?v=xrrZJWi3uWo",
+        "embed_src": "https://www.youtube.com/embed/xrrZJWi3uWo",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official soundtrack duet",
+        "reviewed_at": "2026-12-10T17:12:03Z"
+      },
+      "spotify": {
+        "id": "7JztHXbyjkfT9mVBwlTHjn",
+        "url": "https://open.spotify.com/track/7JztHXbyjkfT9mVBwlTHjn",
+        "embed_src": "https://open.spotify.com/embed/track/7JztHXbyjkfT9mVBwlTHjn"
+      }
+    },
+    "8428": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Nico+These+Days+The+Royal+Tenenbaums",
+        "video_id": "bl6FbeoXeHQ",
+        "url": "https://www.youtube.com/watch?v=bl6FbeoXeHQ",
+        "embed_src": "https://www.youtube.com/embed/bl6FbeoXeHQ",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Original Green Line bus scene; unofficial",
+        "reviewed_at": "2026-12-10T17:12:03Z"
+      },
+      "spotify": {
+        "id": "3uCkIqD0VzQUijbs8WIizs",
+        "url": "https://open.spotify.com/track/3uCkIqD0VzQUijbs8WIizs",
+        "embed_src": "https://open.spotify.com/embed/track/3uCkIqD0VzQUijbs8WIizs"
+      },
+      "applemusic": {
+        "id": "1469551652",
+        "url": "https://music.apple.com/us/album/these-days/1469551646?i=1469551652&uo=4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/5e/2b/375e2bd4-d093-4960-a00c-e08036b406c8/mzaf_6861670339251071550.plus.aac.p.m4a"
+      }
+    },
+    "8429": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Kenny+Loggins+Footloose+Footloose",
+        "video_id": "e-OG0EyJyV8",
+        "url": "https://www.youtube.com/watch?v=e-OG0EyJyV8",
+        "embed_src": "https://www.youtube.com/embed/e-OG0EyJyV8",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Original final dance; Boxoffice Movie Scenes",
+        "reviewed_at": "2026-12-10T17:12:03Z"
       }
     }
   }

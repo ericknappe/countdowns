@@ -53,6 +53,7 @@
       ],
       "status": "researched",
       "song_ids": [
+        "8423",
         "7939",
         "7650",
         "7406",
@@ -1341,6 +1342,7 @@
       ],
       "status": "researched",
       "song_ids": [
+        "8429",
         "7915",
         "6619"
       ]
@@ -1827,6 +1829,7 @@
       ],
       "status": "researched",
       "song_ids": [
+        "8428",
         "8234",
         "7694",
         "6642"
@@ -3957,6 +3960,7 @@
       ],
       "status": "researched",
       "song_ids": [
+        "8415",
         "8229",
         "7921"
       ]
@@ -7492,6 +7496,7 @@
       ],
       "status": "researched",
       "song_ids": [
+        "8422",
         "8243",
         "7218"
       ]
@@ -11446,6 +11451,7 @@
       ],
       "status": "researched",
       "song_ids": [
+        "8424",
         "8275"
       ]
     },
@@ -12494,6 +12500,7 @@
       ],
       "status": "researched",
       "song_ids": [
+        "8420",
         "8395"
       ]
     },
@@ -12714,6 +12721,175 @@
       "status": "researched",
       "song_ids": [
         "8382"
+      ]
+    },
+    "Toy Story|1995": {
+      "title": "Toy Story",
+      "year": 1995,
+      "type": "film",
+      "directors": [
+        "John Lasseter"
+      ],
+      "producers": [
+        "Bonnie Arnold",
+        "Ralph Guggenheim"
+      ],
+      "creators": [],
+      "executive_producers": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Toy_Story"
+      ],
+      "status": "researched",
+      "song_ids": [
+        "8427"
+      ]
+    },
+    "The Way We Were|1973": {
+      "title": "The Way We Were",
+      "year": 1973,
+      "type": "film",
+      "directors": [
+        "Sydney Pollack"
+      ],
+      "producers": [
+        "Ray Stark"
+      ],
+      "creators": [],
+      "executive_producers": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Way_We_Were"
+      ],
+      "status": "researched",
+      "song_ids": [
+        "8426"
+      ]
+    },
+    "Chariots of Fire|1981": {
+      "title": "Chariots of Fire",
+      "year": 1981,
+      "type": "film",
+      "directors": [
+        "Hugh Hudson"
+      ],
+      "producers": [
+        "David Puttnam"
+      ],
+      "creators": [],
+      "executive_producers": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chariots_of_Fire"
+      ],
+      "status": "researched",
+      "song_ids": [
+        "8425"
+      ]
+    },
+    "She's Having a Baby|1988": {
+      "title": "She's Having a Baby",
+      "year": 1988,
+      "type": "film",
+      "directors": [
+        "John Hughes"
+      ],
+      "producers": [
+        "John Hughes"
+      ],
+      "creators": [],
+      "executive_producers": [
+        "Ronald Colby"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/She%27s_Having_a_Baby"
+      ],
+      "status": "researched",
+      "song_ids": [
+        "8421"
+      ]
+    },
+    "Jaws|1975": {
+      "title": "Jaws",
+      "year": 1975,
+      "type": "film",
+      "directors": [
+        "Steven Spielberg"
+      ],
+      "producers": [
+        "Richard D. Zanuck",
+        "David Brown"
+      ],
+      "creators": [],
+      "executive_producers": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jaws_%28film%29"
+      ],
+      "status": "researched",
+      "song_ids": [
+        "8419"
+      ]
+    },
+    "Working Girl|1988": {
+      "title": "Working Girl",
+      "year": 1988,
+      "type": "film",
+      "directors": [
+        "Mike Nichols"
+      ],
+      "producers": [
+        "Douglas Wick"
+      ],
+      "creators": [],
+      "executive_producers": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Working_Girl"
+      ],
+      "status": "researched",
+      "song_ids": [
+        "8418"
+      ]
+    },
+    "Peter Gunn|1958": {
+      "title": "Peter Gunn",
+      "year": 1958,
+      "type": "tv_series",
+      "directors": [],
+      "producers": [],
+      "creators": [
+        "Blake Edwards"
+      ],
+      "executive_producers": [
+        "Blake Edwards",
+        "Gordon Oliver"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Peter_Gunn"
+      ],
+      "status": "researched",
+      "song_ids": [
+        "8417"
+      ]
+    },
+    "A Star Is Born (2018)|2018": {
+      "title": "A Star Is Born (2018)",
+      "year": 2018,
+      "type": "film",
+      "directors": [
+        "Bradley Cooper"
+      ],
+      "producers": [
+        "Bill Gerber",
+        "Jon Peters",
+        "Bradley Cooper",
+        "Todd Phillips",
+        "Lynette Howell Taylor"
+      ],
+      "creators": [],
+      "executive_producers": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/A_Star_Is_Born_%282018_film%29"
+      ],
+      "status": "researched",
+      "song_ids": [
+        "8416"
       ]
     }
   }
