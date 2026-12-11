@@ -712,24 +712,24 @@
     </div>
     <div class="cell draggable-cell is-expanded" id="panel-movies">
       <div class="cell-header">
-        <span class="cell-title">Most Featured Movies and TV</span>
+        <span class="cell-title">Popular Movies and TV</span>
         <button class="cell-toggle" type="button">Hide</button>
       </div>
       <div class="cell-body"><svg class="chart" id="chart-movies"></svg></div>
     </div>
     <div class="cell draggable-cell is-expanded" id="panel-directors">
       <div class="cell-header">
-        <span class="cell-title">Most Represented Directors &amp; Creators</span>
+        <span class="cell-title">Popular Directors &amp; Creators</span>
         <button class="cell-toggle" type="button">Hide</button>
       </div>
       <div class="cell-body"><div id="directors-status" class="song-meta hidden" role="status"></div><svg class="chart" id="chart-directors"></svg></div>
     </div>
-    <div class="cell draggable-cell is-expanded" id="panel-movie-years">
+    <div class="cell draggable-cell is-expanded" id="panel-franchises">
       <div class="cell-header">
-        <span class="cell-title">Featured Movie and TV Years</span>
+        <span class="cell-title">Popular Franchises &amp; Universes</span>
         <button class="cell-toggle" type="button">Hide</button>
       </div>
-      <div class="cell-body"><svg class="chart" id="chart-movie-years"></svg></div>
+      <div class="cell-body"><div id="franchises-status" class="song-meta hidden" role="status"></div><svg class="chart" id="chart-franchises"></svg></div>
     </div>
 <div class="cell draggable-cell is-expanded" id="panel-years">
       <div class="cell-header">
@@ -752,9 +752,16 @@
       </div>
       <div class="cell-body"><svg class="chart" id="chart-orig-decades"></svg></div>
     </div>
+    <div class="cell draggable-cell is-expanded" id="panel-movie-years">
+      <div class="cell-header">
+        <span class="cell-title">Popular Movie and TV Years</span>
+        <button class="cell-toggle" type="button">Hide</button>
+      </div>
+      <div class="cell-body"><svg class="chart" id="chart-movie-years"></svg></div>
+    </div>
 <div class="cell draggable-cell is-expanded" id="panel-genres">
       <div class="cell-header">
-        <span class="cell-title">Most Represented Genres</span>
+        <span class="cell-title">Popular Genres</span>
         <button class="cell-toggle" type="button">Hide</button>
       </div>
       <div class="cell-body"><svg class="chart" id="chart-genres"></svg></div>
@@ -799,7 +806,7 @@ const APP_CONFIG = {
   artistAttributionFile: "data/artist-attribution.json",
   rankMax: 885,
   mode: "screen",
-  metrics: ["artists", "genres", "decades", "years", "movies", "movieYears", "directors"],
+  metrics: ["artists", "genres", "decades", "movies", "movieYears", "directors", "franchises"],
   interactiveFilters: null,
   pollIntervalMs: 5 * 60 * 1000,
   surveyTimeZone: "America/New_York",
@@ -840,19 +847,27 @@ async function fetchDashboardSources() {
 // Load this independent sidecar once at startup; never from the live poller.
 async function loadProductionCredits() {
   const bySong = new Map();
+  const franchisesBySong = new Map();
   try {
     const metadata = await fetchJson(APP_CONFIG.productionMetadataFile);
     if (!metadata || !metadata.productions || typeof metadata.productions !== "object" || Array.isArray(metadata.productions)) throw new Error("Invalid production metadata");
-    for (const production of Object.values(metadata.productions)) {
+    for (const [productionKey, production] of Object.entries(metadata.productions)) {
       if (!production || !Array.isArray(production.song_ids)) continue;
       const names = values => Array.isArray(values) ? values.filter(v => typeof v === "string").map(v => cleanLabelText(v).trim()).filter(Boolean) : [];
       const directors = names(production.directors);
       const credits = directors.length ? directors : names(production.creators);
+      const groups = new Set([...names(production.franchises), ...names(production.universes)]);
       for (const id of production.song_ids) {
         if (id == null) continue;
         const key = String(id);
         if (!bySong.has(key)) bySong.set(key, new Set());
         credits.forEach(name => bySong.get(key).add(name));
+        if (!franchisesBySong.has(key)) franchisesBySong.set(key, new Map());
+        const memberships = franchisesBySong.get(key);
+        for (const group of groups) {
+          if (!memberships.has(group)) memberships.set(group, new Set());
+          memberships.get(group).add(productionKey);
+        }
       }
     }
   } catch (err) {
@@ -862,7 +877,7 @@ async function loadProductionCredits() {
     status.classList.remove("hidden");
     document.getElementById("chart-directors").classList.add("hidden");
   }
-  return bySong;
+  return { credits: bySong, franchises: franchisesBySong };
 }
 
 async function loadArtistAttribution() {
@@ -1094,7 +1109,8 @@ const PANEL = {
   coverYears: document.getElementById("panel-cover-years"),
   movies: document.getElementById("panel-movies"),
   movieYears: document.getElementById("panel-movie-years"),
-  directors: document.getElementById("panel-directors")
+  directors: document.getElementById("panel-directors"),
+  franchises: document.getElementById("panel-franchises")
 };
 
 /* ===================== Helpers ===================== */
@@ -1139,6 +1155,11 @@ function cleanLabelText(s) {
 
 function labelDefault(cat) { return cleanLabelText(cat); }
 
+function formatProductionTitle(title, year) {
+  const suffix = year ? " (" + year + ")" : "";
+  return suffix && !title.trimEnd().endsWith(suffix) ? title + suffix : title;
+}
+
 /* ===================== ModeSpec ===================== */
 function getModeSpec(cfg) {
   const mode = (cfg && cfg.mode) ? cfg.mode : "cover";
@@ -1149,7 +1170,7 @@ function getModeSpec(cfg) {
     interactiveFilters = (mode === "standard")
       ? { enabled: true, filterableCharts: ["genres","artists","years"] }
       : (mode === "screen"
-        ? { enabled: true, filterableCharts: ["genres","artists","movies","movieYears","directors"] }
+        ? { enabled: true, filterableCharts: ["genres","artists","movies","movieYears","directors","franchises"] }
         : { enabled: true, filterableCharts: ["genres","origArtists","coverArtists","origYears"] });
   }
 
@@ -1162,7 +1183,8 @@ function getModeSpec(cfg) {
     year: (v) => "Songs with original year " + v,
     movie: (v) => 'Songs featured in "' + v + '"',
     movieYear: (v) => "Songs featured in screen year " + v,
-    director: (v) => "Songs from productions by " + v
+    director: (v) => "Songs from productions by " + v,
+    franchise: (v) => "Songs from " + v
   };
 
   const panelMapCover = {
@@ -1177,7 +1199,8 @@ function getModeSpec(cfg) {
     coverYears: { show: true, title: "Most Frequent Cover Years" },
     movies: { show: false, title: "" },
     movieYears: { show: false, title: "" },
-    directors: { show: false, title: "" }
+    directors: { show: false, title: "" },
+    franchises: { show: false, title: "" }
   };
 
   const panelMapStandard = {
@@ -1192,22 +1215,24 @@ function getModeSpec(cfg) {
     coverYears: { show: false, title: "" },
     movies: { show: false, title: "" },
     movieYears: { show: false, title: "" },
-    directors: { show: false, title: "" }
+    directors: { show: false, title: "" },
+    franchises: { show: false, title: "" }
   };
 
   const panelMapScreen = {
     current: { show: true, title: "Current Song" },
     results: { show: true, title: "Last 10 Songs" },
     artists: { show: true, title: "Most Frequent Artists" },
-    genres: { show: true, title: "Most Represented Genres" },
+    genres: { show: true, title: "Popular Genres" },
     albums: { show: false, title: "" },
     decades: { show: true, title: "Song Release Decades" },
     coverArtists: { show: false, title: "" },
-    years: { show: true, title: "Song Release Years" },
+    years: { show: false, title: "Song Release Years" },
     coverYears: { show: false, title: "" },
-    movies: { show: true, title: "Most Featured Movies and TV" },
-    movieYears: { show: true, title: "Featured Movie and TV Years" },
-    directors: { show: true, title: "Most Represented Directors & Creators" }
+    movies: { show: true, title: "Popular Movies and TV" },
+    movieYears: { show: true, title: "Popular Movie and TV Years" },
+    directors: { show: true, title: "Popular Directors & Creators" },
+    franchises: { show: true, title: "Popular Franchises & Universes" }
   };
 
   const panelMap = mode === "screen"
@@ -1369,6 +1394,15 @@ function getModeSpec(cfg) {
       fullLabelFn: null
     },
     {
+      id: "franchises",
+      svgId: "chart-franchises",
+      categoryFn: (row) => Array.from((row.franchiseMemberships || new Map()).keys()),
+      minFinal: 2,
+      topN: TOP_N_ARTISTS,
+      labelFn: labelDefault,
+      fullLabelFn: null
+    },
+    {
       id: "movieYears",
       svgId: "chart-movie-years",
       categoryFn: (row) => (row.movieYear_parsed ? [String(row.movieYear_parsed)] : []),
@@ -1456,6 +1490,7 @@ function applyModeSpec(spec) {
   showPanel("movies", PANEL.movies);
   showPanel("movieYears", PANEL.movieYears);
   showPanel("directors", PANEL.directors);
+  showPanel("franchises", PANEL.franchises);
 
   if (typeof refreshPanelPicker === "function") refreshPanelPicker();
   if (typeof applyPanelHash === "function") applyPanelHash();
@@ -1585,6 +1620,7 @@ const filterState = (function(){
     if (metricId === "movies") return "movie";
     if (metricId === "movieYears") return "movieYear";
     if (metricId === "directors") return "director";
+    if (metricId === "franchises") return "franchise";
     return null;
   }
 
@@ -1643,6 +1679,7 @@ const filterState = (function(){
     }
     if (filter.type === "movie") return String(row.movie || "") === v;
     if (filter.type === "director") return (row.productionCredits || []).includes(v);
+    if (filter.type === "franchise") return !!row.franchiseMemberships && row.franchiseMemberships.has(v);
     if (filter.type === "movieYear") {
       const y3 = row.movieYear_parsed != null ? String(row.movieYear_parsed) : "";
       return y3 === v;
@@ -1678,6 +1715,9 @@ const filterState = (function(){
 
   function getFilteredRows(rows) {
     if (!activeFilter || !Array.isArray(rows)) return [];
+    if (activeFilter.type === "franchise") {
+      return franchiseResults(rows, activeFilter.value, currentRankForList);
+    }
     const out = [];
     for (let i=0; i<rows.length; i++) {
       const row = rows[i];
@@ -2298,6 +2338,47 @@ function computeGlobalMax(framesCounts, minDisplay) {
   return maxVal;
 }
 
+// Each category has a set of song IDs and a set of distinct production keys.
+// Both chart frames and filtered results use these same memberships.
+function addFranchiseMembership(state, row, productions) {
+  if (row.id == null) return;
+  state.songs.add(String(row.id));
+  for (const production of productions) state.productions.add(production);
+}
+
+function buildFranchiseTimeSeries(sortedRows) {
+  const counts = new Map();
+  const allowed = new Set();
+  const frames = sortedRows.map(row => {
+    for (const [name, productions] of row.franchiseMemberships || []) {
+      if (!counts.has(name)) counts.set(name, { songs: new Set(), productions: new Set() });
+      addFranchiseMembership(counts.get(name), row, productions);
+    }
+    const snapshot = Object.create(null);
+    for (const [name, state] of counts) {
+      if (state.productions.size >= 2) {
+        allowed.add(name);
+        snapshot[name] = state.songs.size;
+      }
+    }
+    return snapshot;
+  });
+  return { frames, allowed };
+}
+
+function franchiseResults(rows, name, currentRank) {
+  const state = { songs: new Set(), productions: new Set() };
+  const result = [];
+  for (const row of rows) {
+    if (row.id == null || (currentRank != null && row.rank < currentRank)) continue;
+    const membership = row.franchiseMemberships && row.franchiseMemberships.get(name);
+    if (!membership) continue;
+    if (!state.songs.has(String(row.id))) result.push(row);
+    addFranchiseMembership(state, row, membership);
+  }
+  return state.productions.size >= 2 ? result : [];
+}
+
 function buildMetricTimeSeries(sortedRows, categoryFn, minCountFinal) {
   const finalCounts = new Map();
   sortedRows.forEach(row => {
@@ -2421,7 +2502,7 @@ function updateChart(chart, frameCounts, prevFrameCounts, allowedSet, labelFn, f
   const entries = Object.entries(frameCounts || {})
     .filter(([cat, cnt]) => allowedSet.has(cat) && cnt != null && cnt >= minDisplay);
 
-  entries.sort((a,b) => d3.descending(a[1], b[1]));
+  entries.sort((a,b) => d3.descending(a[1], b[1]) || (options.alphabeticalTies ? String(a[0]).localeCompare(String(b[0])) : 0));
   const ordered = entries.slice(0, topN);
   const count = ordered.length;
 
@@ -2756,7 +2837,7 @@ function rowCellsForSpec(row, spec) {
     else if (c === "Movie / TV") {
       const title = cleanLabelText(row.movie || "");
       const year = row.movieYear_parsed ? String(row.movieYear_parsed) : "";
-      cells.push(title + (year ? " (" + year + ")" : ""));
+      cells.push(formatProductionTitle(title, year));
     }
     else cells.push("");
   }
@@ -2791,11 +2872,7 @@ function renderFilteredSongs(spec) {
   const af = filterState.getActive();
   if (!af) { resultsBody.innerHTML = ""; return; }
 
-  const matches = [];
-  for (let i=0; i<sortedSongs.length; i++) {
-    const r = sortedSongs[i];
-    if (filterState.matches(r, af)) matches.push(r);
-  }
+  const matches = filterState.getFilteredRows(sortedSongs);
   matches.sort((a,b) => Number(a.rank||0) - Number(b.rank||0));
 
   resultsBody.innerHTML = matches.map(rr => {
@@ -2807,6 +2884,7 @@ function renderFilteredSongs(spec) {
 
 function renderSongList(currentRank, spec) {
   filterState.setCurrentRank(currentRank);
+  if (filterState.getActive()?.type === "franchise") playlistExport.updateButtons();
   if (filterState.getActive()) renderFilteredSongs(spec);
   else renderUpcomingFromCurrent(currentRank, spec);
 }
@@ -2841,12 +2919,13 @@ async function init() {
   });
   playlistExport.init();
 try {
-    const [sources, productionCredits, attribution] = await Promise.all([fetchDashboardSources(), spec.mode === "screen" ? loadProductionCredits() : Promise.resolve(new Map()), spec.mode === "screen" ? loadArtistAttribution() : Promise.resolve({})]);
+    const [sources, productionCredits, attribution] = await Promise.all([fetchDashboardSources(), spec.mode === "screen" ? loadProductionCredits() : Promise.resolve({ credits: new Map(), franchises: new Map() }), spec.mode === "screen" ? loadArtistAttribution() : Promise.resolve({})]);
     const data = sources.rows;
     const mediaLinks = sources.mediaLinks;
     const normalized = data.map(d => {
       const row = normalizeRow(addMediaLinks(d, mediaLinks));
-      row.productionCredits = Array.from(productionCredits.get(String(row.id)) || []);
+      row.productionCredits = Array.from(productionCredits.credits.get(String(row.id)) || []);
+      row.franchiseMemberships = productionCredits.franchises.get(String(row.id)) || new Map();
       if (spec.mode === "screen") row.artistAttribution = resolveArtistAttribution(row, attribution);
       return row;
     });
@@ -2879,7 +2958,14 @@ try {
     metricState = {};
 
     metrics.forEach(metric => {
-      const { frames, allowed } = buildMetricTimeSeries(sortedSongs, metric.categoryFn, metric.minFinal);
+      const { frames, allowed } = metric.id === "franchises"
+        ? buildFranchiseTimeSeries(sortedSongs)
+        : buildMetricTimeSeries(sortedSongs, metric.categoryFn, metric.minFinal);
+      if (metric.id === "franchises") {
+        const status = document.getElementById("franchises-status");
+        status.textContent = "No franchises or universes with two represented productions yet";
+        status.classList.toggle("hidden", allowed.size > 0);
+      }
       const globalMax = computeGlobalMax(frames, MIN_DISPLAY_COUNT);
       const svgEl = document.getElementById(metric.svgId);
       const chart = svgEl ? setupChart(svgEl, metric.topN, globalMax, allowed) : null;
@@ -2897,7 +2983,8 @@ try {
     const numFrames = sortedSongs.length;
     frameSlider.min = 0;
     frameSlider.max = numFrames - 1;
-    let initialFrameIndex = 0;
+    // Completed countdown: start at #1 (or the lowest available rank).
+    let initialFrameIndex = numFrames - 1;
     // Allow shareable song deep links such as ?593 or ?song=593. A numeric
     // final path segment is also understood when the host serves the app there.
     let requestedRank = null;
@@ -2996,8 +3083,9 @@ function updateDashboard(frameIndex, spec) {
       state.labelFn,
       state.fullLabelFn,
       {
-        minDisplayCount: MIN_DISPLAY_COUNT,
+        minDisplayCount: metric.id === "franchises" ? 1 : MIN_DISPLAY_COUNT,
         fastRiserThreshold: FAST_RISER_THRESHOLD,
+        alphabeticalTies: metric.id === "franchises",
         clickable: clickable,onItemClick: function(cat){
           const ft = filterState.metricIdToType(metric.id);
           if (!ft) return;
@@ -3033,7 +3121,7 @@ function updateDashboard(frameIndex, spec) {
     const movieYear = row.movieYear_parsed ? String(row.movieYear_parsed) : "Unknown year";
     const supplemental = cleanLabelText(row.other || "");
     currentSongArtist.textContent = artist;
-    currentSongMeta.textContent = "Rank " + row.rank + " · Featured in: " + movieTitle + " (" + movieYear + ")" +
+    currentSongMeta.textContent = "Rank " + row.rank + " · Featured in: " + formatProductionTitle(movieTitle, movieYear) +
       (supplemental ? " · Also: " + supplemental : "");
   } else {
     currentSongArtist.textContent = artist + " (covering " + origArtist + ")";

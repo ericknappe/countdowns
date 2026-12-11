@@ -62,6 +62,9 @@
         "7650",
         "7939",
         "8423"
+      ],
+      "franchises": [
+        "The Blues Brothers"
       ]
     },
     "Singles|1992": {
@@ -393,6 +396,9 @@
         "6676",
         "7206",
         "8479"
+      ],
+      "franchises": [
+        "Dirty Dancing"
       ]
     },
     "The Lost Boys|1987": {
@@ -415,6 +421,9 @@
         "6901",
         "7912",
         "8007"
+      ],
+      "franchises": [
+        "The Lost Boys"
       ]
     },
     "Grease|1978": {
@@ -469,6 +478,9 @@
         "7988",
         "8411",
         "8496"
+      ],
+      "franchises": [
+        "The Sopranos"
       ]
     },
     "Rushmore|1998": {
@@ -564,6 +576,9 @@
         "6654",
         "7254",
         "7943"
+      ],
+      "franchises": [
+        "Twilight"
       ]
     },
     "Saturday Night Fever|1977": {
@@ -589,6 +604,9 @@
         "8237",
         "8261",
         "8494"
+      ],
+      "franchises": [
+        "Saturday Night Fever"
       ]
     },
     "The Sound of Music|1965": {
@@ -664,6 +682,9 @@
         "7408",
         "7704",
         "8266"
+      ],
+      "franchises": [
+        "High Fidelity"
       ]
     },
     "Ferris Bueller's Day Off|1986": {
@@ -750,6 +771,9 @@
         "7421",
         "7682",
         "8491"
+      ],
+      "franchises": [
+        "Stranger Things"
       ]
     },
     "Vision Quest|1985": {
@@ -879,6 +903,9 @@
         "6633",
         "6719",
         "8399"
+      ],
+      "franchises": [
+        "The Monkees"
       ]
     },
     "Back to the Future|1985": {
@@ -902,6 +929,9 @@
         "7901",
         "8023",
         "8446"
+      ],
+      "franchises": [
+        "Back to the Future"
       ]
     },
     "Heated Rivalry|2025": {
@@ -950,6 +980,12 @@
       "song_ids": [
         "7669",
         "8019"
+      ],
+      "franchises": [
+        "Guardians of the Galaxy"
+      ],
+      "universes": [
+        "Marvel Cinematic Universe"
       ]
     },
     "The Bear|2022": {
@@ -1054,6 +1090,9 @@
       "song_ids": [
         "6905",
         "8001"
+      ],
+      "franchises": [
+        "Fame"
       ]
     },
     "Sesame Street|1969": {
@@ -1085,6 +1124,9 @@
       "song_ids": [
         "7295",
         "7980"
+      ],
+      "franchises": [
+        "Sesame Street"
       ]
     },
     "Juno|2007": {
@@ -1159,6 +1201,9 @@
       "song_ids": [
         "7660",
         "7961"
+      ],
+      "franchises": [
+        "Shrek"
       ]
     },
     "The Big Chill|1983": {
@@ -1319,6 +1364,9 @@
       "song_ids": [
         "7686",
         "7917"
+      ],
+      "franchises": [
+        "Spinal Tap"
       ]
     },
     "Freaks and Geeks|1999": {
@@ -1364,6 +1412,9 @@
         "6619",
         "7915",
         "8429"
+      ],
+      "franchises": [
+        "Footloose"
       ]
     },
     "Grey's Anatomy|2005": {
@@ -1388,7 +1439,10 @@
         "7913",
         "8225"
       ],
-      "notes": "Some producer credits missing or incomplete; follow-up needed."
+      "notes": "Some producer credits missing or incomplete; follow-up needed.",
+      "franchises": [
+        "Grey’s Anatomy"
+      ]
     },
     "Labyrinth|1986": {
       "title": "Labyrinth",
@@ -1434,6 +1488,9 @@
         "6908",
         "7904",
         "8464"
+      ],
+      "franchises": [
+        "Peanuts"
       ]
     },
     "Drive|2011": {
@@ -1542,6 +1599,9 @@
         "6623",
         "7742",
         "8484"
+      ],
+      "franchises": [
+        "Star Wars"
       ]
     },
     "Pump Up the Volume|1990": {
@@ -1662,6 +1722,9 @@
         "6922",
         "7723",
         "8262"
+      ],
+      "franchises": [
+        "Super Fly"
       ]
     },
     "The Commitments|1991": {
@@ -1706,6 +1769,9 @@
       "song_ids": [
         "7626",
         "7714"
+      ],
+      "franchises": [
+        "Highlander"
       ]
     },
     "The Big Lebowski|1998": {
@@ -1803,7 +1869,10 @@
         "7635",
         "7698"
       ],
-      "notes": "Listed series directors; not tied to the song episode."
+      "notes": "Listed series directors; not tied to the song episode.",
+      "franchises": [
+        "The Muppets"
+      ]
     },
     "Spider-Man: Into the Spider-Verse|2018": {
       "title": "Spider-Man: Into the Spider-Verse",
@@ -1830,6 +1899,9 @@
       "song_ids": [
         "7252",
         "7697"
+      ],
+      "franchises": [
+        "Spider-Man"
       ]
     },
     "The Royal Tenenbaums|2001": {
@@ -1878,6 +1950,9 @@
         "6685",
         "7679",
         "8281"
+      ],
+      "franchises": [
+        "The Crow"
       ]
     },
     "The Darjeeling Limited|2007": {
@@ -2042,6 +2117,9 @@
       "song_ids": [
         "7395",
         "7645"
+      ],
+      "franchises": [
+        "Clueless"
       ]
     },
     "Buffy the Vampire Slayer|1997": {
@@ -2068,7 +2146,10 @@
         "7242",
         "7621"
       ],
-      "notes": "Some producer credits missing or incomplete; follow-up needed."
+      "notes": "Some producer credits missing or incomplete; follow-up needed.",
+      "franchises": [
+        "Buffy the Vampire Slayer"
+      ]
     },
     "Notting Hill|1999": {
       "title": "Notting Hill",
@@ -2112,7 +2193,10 @@
         "6945",
         "7428"
       ],
-      "notes": "Hamilton Luske credited for animation direction."
+      "notes": "Hamilton Luske credited for animation direction.",
+      "franchises": [
+        "Mary Poppins"
+      ]
     },
     "Casino Royale (1967)|1967": {
       "title": "Casino Royale (1967)",
@@ -2138,6 +2222,9 @@
       "song_ids": [
         "6625",
         "7399"
+      ],
+      "franchises": [
+        "James Bond"
       ]
     },
     "West Side Story|1961": {
@@ -2181,6 +2268,9 @@
       "song_ids": [
         "6645",
         "7359"
+      ],
+      "franchises": [
+        "An American Werewolf"
       ]
     },
     "Rocky Horror Picture Show|1975": {
@@ -2205,6 +2295,9 @@
         "7248",
         "8296",
         "8486"
+      ],
+      "franchises": [
+        "Rocky Horror"
       ]
     },
     "The Muppet Movie|1979": {
@@ -2227,6 +2320,9 @@
         "7226",
         "7241",
         "8490"
+      ],
+      "franchises": [
+        "The Muppets"
       ]
     },
     "Pretty in Pink|1986": {
@@ -2389,6 +2485,9 @@
       "song_ids": [
         "6601",
         "6902"
+      ],
+      "franchises": [
+        "The Little Mermaid"
       ]
     },
     "Jesus Christ Superstar|1973": {
@@ -2433,6 +2532,9 @@
       "song_ids": [
         "6594",
         "6711"
+      ],
+      "franchises": [
+        "Batman"
       ]
     },
     "The Drew Carey Show|1995": {
@@ -2540,6 +2642,9 @@
       "song_ids": [
         "6590",
         "6644"
+      ],
+      "franchises": [
+        "The Brady Bunch"
       ]
     },
     "The Last Waltz|1978": {
@@ -2586,6 +2691,9 @@
       "status": "researched",
       "song_ids": [
         "8021"
+      ],
+      "franchises": [
+        "Gilligan’s Island"
       ]
     },
     "What We Do in the Shadows|2019": {
@@ -2617,6 +2725,9 @@
       "status": "researched",
       "song_ids": [
         "8020"
+      ],
+      "franchises": [
+        "What We Do in the Shadows"
       ]
     },
     "Batman (1966 TV series)|1966": {
@@ -2639,6 +2750,9 @@
       "status": "researched",
       "song_ids": [
         "8018"
+      ],
+      "franchises": [
+        "Batman"
       ]
     },
     "To Live and Die in L.A.|1985": {
@@ -2702,7 +2816,10 @@
       "song_ids": [
         "8012"
       ],
-      "notes": "Some producer credits missing or incomplete; follow-up needed."
+      "notes": "Some producer credits missing or incomplete; follow-up needed.",
+      "franchises": [
+        "The Dukes of Hazzard"
+      ]
     },
     "Frozen|2013": {
       "title": "Frozen",
@@ -2723,6 +2840,9 @@
       "status": "researched",
       "song_ids": [
         "8011"
+      ],
+      "franchises": [
+        "Frozen"
       ]
     },
     "National Lampoon's Vacation|1983": {
@@ -2743,6 +2863,9 @@
       "status": "researched",
       "song_ids": [
         "8009"
+      ],
+      "franchises": [
+        "National Lampoon’s Vacation"
       ]
     },
     "Dangerous Minds|1995": {
@@ -2878,6 +3001,9 @@
       "status": "researched",
       "song_ids": [
         "7999"
+      ],
+      "franchises": [
+        "The NeverEnding Story"
       ]
     },
     "Benny and Joon|1993": {
@@ -2920,6 +3046,9 @@
       "status": "researched",
       "song_ids": [
         "7997"
+      ],
+      "franchises": [
+        "Eddie and the Cruisers"
       ]
     },
     "Big Bang Theory|2007": {
@@ -2954,7 +3083,10 @@
       "song_ids": [
         "7996"
       ],
-      "notes": "Listed series directors; not tied to the song episode."
+      "notes": "Listed series directors; not tied to the song episode.",
+      "franchises": [
+        "The Big Bang Theory"
+      ]
     },
     "Beaches|1988": {
       "title": "Beaches",
@@ -3137,7 +3269,10 @@
       "song_ids": [
         "7979"
       ],
-      "notes": "Some producer credits missing or incomplete; follow-up needed."
+      "notes": "Some producer credits missing or incomplete; follow-up needed.",
+      "franchises": [
+        "The Simpsons"
+      ]
     },
     "St. Elmo's Fire|1985": {
       "title": "St. Elmo's Fire",
@@ -3369,7 +3504,10 @@
       "song_ids": [
         "7964"
       ],
-      "notes": "David Levy credited as developer."
+      "notes": "David Levy credited as developer.",
+      "franchises": [
+        "The Addams Family"
+      ]
     },
     "A Knight's Tale|2001": {
       "title": "A Knight's Tale",
@@ -3439,6 +3577,9 @@
         "7959",
         "8295",
         "8387"
+      ],
+      "franchises": [
+        "Shrek"
       ]
     },
     "The Godfather|1972": {
@@ -3460,6 +3601,9 @@
       "song_ids": [
         "7958",
         "8227"
+      ],
+      "franchises": [
+        "The Godfather"
       ]
     },
     "Northern Exposure|1990": {
@@ -3550,6 +3694,9 @@
       "status": "researched",
       "song_ids": [
         "7954"
+      ],
+      "franchises": [
+        "Bourne"
       ]
     },
     "Soup for One|1982": {
@@ -3594,6 +3741,9 @@
       "song_ids": [
         "7947",
         "8468"
+      ],
+      "franchises": [
+        "Twin Peaks"
       ]
     },
     "Superman|1978": {
@@ -3614,6 +3764,9 @@
       "status": "researched",
       "song_ids": [
         "7946"
+      ],
+      "franchises": [
+        "Superman"
       ]
     },
     "The X-Files|1993": {
@@ -3645,6 +3798,9 @@
       "status": "researched",
       "song_ids": [
         "7944"
+      ],
+      "franchises": [
+        "The X-Files"
       ]
     },
     "Desperately Seeking Susan|1985": {
@@ -3712,6 +3868,9 @@
       "status": "researched",
       "song_ids": [
         "7937"
+      ],
+      "franchises": [
+        "The Twilight Zone"
       ]
     },
     "Dr. Strangelove|1964": {
@@ -3850,6 +4009,9 @@
       "song_ids": [
         "7928",
         "8440"
+      ],
+      "franchises": [
+        "Beetlejuice"
       ]
     },
     "Schitt's Creek|2015": {
@@ -4042,6 +4204,9 @@
       "song_ids": [
         "7914",
         "8239"
+      ],
+      "franchises": [
+        "The Lion King"
       ]
     },
     "The Munsters|1964": {
@@ -4064,6 +4229,9 @@
       "status": "researched",
       "song_ids": [
         "7911"
+      ],
+      "franchises": [
+        "The Munsters"
       ]
     },
     "An Officer and a Gentleman|1982": {
@@ -4126,6 +4294,9 @@
       "status": "researched",
       "song_ids": [
         "7906"
+      ],
+      "franchises": [
+        "James Bond"
       ]
     },
     "2001: A Space Odyssey|1968": {
@@ -4147,6 +4318,9 @@
       "song_ids": [
         "7905",
         "8480"
+      ],
+      "franchises": [
+        "2001: A Space Odyssey"
       ]
     },
     "Tommy|1975": {
@@ -4188,6 +4362,9 @@
       "status": "researched",
       "song_ids": [
         "7751"
+      ],
+      "franchises": [
+        "The Karate Kid"
       ]
     },
     "Snatch|2000": {
@@ -4229,6 +4406,9 @@
       "status": "researched",
       "song_ids": [
         "7749"
+      ],
+      "franchises": [
+        "Toy Story"
       ]
     },
     "The Stand|1994": {
@@ -4275,6 +4455,9 @@
       "song_ids": [
         "7745",
         "8498"
+      ],
+      "franchises": [
+        "Rocky"
       ]
     },
     "The Last of Us|2023": {
@@ -4312,6 +4495,9 @@
       "status": "researched",
       "song_ids": [
         "7744"
+      ],
+      "franchises": [
+        "The Last of Us"
       ]
     },
     "FM|1978": {
@@ -4393,6 +4579,9 @@
       "status": "researched",
       "song_ids": [
         "7740"
+      ],
+      "franchises": [
+        "Game of Thrones"
       ]
     },
     "Car Wash|1976": {
@@ -4636,6 +4825,9 @@
       "status": "researched",
       "song_ids": [
         "7722"
+      ],
+      "franchises": [
+        "The Lord of the Rings"
       ]
     },
     "Star Trek (Original Series)|1966": {
@@ -4661,6 +4853,9 @@
       "status": "researched",
       "song_ids": [
         "7720"
+      ],
+      "franchises": [
+        "Star Trek"
       ]
     },
     "The Wall|1982": {
@@ -4745,6 +4940,9 @@
       "status": "researched",
       "song_ids": [
         "7712"
+      ],
+      "franchises": [
+        "Mamma Mia!"
       ]
     },
     "The Third Man|1949": {
@@ -4812,6 +5010,9 @@
       "status": "researched",
       "song_ids": [
         "7707"
+      ],
+      "franchises": [
+        "Harry Potter"
       ]
     },
     "Dawson's Creek|1998": {
@@ -4943,6 +5144,9 @@
       "status": "researched",
       "song_ids": [
         "7699"
+      ],
+      "franchises": [
+        "Star Wars"
       ]
     },
     "Real Genius|1985": {
@@ -5102,6 +5306,9 @@
       "status": "researched",
       "song_ids": [
         "7687"
+      ],
+      "franchises": [
+        "Friday Night Lights"
       ]
     },
     "Star Trek (2009)|2009": {
@@ -5123,6 +5330,9 @@
       "status": "researched",
       "song_ids": [
         "7685"
+      ],
+      "franchises": [
+        "Star Trek"
       ]
     },
     "Laverne & Shirley|1976": {
@@ -5150,6 +5360,9 @@
       "status": "researched",
       "song_ids": [
         "7683"
+      ],
+      "franchises": [
+        "Happy Days"
       ]
     },
     "Guardians of the Galaxy|2014": {
@@ -5171,6 +5384,12 @@
       "song_ids": [
         "7681",
         "8284"
+      ],
+      "franchises": [
+        "Guardians of the Galaxy"
+      ],
+      "universes": [
+        "Marvel Cinematic Universe"
       ]
     },
     "Weeds|2005": {
@@ -5327,6 +5546,9 @@
       "status": "researched",
       "song_ids": [
         "7670"
+      ],
+      "franchises": [
+        "The Karate Kid"
       ]
     },
     "EuroTrip|2004": {
@@ -5382,6 +5604,9 @@
       "song_ids": [
         "7657",
         "8205"
+      ],
+      "franchises": [
+        "Happy Days"
       ]
     },
     "Help|1965": {
@@ -5446,6 +5671,9 @@
       "status": "researched",
       "song_ids": [
         "7652"
+      ],
+      "franchises": [
+        "Cars"
       ]
     },
     "Doctor Zhivago|1965": {
@@ -5488,6 +5716,9 @@
       "status": "researched",
       "song_ids": [
         "7647"
+      ],
+      "franchises": [
+        "Despicable Me"
       ]
     },
     "Kids in the Hall|1988": {
@@ -5605,6 +5836,9 @@
       "status": "researched",
       "song_ids": [
         "7636"
+      ],
+      "franchises": [
+        "Terminator"
       ]
     },
     "Outlander|2014": {
@@ -5623,7 +5857,10 @@
       "song_ids": [
         "7634"
       ],
-      "notes": "Some credits incomplete; follow-up needed."
+      "notes": "Some credits incomplete; follow-up needed.",
+      "franchises": [
+        "Outlander"
+      ]
     },
     "Moonlighting|1985": {
       "title": "Moonlighting",
@@ -5665,6 +5902,9 @@
       "status": "researched",
       "song_ids": [
         "7630"
+      ],
+      "franchises": [
+        "Pocahontas"
       ]
     },
     "For Your Eyes Only|1981": {
@@ -5685,6 +5925,9 @@
       "status": "researched",
       "song_ids": [
         "7629"
+      ],
+      "franchises": [
+        "James Bond"
       ]
     },
     "Mulan|1998": {
@@ -5706,6 +5949,9 @@
       "status": "researched",
       "song_ids": [
         "7628"
+      ],
+      "franchises": [
+        "Mulan"
       ]
     },
     "Pinocchio|1940": {
@@ -5777,6 +6023,9 @@
       "status": "researched",
       "song_ids": [
         "7623"
+      ],
+      "franchises": [
+        "The Magnificent Seven"
       ]
     },
     "Weird Science|1985": {
@@ -5893,7 +6142,10 @@
       "song_ids": [
         "7423"
       ],
-      "notes": "Series producer credits vary by season; manga creator not treated as series creator. Some credits incomplete; follow-up needed."
+      "notes": "Series producer credits vary by season; manga creator not treated as series creator. Some credits incomplete; follow-up needed.",
+      "franchises": [
+        "JoJo’s Bizarre Adventure"
+      ]
     },
     "Serendipity|2001": {
       "title": "Serendipity",
@@ -6022,6 +6274,12 @@
       "status": "researched",
       "song_ids": [
         "7414"
+      ],
+      "franchises": [
+        "Black Panther"
+      ],
+      "universes": [
+        "Marvel Cinematic Universe"
       ]
     },
     "Major League|1989": {
@@ -6043,6 +6301,9 @@
       "status": "researched",
       "song_ids": [
         "7413"
+      ],
+      "franchises": [
+        "Major League"
       ]
     },
     "Pope of Greenwich Village|1984": {
@@ -6171,6 +6432,9 @@
       "status": "researched",
       "song_ids": [
         "7405"
+      ],
+      "franchises": [
+        "Beauty and the Beast"
       ]
     },
     "Cinema Paradiso|1988": {
@@ -6315,6 +6579,9 @@
       "status": "researched",
       "song_ids": [
         "7392"
+      ],
+      "franchises": [
+        "Legally Blonde"
       ]
     },
     "K-Pop Demon Hunters|2025": {
@@ -6359,6 +6626,9 @@
       "status": "researched",
       "song_ids": [
         "7389"
+      ],
+      "franchises": [
+        "The Lone Ranger"
       ]
     },
     "Pirates of the Caribbean: The Curse of the Black Pearl|2003": {
@@ -6379,6 +6649,9 @@
       "status": "researched",
       "song_ids": [
         "7388"
+      ],
+      "franchises": [
+        "Pirates of the Caribbean"
       ]
     },
     "Ocean's Eleven|2001": {
@@ -6399,6 +6672,9 @@
       "status": "researched",
       "song_ids": [
         "7387"
+      ],
+      "franchises": [
+        "Ocean’s"
       ]
     },
     "Portlandia|2011": {
@@ -6488,6 +6764,9 @@
       "status": "researched",
       "song_ids": [
         "7379"
+      ],
+      "franchises": [
+        "Transformers"
       ]
     },
     "Stranger Than Fiction|2006": {
@@ -6579,6 +6858,9 @@
       "status": "researched",
       "song_ids": [
         "7373"
+      ],
+      "franchises": [
+        "An American Tail"
       ]
     },
     "Gladiator|2000": {
@@ -6656,6 +6938,9 @@
       "status": "researched",
       "song_ids": [
         "7370"
+      ],
+      "franchises": [
+        "The Addams Family"
       ]
     },
     "Nashville|1975": {
@@ -6697,6 +6982,9 @@
       "status": "researched",
       "song_ids": [
         "7368"
+      ],
+      "franchises": [
+        "SpongeBob SquarePants"
       ]
     },
     "Pleasantville|1998": {
@@ -6740,6 +7028,9 @@
       "status": "researched",
       "song_ids": [
         "7365"
+      ],
+      "franchises": [
+        "Flash Gordon"
       ]
     },
     "A Goofy Movie|1995": {
@@ -6892,6 +7183,9 @@
       "status": "researched",
       "song_ids": [
         "7355"
+      ],
+      "franchises": [
+        "The Sandlot"
       ]
     },
     "That '70s Show|1998": {
@@ -6927,6 +7221,9 @@
       "status": "researched",
       "song_ids": [
         "7354"
+      ],
+      "franchises": [
+        "That ’70s Show"
       ]
     },
     "Platoon|1986": {
@@ -7033,6 +7330,9 @@
       "song_ids": [
         "7260",
         "8236"
+      ],
+      "franchises": [
+        "Batman"
       ]
     },
     "The Lord of the Rings: The Fellowship of the Ring|2001": {
@@ -7057,6 +7357,9 @@
       "song_ids": [
         "7258",
         "8197"
+      ],
+      "franchises": [
+        "The Lord of the Rings"
       ]
     },
     "Practical Magic|1998": {
@@ -7077,6 +7380,9 @@
       "status": "researched",
       "song_ids": [
         "7257"
+      ],
+      "franchises": [
+        "Practical Magic"
       ]
     },
     "Psycho|1960": {
@@ -7097,6 +7403,9 @@
       "status": "researched",
       "song_ids": [
         "7253"
+      ],
+      "franchises": [
+        "Psycho"
       ]
     },
     "Top Gun|1986": {
@@ -7120,6 +7429,9 @@
         "7251",
         "8306",
         "8450"
+      ],
+      "franchises": [
+        "Top Gun"
       ]
     },
     "Better Off Dead|1985": {
@@ -7165,6 +7477,9 @@
       "status": "researched",
       "song_ids": [
         "7247"
+      ],
+      "franchises": [
+        "Monk"
       ]
     },
     "The Producers|1967": {
@@ -7250,6 +7565,9 @@
       "status": "researched",
       "song_ids": [
         "7243"
+      ],
+      "franchises": [
+        "James Bond"
       ]
     },
     "Some Kind of Wonderful|1987": {
@@ -7307,6 +7625,9 @@
         "7235",
         "8199",
         "8463"
+      ],
+      "franchises": [
+        "Breaking Bad"
       ]
     },
     "Russian Doll|2019": {
@@ -7578,6 +7899,9 @@
       "status": "researched",
       "song_ids": [
         "7215"
+      ],
+      "franchises": [
+        "S.W.A.T."
       ]
     },
     "Joe Pera Talks with You|2018": {
@@ -7677,6 +8001,9 @@
       "status": "researched",
       "song_ids": [
         "7210"
+      ],
+      "franchises": [
+        "Young Guns"
       ]
     },
     "The Americans|2013": {
@@ -7727,6 +8054,9 @@
       "status": "researched",
       "song_ids": [
         "7208"
+      ],
+      "franchises": [
+        "The Andy Griffith Show"
       ]
     },
     "Saltburn|2023": {
@@ -7919,6 +8249,9 @@
       "status": "researched",
       "song_ids": [
         "7195"
+      ],
+      "franchises": [
+        "Hannibal Lecter"
       ]
     },
     "Lost in Translation|2003": {
@@ -8098,6 +8431,9 @@
       "status": "researched",
       "song_ids": [
         "6967"
+      ],
+      "franchises": [
+        "The Flintstones"
       ]
     },
     "Back to School|1986": {
@@ -8178,6 +8514,9 @@
       "status": "researched",
       "song_ids": [
         "6960"
+      ],
+      "franchises": [
+        "All in the Family"
       ]
     },
     "Children of Men|2006": {
@@ -8245,6 +8584,9 @@
       "status": "researched",
       "song_ids": [
         "6955"
+      ],
+      "franchises": [
+        "The Hustler"
       ]
     },
     "The Crying Game|1992": {
@@ -8286,6 +8628,9 @@
       "status": "researched",
       "song_ids": [
         "6953"
+      ],
+      "franchises": [
+        "The Jungle Book"
       ]
     },
     "Party of Five|1994": {
@@ -8352,6 +8697,9 @@
       "status": "researched",
       "song_ids": [
         "6951"
+      ],
+      "franchises": [
+        "Jackass"
       ]
     },
     "Firefly|2002": {
@@ -8376,6 +8724,9 @@
       "status": "researched",
       "song_ids": [
         "6948"
+      ],
+      "franchises": [
+        "Firefly"
       ]
     },
     "Closer|2004": {
@@ -8462,6 +8813,9 @@
       "status": "researched",
       "song_ids": [
         "6938"
+      ],
+      "universes": [
+        "Land of Oz"
       ]
     },
     "The Righteous Gemstones|2019": {
@@ -8532,6 +8886,9 @@
       "status": "researched",
       "song_ids": [
         "6934"
+      ],
+      "franchises": [
+        "James Bond"
       ]
     },
     "Rescue Me|2004": {
@@ -8761,6 +9118,9 @@
       "status": "researched",
       "song_ids": [
         "6918"
+      ],
+      "franchises": [
+        "Mad Max"
       ]
     },
     "The Legend of Billie Jean|1985": {
@@ -8945,6 +9305,9 @@
       "status": "researched",
       "song_ids": [
         "6898"
+      ],
+      "franchises": [
+        "Rocky"
       ]
     },
     "Green Acres|1965": {
@@ -8969,6 +9332,9 @@
       "status": "researched",
       "song_ids": [
         "6896"
+      ],
+      "universes": [
+        "Hooterville / Beverly Hillbillies"
       ]
     },
     "The Wrestler|2008": {
@@ -9015,7 +9381,10 @@
       "song_ids": [
         "6891"
       ],
-      "notes": "Executive producer credits are not exhaustive. Some credits incomplete; follow-up needed."
+      "notes": "Executive producer credits are not exhaustive. Some credits incomplete; follow-up needed.",
+      "franchises": [
+        "Superman"
+      ]
     },
     "2004 Rock and Roll Hall of Fame|2004": {
       "title": "2004 Rock and Roll Hall of Fame",
@@ -9057,6 +9426,9 @@
       "status": "researched",
       "song_ids": [
         "6888"
+      ],
+      "franchises": [
+        "Curious George"
       ]
     },
     "Teenage Sex and Death at Camp Miasma|2026": {
@@ -9201,7 +9573,10 @@
       "song_ids": [
         "6714"
       ],
-      "notes": "Gainax credited as creator organization; Hideaki Anno series director. Some credits incomplete; follow-up needed."
+      "notes": "Gainax credited as creator organization; Hideaki Anno series director. Some credits incomplete; follow-up needed.",
+      "franchises": [
+        "Neon Genesis Evangelion"
+      ]
     },
     "Thank God It's Friday|1978": {
       "title": "Thank God It's Friday",
@@ -9250,6 +9625,9 @@
       "status": "researched",
       "song_ids": [
         "6710"
+      ],
+      "franchises": [
+        "The A-Team"
       ]
     },
     "Battlestar Galactica|2004": {
@@ -9273,7 +9651,10 @@
       "song_ids": [
         "6709"
       ],
-      "notes": "Creators field records credited developers."
+      "notes": "Creators field records credited developers.",
+      "franchises": [
+        "Battlestar Galactica"
+      ]
     },
     "Diamonds Are Forever|1971": {
       "title": "Diamonds Are Forever",
@@ -9294,6 +9675,9 @@
       "status": "researched",
       "song_ids": [
         "6708"
+      ],
+      "franchises": [
+        "James Bond"
       ]
     },
     "Bonnie and Clyde|1967": {
@@ -9364,6 +9748,9 @@
       "status": "researched",
       "song_ids": [
         "6704"
+      ],
+      "franchises": [
+        "Get Smart"
       ]
     },
     "La La Land|2016": {
@@ -9503,7 +9890,10 @@
       "song_ids": [
         "6698"
       ],
-      "notes": "WXPN year retained; series premiered 1961."
+      "notes": "WXPN year retained; series premiered 1961.",
+      "franchises": [
+        "The Avengers (UK)"
+      ]
     },
     "Boardwalk Empire|2010": {
       "title": "Boardwalk Empire",
@@ -9582,6 +9972,9 @@
       "status": "researched",
       "song_ids": [
         "6693"
+      ],
+      "franchises": [
+        "Night Court"
       ]
     },
     "Valley of the Dolls|1967": {
@@ -9769,6 +10162,9 @@
       "status": "researched",
       "song_ids": [
         "6684"
+      ],
+      "franchises": [
+        "The Devil Wears Prada"
       ]
     },
     "Curb Your Enthusiasm|2000": {
@@ -9819,6 +10215,9 @@
       "status": "researched",
       "song_ids": [
         "6682"
+      ],
+      "franchises": [
+        "Men in Black"
       ]
     },
     "The Naked Gun|1988": {
@@ -9840,6 +10239,9 @@
       "status": "researched",
       "song_ids": [
         "6681"
+      ],
+      "franchises": [
+        "The Naked Gun"
       ]
     },
     "The Wedding Singer|1998": {
@@ -9893,6 +10295,9 @@
       "status": "researched",
       "song_ids": [
         "6678"
+      ],
+      "franchises": [
+        "CSI"
       ]
     },
     "A Hard Day's Night|1964": {
@@ -9987,6 +10392,9 @@
       "status": "researched",
       "song_ids": [
         "6671"
+      ],
+      "franchises": [
+        "CSI"
       ]
     },
     "Slap Shot|1977": {
@@ -10008,6 +10416,9 @@
       "status": "researched",
       "song_ids": [
         "6670"
+      ],
+      "franchises": [
+        "Slap Shot"
       ]
     },
     "Cruel Intentions|1999": {
@@ -10029,6 +10440,9 @@
       "song_ids": [
         "6666",
         "8268"
+      ],
+      "franchises": [
+        "Cruel Intentions"
       ]
     },
     "Mermaids|1990": {
@@ -10097,6 +10511,9 @@
       "status": "researched",
       "song_ids": [
         "6663"
+      ],
+      "franchises": [
+        "Twilight"
       ]
     },
     "Robin Hood (1973)|1973": {
@@ -10192,6 +10609,9 @@
       "status": "researched",
       "song_ids": [
         "6659"
+      ],
+      "franchises": [
+        "Diff’rent Strokes"
       ]
     },
     "Elf|2003": {
@@ -10297,6 +10717,9 @@
       "status": "researched",
       "song_ids": [
         "6648"
+      ],
+      "franchises": [
+        "The Love Boat"
       ]
     },
     "Chungking Express|1994": {
@@ -10340,6 +10763,9 @@
       "status": "researched",
       "song_ids": [
         "6646"
+      ],
+      "franchises": [
+        "Knight Rider"
       ]
     },
     "The Point!|1971": {
@@ -10493,6 +10919,9 @@
       "status": "researched",
       "song_ids": [
         "6630"
+      ],
+      "franchises": [
+        "Pet Sematary"
       ]
     },
     "Sing Street|2016": {
@@ -10585,6 +11014,9 @@
       "status": "researched",
       "song_ids": [
         "6621"
+      ],
+      "franchises": [
+        "Cheers / Frasier"
       ]
     },
     "The Greatest Showman|2017": {
@@ -10669,6 +11101,9 @@
       "status": "researched",
       "song_ids": [
         "6617"
+      ],
+      "franchises": [
+        "Trolls"
       ]
     },
     "27 Dresses|2008": {
@@ -10713,6 +11148,9 @@
       "status": "researched",
       "song_ids": [
         "6614"
+      ],
+      "franchises": [
+        "Harry Potter"
       ]
     },
     "Parks and Recreation|2009": {
@@ -10783,6 +11221,9 @@
       "status": "researched",
       "song_ids": [
         "6610"
+      ],
+      "franchises": [
+        "Spider-Man"
       ]
     },
     "The Social Network|2010": {
@@ -10826,6 +11267,9 @@
       "status": "researched",
       "song_ids": [
         "6608"
+      ],
+      "franchises": [
+        "Wet Hot American Summer"
       ]
     },
     "Fantastic Mr. Fox|2009": {
@@ -10996,6 +11440,9 @@
       "status": "researched",
       "song_ids": [
         "6597"
+      ],
+      "franchises": [
+        "Peanuts"
       ]
     },
     "True Stories|1986": {
@@ -11037,6 +11484,9 @@
       "status": "researched",
       "song_ids": [
         "6592"
+      ],
+      "franchises": [
+        "How to Train Your Dragon"
       ]
     },
     "Coneheads|1993": {
@@ -11115,6 +11565,9 @@
       "status": "researched",
       "song_ids": [
         "6584"
+      ],
+      "franchises": [
+        "The Blob"
       ]
     },
     "Speed Racer|1967": {
@@ -11140,7 +11593,10 @@
       "song_ids": [
         "6582"
       ],
-      "notes": "Peter Fernandez produced the English adaptation; original production by Tatsunoko Production."
+      "notes": "Peter Fernandez produced the English adaptation; original production by Tatsunoko Production.",
+      "franchises": [
+        "Speed Racer"
+      ]
     },
     "The Sting|1973": {
       "title": "The Sting",
@@ -11162,6 +11618,9 @@
       "status": "researched",
       "song_ids": [
         "8307"
+      ],
+      "franchises": [
+        "The Sting"
       ]
     },
     "Yo Home to Bel-Air|1990": {
@@ -11201,7 +11660,10 @@
       "song_ids": [
         "8305"
       ],
-      "notes": "WXPN lists theme title; production identified as The Fresh Prince of Bel-Air."
+      "notes": "WXPN lists theme title; production identified as The Fresh Prince of Bel-Air.",
+      "franchises": [
+        "The Fresh Prince of Bel-Air"
+      ]
     },
     "Cowboy Bebop|1998": {
       "title": "Cowboy Bebop",
@@ -11223,7 +11685,10 @@
       "song_ids": [
         "8302"
       ],
-      "notes": "Hajime Yatate is a collective pseudonym; series director used instead."
+      "notes": "Hajime Yatate is a collective pseudonym; series director used instead.",
+      "franchises": [
+        "Cowboy Bebop"
+      ]
     },
     "A View to a Kill|1985": {
       "title": "A View to a Kill",
@@ -11244,6 +11709,9 @@
       "status": "researched",
       "song_ids": [
         "8300"
+      ],
+      "franchises": [
+        "James Bond"
       ]
     },
     "Barney Miller|1975": {
@@ -11291,6 +11759,9 @@
       "status": "researched",
       "song_ids": [
         "8297"
+      ],
+      "franchises": [
+        "The Rockford Files"
       ]
     },
     "Monty Python's Life of Brian|1979": {
@@ -11366,6 +11837,9 @@
       "status": "researched",
       "song_ids": [
         "8288"
+      ],
+      "franchises": [
+        "Pee-wee Herman"
       ]
     },
     "Philadelphia|1993": {
@@ -11471,6 +11945,12 @@
       "status": "researched",
       "song_ids": [
         "8276"
+      ],
+      "franchises": [
+        "Thor"
+      ],
+      "universes": [
+        "Marvel Cinematic Universe"
       ]
     },
     "Trainspotting|1996": {
@@ -11493,6 +11973,9 @@
         "8275",
         "8424",
         "8448"
+      ],
+      "franchises": [
+        "Trainspotting"
       ]
     },
     "House|2004": {
@@ -11542,6 +12025,9 @@
       "status": "researched",
       "song_ids": [
         "8272"
+      ],
+      "franchises": [
+        "Willy Wonka"
       ]
     },
     "Local Hero|1983": {
@@ -11669,6 +12155,9 @@
       "song_ids": [
         "8257",
         "8461"
+      ],
+      "franchises": [
+        "Dollars Trilogy"
       ]
     },
     "Scott Pilgrim vs. the World|2010": {
@@ -11692,6 +12181,9 @@
       "status": "researched",
       "song_ids": [
         "8254"
+      ],
+      "franchises": [
+        "Scott Pilgrim"
       ]
     },
     "All in the Family|1971": {
@@ -11714,7 +12206,10 @@
       "song_ids": [
         "8253"
       ],
-      "notes": "Norman Lear credited as creator; Bud Yorkin executive producer."
+      "notes": "Norman Lear credited as creator; Bud Yorkin executive producer.",
+      "franchises": [
+        "All in the Family"
+      ]
     },
     "True Blood|2008": {
       "title": "True Blood",
@@ -11833,7 +12328,10 @@
       "song_ids": [
         "8244"
       ],
-      "notes": "1997 film Austin Powers: International Man of Mystery."
+      "notes": "1997 film Austin Powers: International Man of Mystery.",
+      "franchises": [
+        "Austin Powers"
+      ]
     },
     "American Gigolo|1980": {
       "title": "American Gigolo",
@@ -11925,6 +12423,9 @@
       "status": "researched",
       "song_ids": [
         "8235"
+      ],
+      "franchises": [
+        "Halloween"
       ]
     },
     "Beverly Hills Cop|1984": {
@@ -11946,6 +12447,9 @@
       "status": "researched",
       "song_ids": [
         "8233"
+      ],
+      "franchises": [
+        "Beverly Hills Cop"
       ]
     },
     "Smokey and the Bandit|1977": {
@@ -11967,6 +12471,9 @@
       "status": "researched",
       "song_ids": [
         "8232"
+      ],
+      "franchises": [
+        "Smokey and the Bandit"
       ]
     },
     "The Princess Bride|1987": {
@@ -12075,6 +12582,9 @@
       "status": "researched",
       "song_ids": [
         "8222"
+      ],
+      "franchises": [
+        "Veronica Mars"
       ]
     },
     "The Thomas Crown Affair (1999)|1999": {
@@ -12117,6 +12627,9 @@
       "status": "researched",
       "song_ids": [
         "8220"
+      ],
+      "franchises": [
+        "Jurassic Park"
       ]
     },
     "The Matrix|1999": {
@@ -12138,6 +12651,9 @@
       "status": "researched",
       "song_ids": [
         "8219"
+      ],
+      "franchises": [
+        "The Matrix"
       ]
     },
     "Rock 'n' Roll High School|1979": {
@@ -12179,6 +12695,9 @@
       "status": "researched",
       "song_ids": [
         "8210"
+      ],
+      "universes": [
+        "Hooterville / Beverly Hillbillies"
       ]
     },
     "Jojo Rabbit|2019": {
@@ -12349,7 +12868,10 @@
       "song_ids": [
         "8190"
       ],
-      "notes": "Long-running series; season-specific producer credits not collected."
+      "notes": "Long-running series; season-specific producer credits not collected.",
+      "franchises": [
+        "Doctor Who"
+      ]
     },
     "ER|1994": {
       "title": "ER",
@@ -12402,6 +12924,9 @@
       "status": "researched",
       "song_ids": [
         "8410"
+      ],
+      "franchises": [
+        "The Mary Tyler Moore Show"
       ]
     },
     "Dr. No|1962": {
@@ -12423,6 +12948,9 @@
       "status": "researched",
       "song_ids": [
         "8406"
+      ],
+      "franchises": [
+        "James Bond"
       ]
     },
     "The Spy Who Loved Me|1977": {
@@ -12443,6 +12971,9 @@
       "status": "researched",
       "song_ids": [
         "8405"
+      ],
+      "franchises": [
+        "James Bond"
       ]
     },
     "The Golden Girls|1985": {
@@ -12465,6 +12996,9 @@
       "status": "researched",
       "song_ids": [
         "8404"
+      ],
+      "franchises": [
+        "The Golden Girls"
       ]
     },
     "Stand by Me|1986": {
@@ -12543,6 +13077,9 @@
       "song_ids": [
         "8395",
         "8420"
+      ],
+      "franchises": [
+        "Hannibal Lecter"
       ]
     },
     "Skyfall|2012": {
@@ -12564,6 +13101,9 @@
       "status": "researched",
       "song_ids": [
         "8393"
+      ],
+      "franchises": [
+        "James Bond"
       ]
     },
     "Taxi|1978": {
@@ -12623,6 +13163,9 @@
       "status": "researched",
       "song_ids": [
         "8389"
+      ],
+      "franchises": [
+        "Mission: Impossible"
       ]
     },
     "The Jeffersons|1975": {
@@ -12660,7 +13203,10 @@
       "song_ids": [
         "8388"
       ],
-      "notes": "Developed by Norman Lear."
+      "notes": "Developed by Norman Lear.",
+      "franchises": [
+        "All in the Family"
+      ]
     },
     "Fast Times at Ridgemont High|1982": {
       "title": "Fast Times at Ridgemont High",
@@ -12702,6 +13248,9 @@
       "status": "researched",
       "song_ids": [
         "8385"
+      ],
+      "franchises": [
+        "Caddyshack"
       ]
     },
     "Raiders of the Lost Ark|1981": {
@@ -12722,6 +13271,9 @@
       "status": "researched",
       "song_ids": [
         "8384"
+      ],
+      "franchises": [
+        "Indiana Jones"
       ]
     },
     "Cat People|1982": {
@@ -12783,6 +13335,9 @@
       "status": "researched",
       "song_ids": [
         "8427"
+      ],
+      "franchises": [
+        "Toy Story"
       ]
     },
     "The Way We Were|1973": {
@@ -12992,6 +13547,9 @@
       "status": "researched",
       "song_ids": [
         "8449"
+      ],
+      "franchises": [
+        "The Pink Panther"
       ]
     },
     "Do the Right Thing|1989": {
@@ -13035,6 +13593,9 @@
       "status": "researched",
       "song_ids": [
         "8443"
+      ],
+      "franchises": [
+        "Hawaii Five-O"
       ]
     },
     "Sanford and Son|1972": {
@@ -13059,7 +13620,10 @@
       "song_ids": [
         "8441"
       ],
-      "notes": "Creators field records developers of the American adaptation."
+      "notes": "Creators field records developers of the American adaptation.",
+      "franchises": [
+        "Sanford and Son"
+      ]
     },
     "The Empire Strikes Back|1980": {
       "title": "The Empire Strikes Back",
@@ -13079,6 +13643,9 @@
       "status": "researched",
       "song_ids": [
         "8439"
+      ],
+      "franchises": [
+        "Star Wars"
       ]
     },
     "Welcome Back, Kotter|1975": {
@@ -13189,6 +13756,9 @@
       "status": "researched",
       "song_ids": [
         "8432"
+      ],
+      "franchises": [
+        "The Exorcist"
       ]
     },
     "Ghostbusters|1984": {
@@ -13209,6 +13779,9 @@
       "status": "researched",
       "song_ids": [
         "8430"
+      ],
+      "franchises": [
+        "Ghostbusters"
       ]
     },
     "9 to 5|1980": {
@@ -13273,6 +13846,9 @@
       "status": "researched",
       "song_ids": [
         "8488"
+      ],
+      "franchises": [
+        "M*A*S*H"
       ]
     },
     "Live and Let Die|1973": {
@@ -13294,6 +13870,9 @@
       "status": "researched",
       "song_ids": [
         "8485"
+      ],
+      "franchises": [
+        "James Bond"
       ]
     },
     "Shaft|1971": {
@@ -13314,6 +13893,9 @@
       "status": "researched",
       "song_ids": [
         "8481"
+      ],
+      "franchises": [
+        "Shaft"
       ]
     },
     "Fight Club|1999": {
@@ -13446,6 +14028,9 @@
       "status": "researched",
       "song_ids": [
         "8469"
+      ],
+      "franchises": [
+        "Rocky"
       ]
     },
     "Goldfinger|1964": {
@@ -13467,6 +14052,9 @@
       "status": "researched",
       "song_ids": [
         "8466"
+      ],
+      "franchises": [
+        "James Bond"
       ]
     },
     "8 Mile|2002": {
@@ -13518,6 +14106,9 @@
       "status": "researched",
       "song_ids": [
         "8462"
+      ],
+      "franchises": [
+        "Cheers / Frasier"
       ]
     },
     "Peaky Blinders|2013": {
@@ -13553,6 +14144,9 @@
       "status": "researched",
       "song_ids": [
         "8460"
+      ],
+      "franchises": [
+        "Peaky Blinders"
       ]
     },
     "To Sir with Love|1967": {
@@ -13656,6 +14250,9 @@
       "status": "researched",
       "song_ids": [
         "8504"
+      ],
+      "universes": [
+        "Land of Oz"
       ]
     },
     "The Breakfast Club|1985": {
