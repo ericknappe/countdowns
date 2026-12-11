@@ -796,6 +796,7 @@ const APP_CONFIG = {
   dataFile: "data/cd2026.json",
   mediaLinksFile: "data/media-links.json",
   productionMetadataFile: "data/production-metadata.json",
+  artistAttributionFile: "data/artist-attribution.json",
   rankMax: 885,
   mode: "screen",
   metrics: ["artists", "genres", "decades", "years", "movies", "movieYears", "directors"],
@@ -862,6 +863,31 @@ async function loadProductionCredits() {
     document.getElementById("chart-directors").classList.add("hidden");
   }
   return bySong;
+}
+
+async function loadArtistAttribution() {
+  try {
+    const data = await fetchJson(APP_CONFIG.artistAttributionFile);
+    return data && typeof data === "object" ? data : {};
+  } catch (err) {
+    return {}; // Optional sidecar: retain original credits if unavailable.
+  }
+}
+
+function resolveArtistAttribution(row, attribution) {
+  function lookup(table, key) {
+    if (!table || !Object.prototype.hasOwnProperty.call(table, key)) return [];
+    const values = table[key];
+    return Array.isArray(values) ? Array.from(new Set(values.filter(v => typeof v === "string").map(v => cleanLabelText(v).trim()).filter(Boolean))) : [];
+  }
+  const override = lookup(attribution.song_overrides, String(row.id));
+  if (override.length) return override;
+  const mapped = lookup(attribution.artist_mappings, row.artist);
+  return mapped.length ? mapped : (row.artist ? [row.artist] : []);
+}
+
+function artistCategories(row) {
+  return row.artistAttribution || (row.artist ? [row.artist] : []);
 }
 
 function addMediaLinks(row, mediaLinks) {
@@ -1279,7 +1305,7 @@ function getModeSpec(cfg) {
     {
       id: "artists",
       svgId: "chart-orig-artists",
-      categoryFn: (row) => (row.artist ? [row.artist] : []),
+      categoryFn: artistCategories,
       minFinal: MIN_COUNT_ORIG_ARTIST,
       topN: TOP_N_ARTISTS,
       labelFn: labelDefault,
@@ -1610,7 +1636,7 @@ const filterState = (function(){
       const y = row.originalYear_parsed != null ? String(row.originalYear_parsed) : "";
       return y === v;
     }
-    if (filter.type === "artist") return String(row.artist || "") === v;
+    if (filter.type === "artist") return artistCategories(row).includes(v);
     if (filter.type === "year") {
       const y2 = row.year_parsed != null ? String(row.year_parsed) : "";
       return y2 === v;
@@ -2815,12 +2841,13 @@ async function init() {
   });
   playlistExport.init();
 try {
-    const [sources, productionCredits] = await Promise.all([fetchDashboardSources(), spec.mode === "screen" ? loadProductionCredits() : Promise.resolve(new Map())]);
+    const [sources, productionCredits, attribution] = await Promise.all([fetchDashboardSources(), spec.mode === "screen" ? loadProductionCredits() : Promise.resolve(new Map()), spec.mode === "screen" ? loadArtistAttribution() : Promise.resolve({})]);
     const data = sources.rows;
     const mediaLinks = sources.mediaLinks;
     const normalized = data.map(d => {
       const row = normalizeRow(addMediaLinks(d, mediaLinks));
       row.productionCredits = Array.from(productionCredits.get(String(row.id)) || []);
+      if (spec.mode === "screen") row.artistAttribution = resolveArtistAttribution(row, attribution);
       return row;
     });
 

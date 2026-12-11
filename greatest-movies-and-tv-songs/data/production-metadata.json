@@ -114,7 +114,8 @@
         "6632",
         "6897",
         "7424",
-        "7662"
+        "7662",
+        "8502"
       ]
     },
     "Miami Vice|1984": {
@@ -1295,7 +1296,8 @@
       "song_ids": [
         "7396",
         "7918",
-        "8445"
+        "8445",
+        "8501"
       ]
     },
     "This Is Spinal Tap|1984": {
@@ -11384,7 +11386,8 @@
       ],
       "status": "researched",
       "song_ids": [
-        "8285"
+        "8285",
+        "8499"
       ]
     },
     "The Perks of Being a Wallflower|2012": {
@@ -13633,6 +13636,73 @@
       "status": "researched",
       "song_ids": [
         "8457"
+      ]
+    },
+    "The Wizard of Oz|1939": {
+      "title": "The Wizard of Oz",
+      "year": 1939,
+      "type": "film",
+      "directors": [
+        "Victor Fleming"
+      ],
+      "producers": [
+        "Mervyn LeRoy"
+      ],
+      "creators": [],
+      "executive_producers": [],
+      "sources": [
+        "https://catalog.afi.com/Film/7892-THE-WIZARDOFOZ?pos=0&sr=109.10177"
+      ],
+      "status": "researched",
+      "song_ids": [
+        "8504"
+      ]
+    },
+    "The Breakfast Club|1985": {
+      "title": "The Breakfast Club",
+      "year": 1985,
+      "type": "film",
+      "directors": [
+        "John Hughes"
+      ],
+      "producers": [
+        "Ned Tanen",
+        "John Hughes"
+      ],
+      "creators": [],
+      "executive_producers": [
+        "Gil Friesen",
+        "Andrew Meyer"
+      ],
+      "sources": [
+        "https://catalog.afi.com/Catalog/moviedetails/55708",
+        "https://catalog.afi.com/Film/55708-THE-BREAKFASTCLUB?cp=1&cxt=Filmography3&pos=0&sid=b4da2cc5-43ff-4524-8c75-2ed7b09213a4&sr=1.9133068"
+      ],
+      "status": "researched",
+      "song_ids": [
+        "8503"
+      ]
+    },
+    "Say Anything|1989": {
+      "title": "Say Anything",
+      "year": 1989,
+      "type": "film",
+      "directors": [
+        "Cameron Crowe"
+      ],
+      "producers": [
+        "Polly Platt"
+      ],
+      "creators": [],
+      "executive_producers": [
+        "James L. Brooks"
+      ],
+      "sources": [
+        "https://catalog.afi.com/Catalog/moviedetails/58268"
+      ],
+      "status": "researched",
+      "song_ids": [
+        "8500"
       ]
     }
   }

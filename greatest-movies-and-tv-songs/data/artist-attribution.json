@@ -1,0 +1,27 @@
+{
+  "artist_mappings": {
+    "Prince & The Revolution": [
+      "Prince"
+    ],
+    "David Bowie & Queen": [
+      "David Bowie",
+      "Queen"
+    ],
+    "Pat Metheny & David Bowie": [
+      "Pat Metheny",
+      "David Bowie"
+    ],
+    "Dhani Harrison, Jeff Lynne, Prince, Steve Winwood, & Tom Petty": [
+      "Dhani Harrison",
+      "Jeff Lynne",
+      "Prince",
+      "Steve Winwood",
+      "Tom Petty"
+    ]
+  },
+  "song_overrides": {
+    "7632": [
+      "John Williams (guitarist)"
+    ]
+  }
+}
