@@ -546,7 +546,15 @@
     #panel-results .results-export-row { margin-top: 2px; }
     #panel-results .results-export-spacer { flex: 1; }
     #panel-results .results-export-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 4px 8px; width: 100%; }
-    #panel-results.is-collapsed .results-export-row { display: none; }
+    #panel-results.is-collapsed .results-export-row,
+    #panel-results.is-collapsed .results-search-row { display: none; }
+    #panel-results .results-search-row { width: 100%; min-width: 0; }
+    #results-search { width: 100%; min-width: 0; padding: 6px 10px; border: 1px solid #444; border-radius: 999px; background: #222; color: #eee; font: inherit; font-size: 16px; }
+    #results-search:focus { outline: 1px solid #aaa; outline-offset: 1px; }
+    #results-search::placeholder { color: #aaa; }
+    #results-search.search-active { border-color: #d4a72c; }
+    #panel-results .search-match-note { display: block; color: #c8c8c8; font-size: 0.85em; margin-top: 4px; overflow-wrap: anywhere; }
+    #panel-results .search-empty { text-align: center; color: #aaa; padding: 12px 4px; }
 
     /* Make export buttons compact */
     #panel-results .playlist-btn {
@@ -698,11 +706,14 @@
 <div class="cell draggable-cell is-expanded" id="panel-results">
       <div class="cell-header results-header">
         <div class="cell-header-row">
-          <span class="cell-title" id="results-title">Last 10 Songs</span>
+          <span class="cell-title" id="results-title" aria-live="polite" aria-atomic="true">Last 10 Songs</span>
           <div class="results-actions">
             <button id="filter-clear-btn" class="filter-clear-btn hidden" type="button">Clear</button>
             <button class="cell-toggle" type="button">Hide</button>
           </div>
+        </div>
+        <div class="cell-header-row results-search-row">
+          <input id="results-search" type="search" aria-label="Search entire countdown" placeholder="Search songs, artists, movies…" autocomplete="off" disabled>
         </div>
         <div class="cell-header-row results-export-row">
           <div class="results-export-spacer"></div>
@@ -1586,6 +1597,50 @@ function normalizeRow(row) {
   return r;
 }
 
+/* ===================== Universal countdown search ===================== */
+function normalizeSearchText(value) {
+  return cleanLabelText(value == null ? "" : String(value)).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[’‘]/g, "'").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+}
+
+function songSearchFields(row) {
+  return [
+    row.song, row.artist, row.originalArtist, row.album,
+    row.movie, row.other, row.movie_year, row.movieYear_parsed,
+    row.releaseDate, row.year_parsed, row.originalYear_parsed, row.coverYear_parsed,
+    row.decade_parsed, row.originalDecade, row.rank,
+    ...artistCategories(row), ...(row.genre_list || []), ...(row.productionCredits || []),
+    ...Array.from((row.franchiseMemberships || new Map()).keys())
+  ].filter(v => v != null).map(normalizeSearchText).filter(Boolean);
+}
+
+function parseSongSearch(query) {
+  const terms = [];
+  // An unfinished quote is treated as a phrase while the user types.
+  for (const match of String(query || "").replace(/[“”]/g, '"').matchAll(/"([^"]*)"?|[^"\s]+/g)) {
+    if (match[1] !== undefined) {
+      const phrase = normalizeSearchText(match[1]);
+      if (phrase) terms.push({ text: phrase, phrase: true });
+    } else {
+      for (const word of normalizeSearchText(match[0]).split(/\s+/).filter(Boolean)) {
+        terms.push({ text: word, phrase: false });
+      }
+    }
+  }
+  return terms;
+}
+
+function searchTermMatches(fields, term) {
+  return fields.some(field => term.phrase
+    ? (" " + field + " ").includes(" " + term.text + " ")
+    : field.includes(term.text));
+}
+
+function matchesSongSearch(row, query) {
+  const terms = parseSongSearch(query);
+  const fields = row.searchFields || songSearchFields(row);
+  return terms.length > 0 && terms.every(term => searchTermMatches(fields, term));
+}
+
 /* ===================== FilterState module ===================== */
 const filterState = (function(){
   let activeFilter = null;
@@ -1647,6 +1702,7 @@ const filterState = (function(){
   function titleFor(spec, filter) {
     ensureInitialTitle();
     if (!filter) return initialTitle;
+    if (filter.type === "search") return "Search Results (" + getFilteredRows(sortedSongs).length + ")";
     const fn = spec && spec.filterTitleTemplates ? spec.filterTitleTemplates[filter.type] : null;
     const v = String(filter.value || "");
     return fn ? fn(v) : initialTitle;
@@ -1681,6 +1737,7 @@ const filterState = (function(){
   function matches(row, filter) {
     if (!row || !filter) return false;
     const v = String(filter.value || "");
+    if (filter.type === "search") return matchesSongSearch(row, v);
     if (filter.type === "genre") {
       const gl = row.genre_list || [];
       for (let i=0; i<gl.length; i++) if (String(gl[i]) === v) return true;
@@ -1709,6 +1766,8 @@ const filterState = (function(){
 
   function clear(spec, renderFn) {
     activeFilter = null;
+    const search = document.getElementById("results-search");
+    if (search) { search.value = ""; search.classList.remove("search-active"); }
     dispatchChange();
     setTitle(titleFor(spec, null));
     showClear(false);
@@ -1720,10 +1779,19 @@ const filterState = (function(){
   function apply(spec, type, value, renderFn) {
     if (!type) return;
     if (!enabled(spec)) return;
-    if (!allowedNow()) return;
+    if (type !== "search" && !allowedNow()) return;
+    const search = document.getElementById("results-search");
+    if (search) {
+      if (type !== "search") search.value = "";
+      search.classList.toggle("search-active", type === "search");
+    }
+    if (type === "search") {
+      const list = document.querySelector("#panel-results .recent-songs");
+      if (list) list.scrollTop = 0;
+    }
     activeFilter = { type, value };
-    dispatchChange();
     setTitle(titleFor(spec, activeFilter));
+    dispatchChange();
     showClear(true);
     updateHint(spec);
     if (typeof renderFn === "function") renderFn(currentRankForList);
@@ -1750,6 +1818,14 @@ const filterState = (function(){
     ensureInitialTitle();
     updateHint(spec);
 
+    const search = document.getElementById("results-search");
+    if (search) {
+      search.addEventListener("input", function() {
+        const query = search.value.trim();
+        if (query) apply(spec, "search", query, renderFn);
+        else if (activeFilter && activeFilter.type === "search") clear(spec, renderFn);
+      });
+    }
     const clearBtn = document.getElementById("filter-clear-btn");
     if (clearBtn) {
       clearBtn.addEventListener("click", function(ev){
@@ -2943,6 +3019,28 @@ function renderUpcomingFromCurrent(currentRank, spec) {
   }).join("");
 }
 
+// Explain hidden-field matches without changing the original song/production titles.
+function searchMatchNotes(row, query) {
+  const terms = parseSongSearch(query);
+  const visible = [row.rank, row.song, row.artist, row.movie, row.movieYear_parsed].filter(v => v != null).map(normalizeSearchText);
+  const missing = terms.filter(term => !searchTermMatches(visible, term));
+  if (!missing.length) return [];
+  const fields = [
+    ["Also", row.other], ["Album", row.album], ["Artist credit", artistCategories(row).join(", ")],
+    ["Original artist", row.originalArtist], ["Director / creator", (row.productionCredits || []).join(", ")],
+    ["Franchise / universe", Array.from((row.franchiseMemberships || new Map()).keys()).join(", ")],
+    ["Genre", (row.genre_list || []).join(", ")],
+    ["Song release", [row.releaseDate, row.decade_parsed].filter(Boolean).join(" · ")],
+    ["Year", [row.originalYear_parsed, row.coverYear_parsed, row.originalDecade, row.movie_year].filter(Boolean).join(" · ")]
+  ];
+  return fields.filter(([, value]) => value && missing.some(term => searchTermMatches([normalizeSearchText(value)], term)))
+    .map(([label, value]) => label + ": " + cleanLabelText(value));
+}
+
+function escapeSearchNote(value) {
+  return String(value).replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[ch]);
+}
+
 function renderFilteredSongs(spec) {
   if (!resultsBody) return;
   const af = filterState.getActive();
@@ -2950,10 +3048,21 @@ function renderFilteredSongs(spec) {
 
   const matches = filterState.getFilteredRows(sortedSongs);
   matches.sort((a,b) => Number(a.rank||0) - Number(b.rank||0));
+  if (af.type === "search" && !matches.length) {
+    resultsBody.innerHTML = '<tr><td class="search-empty" colspan="' + (spec.songListColumns || []).length + '">No matching songs</td></tr>';
+    return;
+  }
 
   resultsBody.innerHTML = matches.map(rr => {
     const rank = (rr.rank != null) ? String(rr.rank) : "";
-    const tds = rowCellsForSpec(rr, spec).map(v => "<td>" + v + "</td>").join("");
+    const cells = rowCellsForSpec(rr, spec);
+    if (af.type === "search") {
+      const notes = searchMatchNotes(rr, af.value);
+      const col = (spec.songListColumns || []).indexOf("Movie / TV");
+      const target = col >= 0 ? col : 1;
+      if (notes.length && cells[target] != null) cells[target] += notes.map(note => '<span class="search-match-note">' + escapeSearchNote(note) + '</span>').join("");
+    }
+    const tds = cells.map(v => "<td>" + v + "</td>").join("");
     return "<tr data-rank=\"" + rank + "\">" + tds + "</tr>";
   }).join("");
 }
@@ -3003,6 +3112,7 @@ try {
       row.productionCredits = Array.from(productionCredits.credits.get(String(row.id)) || []);
       row.franchiseMemberships = productionCredits.franchises.get(String(row.id)) || new Map();
       if (spec.mode === "screen") row.artistAttribution = resolveArtistAttribution(row, attribution);
+      row.searchFields = songSearchFields(row);
       return row;
     });
 
@@ -3019,6 +3129,7 @@ try {
     }
 
     sortedSongs = filtered.slice().sort((a,b) => d3.descending(a.rank, b.rank));
+    document.getElementById("results-search").disabled = false;
     frameRanks = sortedSongs.map(r => r.rank);
     rankToRow = {};
     rankToFrameIndex = {};
@@ -3364,11 +3475,7 @@ window.addEventListener("load", applyResponsiveDeviceClass);
 window.addEventListener("resize", applyResponsiveDeviceClass);
 
 
-  document.addEventListener("keydown", function(e){
-    if (e.key === "Escape" && activeFilter) {
-      clearActiveFilter();
-    }
-  });
+
 </script>
 </body>
 </html>
