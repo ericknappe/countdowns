@@ -173,6 +173,9 @@
     .cell.is-expanded { grid-row: span 8; }
     .cell.is-collapsed { grid-row: span 1; padding-bottom: 0; }
     .cell.is-collapsed .cell-header { margin-bottom: 0; }
+    /* Collapsed panels must not retain any SVG paint or flex layout space. */
+    .cell.is-collapsed > .cell-body { display: none !important; }
+    .cell.is-collapsed svg.chart { display: none !important; }
     .cell.hash-highlight {
       border-color: #ffd54a;
       box-shadow: 0 0 0 2px rgba(255, 213, 74, 0.45), 0 0 18px rgba(255, 213, 74, 0.2);
@@ -231,6 +234,8 @@
       width: 100%;
       height: 100%;
       display: block;
+      overflow: hidden;
+      min-height: 0;
     }
 
     #current-song {
@@ -240,10 +245,16 @@
       align-items: center;
       justify-content: flex-start;
       text-align: center;
-      gap: 8px;
+      gap: 4px;
       padding-top: 4px;
+      padding-bottom: 10px;
       min-height: 0;
+      overflow-y: auto;
     }
+    #current-song > * { flex-shrink: 0; }
+    #current-player-embed:empty, #current-player-links:empty { display: none; }
+    #current-song #current-player-actions { margin-top: 2px; }
+    #current-song #current-player-links { margin-top: 2px; gap: 5px 8px; }
 
     /* fixed art box to prevent jumpiness */
     #current-song img {
@@ -262,7 +273,7 @@
 
     #current-song .song-title { font-size: 15px; font-weight: 600; }
     #current-song .song-artist { font-size: 14px; color: #ccc; }
-    #current-song .song-meta { font-size: 13px; color: #aaa; }
+    #current-song .song-meta { font-size: 13px; color: #aaa; line-height: 1.25; min-height: 2.5em; width: 100%; overflow-wrap: anywhere; }
 
     #live-update-notice {
       flex: 0 0 auto;
@@ -527,7 +538,8 @@
     #panel-results .results-actions { display: flex; align-items: center; gap: 8px; }
     #panel-results .results-export-row { margin-top: 2px; }
     #panel-results .results-export-spacer { flex: 1; }
-    #panel-results .results-export-actions { display: flex; align-items: center; justify-content: flex-end; gap: 8px; width: 100%; }
+    #panel-results .results-export-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 4px 8px; width: 100%; }
+    #panel-results.is-collapsed .results-export-row { display: none; }
 
     /* Make export buttons compact */
     #panel-results .playlist-btn {
@@ -690,6 +702,7 @@
           <div class="results-export-actions">
             <button id="playlist-spotify-btn" class="playlist-btn hidden" type="button" title="Download an .m3u file with Spotify track links">Spotify links (M3U)</button>
             <button id="playlist-apple-btn" class="playlist-btn hidden" type="button" title="Download a .txt file of Apple Music links (not an auto-import playlist)">Apple links (text)</button>
+            <button id="playlist-youtube-btn" class="playlist-btn hidden" type="button" title="Play the filtered videos in YouTube's embedded playlist">Play YouTube Playlist</button>
           </div>
         </div>
       </div>
@@ -1222,7 +1235,7 @@ function getModeSpec(cfg) {
   const panelMapScreen = {
     current: { show: true, title: "Current Song" },
     results: { show: true, title: "Last 10 Songs" },
-    artists: { show: true, title: "Most Frequent Artists" },
+    artists: { show: true, title: "Popular Artists" },
     genres: { show: true, title: "Popular Genres" },
     albums: { show: false, title: "" },
     decades: { show: true, title: "Song Release Decades" },
@@ -1818,6 +1831,8 @@ const playlistExport = (function(){
     const b2 = document.getElementById("playlist-apple-btn");
     if (b1) b1.classList.toggle("hidden", !visible);
     if (b2) b2.classList.toggle("hidden", !visible);
+    const b3 = document.getElementById("playlist-youtube-btn");
+    if (b3) b3.classList.toggle("hidden", !visible);
   }
 
   function updateButtons() {
@@ -1830,16 +1845,30 @@ const playlistExport = (function(){
     const rows = visible ? activeRows() : [];
     const hasSpotify = rows.some(r => r && r.media && r.media.spotify && (r.media.spotify.url || r.media.spotify.id));
     const hasApple = rows.some(r => r && r.media && r.media.applemusic && r.media.applemusic.url);
+    const hasYouTube = rows.some(r => getYouTubeVideoId(r && r.media && r.media.youtube));
 
     const b1 = document.getElementById("playlist-spotify-btn");
     const b2 = document.getElementById("playlist-apple-btn");
     if (b1) { b1.disabled = !hasSpotify; b1.title = hasSpotify ? "Download an M3U playlist using Spotify track links" : "Spotify links not available for these songs"; }
     if (b2) { b2.disabled = !hasApple; b2.title = hasApple ? "Download a text file of Apple Music links (not an auto-import playlist)" : "Apple Music links not available for these songs"; }
+    const b3 = document.getElementById("playlist-youtube-btn");
+    if (b3) { b3.disabled = !hasYouTube; b3.title = hasYouTube ? "Play the filtered videos in YouTube's embedded playlist" : "No YouTube videos available for these songs"; }
   }
 
   function init() {
     const spotifyBtn = document.getElementById("playlist-spotify-btn");
     const appleBtn = document.getElementById("playlist-apple-btn");
+    const youtubeBtn = document.getElementById("playlist-youtube-btn");
+
+    if (youtubeBtn) {
+      youtubeBtn.addEventListener("click", function(ev) {
+        ev.stopPropagation();
+        if (youtubeBtn.disabled || !window.Race2Player) return;
+        const rows = activeRows().slice().sort((a, b) => Number(a.rank) - Number(b.rank));
+        const ids = Array.from(new Set(rows.map(row => getYouTubeVideoId(row && row.media && row.media.youtube)).filter(Boolean)));
+        if (ids.length) window.Race2Player.playYouTubePlaylist(ids, document.getElementById("results-title").textContent);
+      });
+    }
 
     if (spotifyBtn) {
       spotifyBtn.addEventListener("click", function(ev){
@@ -2071,7 +2100,15 @@ function getYouTubeSearchUrl(youtube, row) {
             if (soundButton) soundButton.disabled = false;
             startYouTubeMutePolling(event.target);
             showYouTubeMessage("");
-            event.target.playVideo();
+            if (provider.playlist_ids) {
+              try {
+                event.target.loadPlaylist(provider.playlist_ids, 0, 0);
+              } catch (err) {
+                showYouTubeMessage("Could not start the playlist. Try the YouTube player controls.");
+              }
+            } else {
+              event.target.playVideo();
+            }
           },
           onAutoplayBlocked: function() {
             if (requestId === state.youtubeRequestId && state.open) {
@@ -2080,8 +2117,17 @@ function getYouTubeSearchUrl(youtube, row) {
           },
           onError: function() {
             if (requestId === state.youtubeRequestId && state.open) {
-              showYouTubeMessage("This video could not play here. Try Open in YouTube below.");
+              showYouTubeMessage(provider.playlist_ids ? "This video could not play here. Try Next in the YouTube player." : "This video could not play here. Try Open in YouTube below.");
             }
+          },
+          onStateChange: function(event) {
+            if (requestId !== state.youtubeRequestId || !state.open || !provider.playlist_ids || event.data !== 1) return;
+            showYouTubeMessage("");
+            const list = event.target.getPlaylist();
+            const index = event.target.getPlaylistIndex();
+            const id = list && list[index];
+            const link = document.getElementById("youtube-playlist-current-link");
+            if (link && /^[A-Za-z0-9_-]{11}$/.test(id || "")) link.href = "https://www.youtube.com/watch?v=" + id;
           }
         }
       });
@@ -2221,6 +2267,11 @@ function getYouTubeSearchUrl(youtube, row) {
       embedEl.innerHTML = '<div class="song-meta" style="margin-top:10px;color:#aaa;">No embedded player available.</div>';
     }
 
+    if (provider && provider.playlist_ids) {
+      linksEl.innerHTML = '<a id="youtube-playlist-current-link" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=' + provider.video_id + '">Open video in YouTube</a>';
+      return;
+    }
+
     var m = (row && row.media) ? row.media : {};
     var links = [];
     var youtubeId = getYouTubeVideoId(m.youtube);
@@ -2262,13 +2313,24 @@ function getYouTubeSearchUrl(youtube, row) {
     if (playBtn) playBtn.textContent = "Playing";
   }
 
+  function playYouTubePlaylist(ids, title) {
+    if (!Array.isArray(ids)) return;
+    const videos = Array.from(new Set(ids.filter(id => typeof id === "string" && /^[A-Za-z0-9_-]{11}$/.test(id))));
+    if (!videos.length) return;
+    open(null, { key: "youtube", video_id: videos[0], playlist_ids: videos, height: 220, start_seconds: 0 });
+    const heading = document.getElementById("floating-title");
+    if (heading) heading.textContent = "YouTube Playlist · " + (title || "Results") + " (" + videos.length + (videos.length === 1 ? " video)" : " videos)");
+    const playBtn = document.getElementById("player-play-btn");
+    if (playBtn) playBtn.textContent = "Play";
+  }
+
   function update(row) {
     state.lastSong = row;
     setAttachedAvailability(row);
     if (state.open) return;
   }
 
-  window.Race2Player = { update: update, play: play, close: close, toggleYouTubeSound: toggleYouTubeSound };
+  window.Race2Player = { update: update, play: play, playYouTubePlaylist: playYouTubePlaylist, close: close, toggleYouTubeSound: toggleYouTubeSound };
 })();
 
 document.addEventListener("click", function(e){
@@ -2682,6 +2744,19 @@ function initSwipeStepping() {
   }, { passive: true });
 }
 
+function setPanelExpanded(cell, expanded) {
+  const body = cell.querySelector(".cell-body");
+  const btn = cell.querySelector(".cell-toggle");
+  if (!body || !btn) return;
+  cell.classList.toggle("is-collapsed", !expanded);
+  cell.classList.toggle("is-expanded", expanded);
+  body.style.display = expanded ? "" : "none";
+  body.classList.remove("is-hidden");
+  body.setAttribute("aria-hidden", String(!expanded));
+  btn.textContent = expanded ? "Hide" : "Show";
+  btn.setAttribute("aria-expanded", String(expanded));
+}
+
 function initCellToggles() {
   document.querySelectorAll(".cell").forEach(cell => {
     if (cell.classList.contains("spacer")) return;
@@ -2691,17 +2766,11 @@ function initCellToggles() {
     if (!btn || !body) return;
 
     const initiallyHidden = body.style.display === "none" || cell.classList.contains("is-collapsed");
-    cell.classList.toggle("is-collapsed", initiallyHidden);
-    cell.classList.toggle("is-expanded", !initiallyHidden);
-    btn.textContent = initiallyHidden ? "Show" : "Hide";
+    setPanelExpanded(cell, !initiallyHidden);
 
     btn.addEventListener("click", () => {
       const isHidden = body.style.display === "none" || cell.classList.contains("is-collapsed");
-      body.style.display = isHidden ? "" : "none";
-
-      cell.classList.toggle("is-collapsed", !isHidden);
-      cell.classList.toggle("is-expanded", isHidden);
-      btn.textContent = isHidden ? "Hide" : "Show";
+      setPanelExpanded(cell, isHidden);
 
       if (window.__DASH_INITIALIZED__) rebuildChartsAndRedraw(window.__DASH_SPEC__);
     });
@@ -3166,16 +3235,7 @@ function applyMobileDefaults() {
     var btn = cell.querySelector(".cell-toggle");
     if (!body) continue;
 
-    if (show[cell.id]) {
-      body.classList.remove("is-hidden");
-      cell.classList.remove("is-collapsed");
-      cell.classList.add("is-expanded");
-      if (btn) btn.textContent = "Hide";
-    } else {
-      cell.classList.add("is-collapsed");
-      cell.classList.remove("is-expanded");
-      if (btn) btn.textContent = "Show";
-    }
+    setPanelExpanded(cell, !!show[cell.id]);
   }
 }
 window.addEventListener("load", applyMobileDefaults);
@@ -3252,10 +3312,8 @@ function applyPanelHash() {
     (toggle && toggle.textContent.trim().toLowerCase() === "show");
   if (needsShow && toggle) toggle.click();
 
-  panel.classList.remove("is-collapsed");
-  panel.classList.add("is-expanded", "hash-highlight");
-  if (body) body.classList.remove("is-hidden");
-  if (toggle) toggle.textContent = "Hide";
+  setPanelExpanded(panel, true);
+  panel.classList.add("hash-highlight");
   var panelPicker = document.getElementById("panel-picker");
   if (panelPicker) panelPicker.value = panel.id;
   applyMobileDefaults();
